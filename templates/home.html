@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<Html>
+    <head>
+        <title>learnig</title>
+    </head>
+    <body>
+        <h1>Hello</h1>
+        <ul>
+            {% for i in mylist %}
+            {% if i ==3 %}
+            <l1 style ="color:red"> {{ i }}</l1>
+            {% else %}
+            <li>{{ i }}</li>
+            {% endif%}
+            {% endfor %}
+            
+        </ul>
+        <p> {{ mylist }}</p>
+    </body>
+    </html>
