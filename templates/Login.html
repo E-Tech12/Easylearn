@@ -1,5 +1,21 @@
-<form action="/login" method="POST">
-    <input type="text" name="username" placeholder="Username" required><br>
-    <input type="password" name="password" placeholder="Password" required><br>
-    <input type="submit" value="Login">
-</form>
+{% extends "base.html" %}
+{% block title %}Login{% endblock %}
+
+{% block content %}
+<div class="form-card">
+    <h2 class="form-title">Welcome Back</h2>
+    <p class="form-subtitle">Login to continue your learning journey</p>
+
+    <form action="{{ url_for('auth.login') }}" method="POST">
+        <input type="email" name="email" placeholder="Email" required>
+
+        <input type="password" name="password" placeholder="Password" required>
+
+        <input type="submit" value="Login">
+    </form>
+
+    <p class="form-footer">
+        Don't have an account? <a href="{{ url_for('auth.signup') }}">Sign up</a>
+    </p>
+</div>
+{% endblock %}

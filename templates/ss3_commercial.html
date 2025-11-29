@@ -1,0 +1,315 @@
+{% extends "base.html" %}
+{% block title %}Commercial Class {% endblock title %}
+{% block content %} 
+<nav>
+  <ul class="nav-links">
+    <li class="dropdown">
+      <a href="#" class="dropbtn">Subjects ▼</a>
+      <div class="dropdown-content">
+        <a href="{{ url_for('art_bp.ss1_art') }}">English</a>
+        <a href="{{ url_for('commercial_bp.ss1_commercial') }}">Mathematics</a>
+      </div>
+    </li>
+  </ul>
+</nav>
+<div class="Topic1">
+<h2>Economics</h2>
+    <h3>1. National Income</h3>
+    <p>National Income is the total monetary value of all goods and services produced in a country within a given period, usually one year.</p>
+
+    <ul>
+        <li><strong>GDP (Gross Domestic Product):</strong> Value of goods/services produced within a country.</li>
+        <li><strong>GNP (Gross National Product):</strong> GDP + Net income from abroad.</li>
+        <li><strong>NNP (Net National Product):</strong> GNP – Depreciation.</li>
+        <li><strong>Disposable Income:</strong> Personal income – taxes.</li>
+        <li><strong>Per Capita Income:</strong> National income ÷ population.</li>
+    </ul>
+
+    <h4>Methods of Calculating National Income</h4>
+    <ul>
+        <li><strong>Output Method:</strong> Sum of all final goods/services.</li>
+        <li><strong>Income Method:</strong> Sum of rent, wages, interest, profit.</li>
+        <li><strong>Expenditure Method:</strong> C + I + G + (X – M).</li>
+    </ul>
+
+    <h3>2. Money and Inflation</h3>
+    <h4>Functions of Money</h4>
+    <ul>
+        <li>Medium of exchange</li>
+        <li>Unit of account</li>
+        <li>Store of value</li>
+        <li>Standard for deferred payments</li>
+    </ul>
+
+    <h4>Types of Money</h4>
+    <ul>
+        <li>Commodity money</li>
+        <li>Fiat money</li>
+        <li>Bank deposits</li>
+        <li>Coins</li>
+        <li>E-money</li>
+    </ul>
+
+    <h4>Inflation</h4>
+    <p>A persistent increase in prices.</p>
+
+    <h4>Types of Inflation</h4>
+    <ul>
+        <li>Demand-pull inflation</li>
+        <li>Cost-push inflation</li>
+        <li>Imported inflation</li>
+        <li>Hyperinflation</li>
+    </ul>
+
+    <h4>Control Measures</h4>
+    <ul>
+        <li>Monetary policy (interest rates)</li>
+        <li>Fiscal policy (tax, expenditure)</li>
+        <li>Increase in production</li>
+    </ul>
+
+    <h3>3. Public Finance</h3>
+    <p>Public finance is the study of government revenue and expenditure.</p>
+
+    <h4>Sources of Government Revenue</h4>
+    <ul>
+        <li>Taxes</li>
+        <li>Borrowing</li>
+        <li>Grants</li>
+        <li>Fees and licenses</li>
+    </ul>
+
+    <h4>Types of Government Expenditure</h4>
+    <ul>
+        <li>Recurrent expenditure</li>
+        <li>Capital expenditure</li>
+    </ul>
+
+    <h4>Budget</h4>
+    <p>A financial plan of estimated revenue and expenditure for a period.</p>
+
+    <h4>Types of Budget</h4>
+    <ul>
+        <li>Surplus budget</li>
+        <li>Deficit budget</li>
+        <li>Balanced budget</li>
+    </ul>
+
+    <h3>4. International Trade</h3>
+    <p>The exchange of goods and services across national borders.</p>
+
+    <h4>Advantages</h4>
+    <ul>
+        <li>Variety of goods</li>
+        <li>Encourages specialization</li>
+        <li>Foreign exchange earnings</li>
+        <li>Market enlargement</li>
+    </ul>
+
+    <h4>Balance of Payments (BOP)</h4>
+    <p>A record of all economic transactions between a country and the rest of the world.</p>
+
+    <h3>5. Economic Development and Planning</h3>
+
+    <h4>Indicators</h4>
+    <ul>
+        <li>GDP growth</li>
+        <li>Improved literacy</li>
+        <li>Better healthcare</li>
+        <li>Infrastructure</li>
+    </ul>
+
+    <h4>Planning Tools</h4>
+    <ul>
+        <li>Long-term plans</li>
+        <li>Short-term plans</li>
+        <li>Development budgets</li>
+    </ul>
+
+</div>
+
+<div class="Topic2">
+    <h2>Commerce</h2>
+    <h3>1. Business Organizations</h3>
+
+    <h4>Forms of Business</h4>
+    <ul>
+        <li><strong>Sole Proprietorship:</strong> One-man business</li>
+        <li><strong>Partnership:</strong> 2–20 people</li>
+        <li><strong>Cooperative Societies:</strong> Member-owned</li>
+        <li><strong>Limited Liability Companies:</strong> Public or private</li>
+        <li><strong>Public Enterprises:</strong> Government owned</li>
+    </ul>
+
+    <h4>Differences Between Private and Public Companies</h4>
+    <ul>
+        <li>Public companies offer shares to the public</li>
+        <li>Private companies have ownership restrictions</li>
+        <li>Public companies must publish accounts</li>
+    </ul>
+
+    <h3>2. Trade</h3>
+
+    <h4>Home Trade</h4>
+    <p>Buying and selling within a country.</p>
+
+    <h4>Foreign Trade</h4>
+    <p>Buying and selling across borders.</p>
+    <p>Includes:</p>
+    <ul>
+        <li>Import</li>
+        <li>Export</li>
+        <li>Entrepot</li>
+    </ul>
+
+    <h4>Aids to Trade</h4>
+    <ul>
+        <li>Banking</li>
+        <li>Insurance</li>
+        <li>Transportation</li>
+        <li>Advertising</li>
+        <li>Warehousing</li>
+    </ul>
+
+    <h3>3. Banking</h3>
+
+    <h4>Types of Banks</h4>
+    <ul>
+        <li>Commercial banks</li>
+        <li>Central bank</li>
+        <li>Development banks</li>
+        <li>Merchant banks</li>
+    </ul>
+
+    <h4>Functions of Central Bank</h4>
+    <ul>
+        <li>Bankers’ bank</li>
+        <li>Government banker</li>
+        <li>Issues currency</li>
+        <li>Controls credit</li>
+    </ul>
+
+    <h3>4. Insurance</h3>
+
+    <h4>Principles of Insurance</h4>
+    <ul>
+        <li>Indemnity</li>
+        <li>Insurable interest</li>
+        <li>Utmost good faith (Uberrimae fidei)</li>
+        <li>Subrogation</li>
+        <li>Contribution</li>
+        <li>Proximate cause</li>
+    </ul>
+
+    <h4>Types of Insurance</h4>
+    <ul>
+        <li>Life assurance</li>
+        <li>Fire insurance</li>
+        <li>Marine insurance</li>
+        <li>Burglary insurance</li>
+        <li>Motor insurance</li>
+    </ul>
+
+    <h3>5. Business Environment</h3>
+
+    <h4>Types</h4>
+    <ul>
+        <li>Internal environment</li>
+        <li>External environment (political, economic, social, legal, technological)</li>
+    </ul>
+
+</div>
+
+<div class="Topic3">
+    <h2>Financial Accounting</h2>
+
+    <h3>1. Accounting Concepts & Principles</h3>
+    <ul>
+        <li>Business Entity Concept</li>
+        <li>Going Concern</li>
+        <li>Accrual Concept</li>
+        <li>Consistency</li>
+        <li>Materiality</li>
+        <li>Prudence</li>
+        <li>Dual Aspect – every transaction has a double effect</li>
+    </ul>
+
+    <h3>2. Final Accounts</h3>
+
+    <h4>Trading Account</h4>
+    <p>Used to determine Gross Profit.</p>
+    <p><strong>Gross Profit = Sales – Cost of Goods Sold</strong></p>
+
+    <h4>Profit and Loss Account</h4>
+    <p>Determines Net Profit.</p>
+    <p><strong>Net Profit = Gross Profit – Expenses + Other Income</strong></p>
+
+    <h4>Balance Sheet / Statement of Financial Position</h4>
+    <p>Shows:</p>
+    <ul>
+        <li>Assets (Fixed & Current)</li>
+        <li>Liabilities (Long-term & Current)</li>
+        <li>Capital</li>
+    </ul>
+
+    <h3>3. Depreciation</h3>
+    <h4>Methods</h4>
+    <ul>
+        <li>Straight line</li>
+        <li>Reducing balance</li>
+        <li>Revaluation</li>
+        <li>Units of production</li>
+    </ul>
+
+    <h4>Reasons for Depreciation</h4>
+    <ul>
+        <li>To match cost with revenue</li>
+        <li>To show the true value of assets</li>
+    </ul>
+
+    <h3>4. Incomplete Records</h3>
+    <p>Used by small businesses that do not keep double-entry books.</p>
+
+    <h4>Methods</h4>
+    <ul>
+        <li>Statement of affairs</li>
+        <li>Conversion to double entry</li>
+    </ul>
+
+    <h3>5. Partnership Accounts</h3>
+    <ul>
+        <li>Partners’ capital account</li>
+        <li>Current account</li>
+        <li>Profit sharing ratio</li>
+        <li>Interest on capital</li>
+        <li>Drawings</li>
+    </ul>
+
+    <h3>6. Company Accounts</h3>
+    <ul>
+        <li>Share capital</li>
+        <li>Debentures</li>
+        <li>Reserves</li>
+        <li>Appropriation account</li>
+    </ul>
+
+    <h3>7. Bank Reconciliation Statement</h3>
+    <h4>Reasons for Differences</h4>
+    <ul>
+        <li>Unpresented cheques</li>
+        <li>Uncredited lodgements</li>
+        <li>Bank charges</li>
+        <li>Standing orders</li>
+        <li>Errors</li>
+    </ul>
+
+    <h3>8. Cash Book</h3>
+    <ul>
+        <li>Single Column</li>
+        <li>Two Column (Cash + Bank)</li>
+        <li>Three Column (Cash + Bank + Discount)</li>
+    </ul>
+
+</div>
+
+ {% endblock content %}

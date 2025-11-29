@@ -1,34 +1,140 @@
 <!DOCTYPE html>
-<html lang = "en">
-    <head>
-        <meta chartset="utf-8">
-        <meta http-equiv="X-UA-compatible" content="IE=edge">
-        <meta name="viewport" content="width=device-width, initial-scale=1">
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
 
-        <title> Page title</title>
-        <meta name="description" content="A dummy page">
-        <meta name="author" content="Adeoluwa">
-        <link rel="icon" href="" type="">
-        <link rel="stylesheet" href="">
-        <meta name="theme-color" content="#ffffff">
-    </head>
-    <body>
-        <header></header>
-        <main>
-            <div class navbar>
+    <title>Page title</title>
+    <meta name="description" content="A dummy page">
+    <meta name="author" content="Adeoluwa">
+    <link rel="icon" href="" type="">
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+    <meta name="theme-color" content="#ffffffff">
+</head>
+
+<body>
+    <header></header>
+
+    <main>
+        <div class="navbar">
+            {% if current_user.is_authenticated %}
+            <h1 class="web-welcome">welcome{{current_user.firtsname}}</h1>
+            {% endif %}
             <ul>
-                <li><a href="#">Login</a></li>
-                <li><a href="#">Signup</a></li>
-                <li><a href="#">Home</a></li>
-                <li><a href="#">Logout</a></li>
-            </ul>
+                {% if current_user.is_authenticated %}
+                <li><a href="{{ url_for('auth.logout') }}">Logout</a></li>
+                {% else %}
+                <li><a href="{{ url_for('auth.login') }}">Sign in</a></li>
+                <li><a href="{{ url_for('dashboard_bp.home') }}">Home</a></li>
+                <li><a href="{{ url_for('auth.signup') }}">Join us</a></li>
+                {% endif %}
+                <li><a href="{{ url_for('dashboard_bp.about') }}">About us</a></li>
+            </ul> 
         </div>
-        </main>
-        <footer>
-            <hr>
-            author:Adeoluwa<br>
-            &copy;copywright reserved<br>
-            <small><a href="mailto:adediraneric592@gmail.com">adediraneric592</a></small>
-        </footer>
-    </body>
-    </html>
+
+{% block content %}
+
+    <div class="web-font">
+        <h1 class="web-heading">Your Learning Journey Starts Here</h1>
+        <img src="{{ url_for('static', filename='images/pupil.jpg') }}" alt="Pupil">
+
+        <p class="web-subheading">
+            A simple and organized study space made for secondary school students.
+            Choose your class, select your department, and access the subjects you need — all in one place.
+        </p>
+    </div>
+
+    <div class="Sci-dept">
+        <img src="{{ url_for('static', filename='images/Laboratory.jpg') }}">
+        <p>The Science Department is designed for students who love experiments, calculations, 
+            and understanding how things work. From Physics to Biology and Chemistry, you’ll find clear explanations,
+            organized notes, and simplified concepts that help you learn faster and perform better in class.
+            Whether you’re preparing for tests or just strengthening your knowledge, this section gives you the foundation you need to succeed in every science-related subject.</p>
+    </div>
+
+    <div class="art-dept">
+        <img src="{{ url_for('static', filename='images/Art.jpg') }}">
+        <p>The Art Department provides well-structured notes that help you explore subjects like Literature,
+            Government, CRS, and History with clarity and depth. Whether you enjoy reading, writing, 
+            or analyzing human experiences, this section gives you the tools to broaden your perspective and sharpen your critical thinking.
+            It’s built to guide you through your studies in a simple, engaging way that supports your growth as an arts student.</p>
+    </div>
+
+    <div class="com-dept">
+        <img src="{{ url_for('static', filename='images/Commerce.jpg') }}">
+        <p>The Commercial Department offers organized and easy-to-understand materials in subjects like Accounting,
+            Commerce, Economics, and Business Studies. If you’re passionate about numbers, trade, entrepreneurship, 
+            or financial systems, this section helps you master key concepts step by step. 
+            Whether you’re preparing for exams or building a future in business, you’ll find the knowledge you need right here.</p>
+    </div>
+
+{% endblock content %}
+    </main>
+
+    <!-- SINGLE footer (correct) -->
+    <footer>
+        <div class="footer-container">
+
+            <div class="footer-intro">
+                <p>
+                    Explore our subjects and topics — carefully organized for your class and department.
+                    Whether you’re in Science, Art, or Commercial, click any topic to access notes and start learning instantly.
+                </p>
+                <h4>Mission Statement</h4>
+                <p>
+                    Our mission is to make learning simple, structured, and accessible for every secondary school student.
+                    We aim to help you understand concepts clearly, revise effectively, and succeed in your exams with confidence.
+                </p>
+            </div>
+
+            <h1 class="footer-heading">Some Subjects & Topics We Cover:</h1>
+
+            <div class="footer-science">
+                <h3 class="footer-science-heading">Science</h3>
+                <a href="{{ url_for('science_bp.ss1_science') }}"><p>Physics — Motion, Energy & Work, Light & Sound, Electricity, Heat & Temperature</p></a>
+                <a href="{{ url_for('science_bp.ss1_science') }}"><p>Chemistry — Atoms & Elements, Acids, Bases & Salts, Chemical Reactions, Organic Chemistry, Periodic Table</p></a>
+                <a href="{{ url_for('science_bp.ss1_science') }}"><p>Biology — Cells & Tissues, Reproduction, Nutrition, Ecology, Human Systems</p></a>
+            </div>
+
+            <div class="footer-art">
+                <h3 class="footer-science-heading">Art</h3>
+                <a href="{{ url_for('art_bp.ss1_art') }}"><p>Literature — Poetry, Drama, Prose, Literary Devices, African Literature</p></a>
+                <a href="{{ url_for('art_bp.ss1_art') }}"><p>Government — Democracy, Rule of Law, Constitution, Arms of Government, Citizenship</p></a>
+                <a href="{{ url_for('art_bp.ss1_art') }}"><p>CRS — Faith & Belief, Teachings of Jesus, Parables, Moral Lessons, Christian Living</p></a>
+            </div>
+
+            <div class="footer-commerce">
+                <h3 class="footer-science-heading">Commercial</h3>
+                <a href="{{ url_for('commercial_bp.ss1_commercial') }}"><p>Economics — Demand & Supply, Market Structure, Production, Money & Banking, Inflation</p></a>
+                <a href="{{ url_for('commercial_bp.ss1_commercial') }}"><p>Accounting — Ledger & Journal, Trial Balance, Cashbook, Final Accounts, Source Documents</p></a>
+                <a href="{{ url_for('commercial_bp.ss1_commercial') }}"><p>Commerce — Trade & Types of Trade, Business Organizations, Advertising, Banking Services, Transportation</p></a>
+            </div>
+
+            <div class="footer-section">
+                <h4>Quick Links</h4>
+                <a href="{{ url_for('dashboard_bp.home') }}">Home</a><br>
+                <a href="{{ url_for('dashboard_bp.about') }}">About</a>
+            </div>
+
+            <div class="footer-section">
+                <h4>Contact Us</h4>
+                <p>Email: support@adediraneric592.com</p>
+                <p>Phone: +234 9011 499 918</p>
+                <p>Location: Ogun State, Nigeria</p>
+            </div>
+
+            <div class="footer-section">
+                <h4>About This Site</h4>
+                <p>Built for students, inspired by learning..</p>
+            </div>
+
+        </div>
+
+        <div class="footer-bottom">
+            <p>Made with ❤️ using Flask</p>
+        </div>
+    </footer>
+
+</body>
+</html>

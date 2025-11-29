@@ -1,5 +1,46 @@
-<form action = "Hom" method = "POST">
-    <input type = "text" id = "username" placeholder = "username" required><br>
-    <input type = "text" id = "password" placeholder = "password"><br>
-    <input type="Submit" value="Login" >
-</form>
+{% extends "base.html" %}
+{% block title %}Sign Up{% endblock %}
+
+{% block content %}
+<div class="form-card">
+    <h2 class="form-title">Create Your Account</h2>
+    <p class="form-subtitle">Join us and start learning smarter</p>
+
+    <form action="{{ url_for('auth.signup') }}" method="POST">
+
+        <label for="department">Department</label>
+        <select id="department" name="department" required>
+            <option value="" disabled selected>Select a Department</option>
+            <option value="art">Art Department</option>
+            <option value="science">Science Department</option>
+            <option value="commercial">Commercial Department</option>
+        </select>
+
+        <label>First Name</label>
+        <input type="text" name="firstname" placeholder="First Name" required>
+
+        <label>Last Name</label>
+        <input type="text" name="lastname" placeholder="Last Name" required>
+
+        <label>Email</label>
+        <input type="email" name="email" placeholder="Email" required>
+
+        <label>Password</label>
+        <input type="password" name="password" placeholder="Password" required>
+
+        <label for="class_level">Class</label>
+        <select id="class_level" name="class_level" required>
+            <option value="" disabled selected>Select your Class</option>
+            <option value="ss1">SS1</option>
+            <option value="ss2">SS2</option>
+            <option value="ss3">SS3</option>
+        </select>
+
+        <input type="submit" value="Sign Up">
+    </form>
+
+    <p class="form-footer">
+        Already have an account? <a href="{{ url_for('auth.login') }}">Login</a>
+    </p>
+</div>
+{% endblock %}

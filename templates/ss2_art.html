@@ -1,0 +1,654 @@
+{% extends "base.html" %}
+{% block title %}Art Class {% endblock title %}
+{% block content %} 
+  <ul class="nav-links">
+    <li class="dropdown">
+      <a href="#" class="dropbtn">Subjects ▼</a>
+      <div class="dropdown-content">
+        <a href="{{ url_for('art_bp.ss2_art') }}">Literature</a>
+        <a href="{{ url_for('art_bp.ss2crs') }}">Christian religion Study</a>
+        <a href="{{ url_for ('art_bp.ss2gov') }}">Government</a>
+        <a href="{{ url_for('art_bp.ss2irs') }}">Islamic Study</a>        
+      </div>
+    </li>
+  </ul>
+</nav>
+<div class="Topic1">
+    <h1>TOPIC 1: ADVANCED ELEMENTS OF PROSE (FULL NOTE)</h1>
+
+    <p>
+        In SS2, prose study moves beyond basic comprehension to in-depth analysis of structure, style, and meaning.
+    </p>
+
+    <h2>1. Meaning of Prose</h2>
+    <p>
+        Prose is ordinary written language without the rhythmic structure found in poetry. At the SS2 level, students
+        focus on:
+    </p>
+    <ul>
+        <li>Exploring complex plots</li>
+        <li>Examining themes in depth</li>
+        <li>Understanding characters’ psychology</li>
+    </ul>
+
+    <h2>2. Elements of Prose (Advanced)</h2>
+
+    <h3>a. Plot</h3>
+    <p>The plot may include subplots and multiple conflicts.</p>
+    <h4>Techniques Used in Plot Development:</h4>
+    <ul>
+        <li><strong>Foreshadowing</strong> – hints about future events</li>
+        <li><strong>Flashback</strong> – recalling past events</li>
+        <li><strong>Climax</strong> – the turning point of the story</li>
+        <li><strong>Resolution</strong> – tying up loose ends</li>
+    </ul>
+
+    <h3>b. Character</h3>
+    <h4>Types of Characters</h4>
+    <ul>
+        <li><strong>Round vs Flat</strong></li>
+        <li><strong>Static vs Dynamic</strong></li>
+        <li><strong>Anti-hero</strong> – a flawed protagonist</li>
+    </ul>
+
+    <h4>Characterization Methods</h4>
+    <ul>
+        <li><strong>Direct</strong> – author directly states traits</li>
+        <li><strong>Indirect</strong> – revealed through actions, speech, thoughts, and interactions</li>
+    </ul>
+
+    <h3>c. Setting</h3>
+    <ul>
+        <li><strong>Physical:</strong> location, geography</li>
+        <li><strong>Temporal:</strong> time period, historical era</li>
+        <li><strong>Social:</strong> culture, customs, political context</li>
+    </ul>
+
+    <h3>d. Theme</h3>
+    <p>Themes may be major or minor, symbolic or literal.</p>
+    <h4>Common Themes</h4>
+    <ul>
+        <li>Struggle for freedom</li>
+        <li>Betrayal</li>
+        <li>Love</li>
+        <li>Greed</li>
+    </ul>
+
+    <h3>e. Point of View</h3>
+    <ul>
+        <li><strong>First Person</strong></li>
+        <li><strong>Third Person Limited</strong></li>
+        <li><strong>Third Person Omniscient</strong></li>
+    </ul>
+    <p>Each point of view influences how the reader understands the story.</p>
+
+    <h2>3. Style in Prose</h2>
+    <ul>
+        <li><strong>Diction:</strong> formal, informal, colloquial</li>
+        <li><strong>Syntax:</strong> sentence structure, punctuation, length</li>
+        <li><strong>Tone:</strong> humorous, sarcastic, tragic</li>
+        <li><strong>Figurative Language:</strong> metaphor, simile, personification</li>
+    </ul>
+
+    <h2>4. Techniques of Appreciation</h2>
+    <ul>
+        <li>Identify main plot and subplots</li>
+        <li>Analyze character motivations and growth</li>
+        <li>Examine setting and its influence</li>
+        <li>Study author’s language, style, and symbolism</li>
+        <li>Interpret themes and moral lessons</li>
+    </ul>
+</div>
+<div class="Topic2">
+    <h1>TOPIC 2: ADVANCED ELEMENTS OF DRAMA (FULL NOTE)</h1>
+
+    <p>
+        In SS2, drama study focuses on deep analysis of structure, characters, dialogue, and performance techniques.
+    </p>
+
+    <h2>1. Meaning of Drama</h2>
+    <p>
+        Drama is a literary work meant for performance, written in dialogue and structured in acts and scenes. 
+        At the SS2 level, emphasis is placed on:
+    </p>
+    <ul>
+        <li>Understanding complex plots and subplots</li>
+        <li>Studying character motivations and development</li>
+        <li>Appreciating stylistic devices and dramatic techniques</li>
+    </ul>
+
+    <h2>2. Structure of Drama</h2>
+
+    <h3>a. Acts and Scenes</h3>
+    <ul>
+        <li><strong>Acts:</strong> Major divisions of the play</li>
+        <li><strong>Scenes:</strong> Smaller units within acts</li>
+        <li><strong>Function:</strong> Organize plot, pacing, and action</li>
+    </ul>
+
+    <h3>b. Plot</h3>
+    <ul>
+        <li><strong>Exposition:</strong> Introduces setting, characters, and initial conflict</li>
+        <li><strong>Rising Action:</strong> Events that build tension</li>
+        <li><strong>Climax:</strong> Moment of highest tension and turning point</li>
+        <li><strong>Falling Action:</strong> Events that lead toward resolution</li>
+        <li><strong>Resolution/Denouement:</strong> Final settling of conflicts</li>
+    </ul>
+
+    <h2>3. Characters</h2>
+
+    <h3>Types of Characters</h3>
+    <ul>
+        <li><strong>Protagonist:</strong> Central character</li>
+        <li><strong>Antagonist:</strong> Opposes the protagonist</li>
+        <li><strong>Dynamic:</strong> Undergoes significant change</li>
+        <li><strong>Static:</strong> Remains unchanged</li>
+        <li><strong>Foils:</strong> Characters who highlight qualities of others</li>
+    </ul>
+
+    <h3>Characterization Techniques</h3>
+    <ul>
+        <li><strong>Dialogue:</strong> What characters say and how they speak</li>
+        <li><strong>Action:</strong> Gestures, physical movements</li>
+        <li><strong>Interaction:</strong> Relationships with other characters</li>
+        <li><strong>Stage Directions:</strong> Instructions on movement, tone, emotion</li>
+    </ul>
+
+    <h2>4. Themes in Drama</h2>
+    <p>Themes may be central or secondary.</p>
+    <h4>Examples of Common Themes</h4>
+    <ul>
+        <li>Power and corruption</li>
+        <li>Betrayal and loyalty</li>
+        <li>Love and jealousy</li>
+        <li>Social justice</li>
+    </ul>
+
+    <h2>5. Dialogue and Language</h2>
+    <ul>
+        <li><strong>Style of Speech:</strong> Formal, informal, poetic, colloquial</li>
+        <li><strong>Literary Devices:</strong> Irony, sarcasm, metaphor, simile</li>
+        <li>Use of repetition and foreshadowing</li>
+        <li><strong>Tone:</strong> The playwright’s attitude</li>
+        <li><strong>Mood:</strong> Emotional effect on the audience</li>
+    </ul>
+
+    <h2>6. Stagecraft and Performance</h2>
+    <ul>
+        <li><strong>Stage Directions:</strong> Movements, expressions, gestures</li>
+        <li><strong>Props and Costumes:</strong> Strengthen meaning and setting</li>
+        <li><strong>Lighting and Sound:</strong> Create mood, highlight tension</li>
+    </ul>
+
+    <h2>7. Steps for Drama Appreciation</h2>
+    <ul>
+        <li>Read all acts and scenes thoroughly</li>
+        <li>Identify plot, subplots, and climax</li>
+        <li>Analyze characters and their motivations</li>
+        <li>Examine dialogue and figurative language</li>
+        <li>Interpret themes and symbols</li>
+        <li>Consider performance elements such as stagecraft</li>
+    </ul>
+</div>
+<div class="Topic3">
+    <h1>TOPIC 3: ADVANCED ELEMENTS OF POETRY (FULL NOTE)</h1>
+
+    <p>
+        In SS2, poetry study emphasizes deep analysis of structure, literary devices, imagery, and themes 
+        to enhance appreciation and critical thinking.
+    </p>
+
+    <h2>1. Meaning of Poetry</h2>
+    <p>
+        Poetry is a form of literary expression that conveys ideas and emotions using rhythm, imagery, 
+        and figurative language. At the SS2 level, focus is placed on:
+    </p>
+    <ul>
+        <li>Exploring complex themes and messages</li>
+        <li>Understanding the poet’s style and persona</li>
+        <li>Appreciating sound devices and imagery</li>
+    </ul>
+
+    <h2>2. Structure of Poetry</h2>
+
+    <h3>a. Lines and Stanzas</h3>
+    <ul>
+        <li><strong>Lines:</strong> Basic unit of a poem</li>
+        <li><strong>Stanzas:</strong> Groups of lines functioning like paragraphs</li>
+        <li>Analysis includes line breaks, enjambment, stanza length, and pattern</li>
+    </ul>
+
+    <h3>b. Rhyme and Rhythm</h3>
+    <ul>
+        <li><strong>Rhyme Scheme:</strong> Pattern of end rhymes (e.g., ABAB, AABB)</li>
+        <li><strong>Rhythm:</strong> Musical flow created by stressed and unstressed syllables</li>
+        <li><strong>Meter:</strong> Structured arrangement of syllables in a line</li>
+    </ul>
+
+    <h3>c. Refrains and Repetition</h3>
+    <ul>
+        <li>Repeated words, phrases, or lines</li>
+        <li>Add emphasis, unity, and musicality</li>
+    </ul>
+
+    <h2>3. Literary Devices in Poetry</h2>
+
+    <h3>a. Figurative Language</h3>
+    <ul>
+        <li><strong>Simile:</strong> Comparison using “like” or “as”</li>
+        <li><strong>Metaphor:</strong> Direct comparison</li>
+        <li><strong>Personification:</strong> Giving human qualities to non-human things</li>
+        <li><strong>Hyperbole:</strong> Deliberate exaggeration</li>
+    </ul>
+
+    <h3>b. Sound Devices</h3>
+    <ul>
+        <li><strong>Alliteration:</strong> Repetition of initial consonant sounds</li>
+        <li><strong>Assonance:</strong> Repetition of vowel sounds</li>
+        <li><strong>Consonance:</strong> Repetition of consonant sounds within words</li>
+        <li><strong>Onomatopoeia:</strong> Words that imitate natural sounds</li>
+    </ul>
+
+    <h3>c. Imagery</h3>
+    <p>
+        Imagery uses descriptive language that appeals to the five senses (sight, sound, smell, taste, touch). 
+        It creates vivid mental pictures and emotional responses.
+    </p>
+
+    <h3>d. Symbolism</h3>
+    <p>
+        Use of objects, characters, or events to represent deeper meanings beyond their literal sense.
+    </p>
+
+    <h2>4. Tone and Mood</h2>
+    <ul>
+        <li><strong>Tone:</strong> The poet’s attitude toward the subject (e.g., serious, humorous, angry, reflective)</li>
+        <li><strong>Mood:</strong> Emotional atmosphere created in the reader (e.g., joyful, sad, tense, calm)</li>
+    </ul>
+
+    <h2>5. Persona</h2>
+    <p>
+        The persona is the speaker in the poem. The persona is not always the poet. 
+        Their viewpoint influences meaning, tone, and emotional impact.
+    </p>
+
+    <h2>6. Themes in Poetry</h2>
+    <p>Themes are the central ideas or messages in the poem.</p>
+    <h4>Common SS2 Themes</h4>
+    <ul>
+        <li>Human experience and emotion</li>
+        <li>Social issues and justice</li>
+        <li>Love, death, nature, and time</li>
+        <li>Multiple themes may appear in one poem</li>
+    </ul>
+
+    <h2>7. Steps for Poetry Appreciation</h2>
+    <ul>
+        <li>Read aloud to feel rhythm, sound, and tone</li>
+        <li>Identify the speaker/persona</li>
+        <li>Analyze structure, rhyme scheme, and stanza patterns</li>
+        <li>Study figurative language and imagery</li>
+        <li>Determine theme, tone, and mood</li>
+        <li>Reflect on the poet’s message and cultural background</li>
+    </ul>
+</div>
+<div class="Topic4">
+    <h1>TOPIC 4: ADVANCED FIGURES OF SPEECH (FULL NOTE)</h1>
+
+    <p>
+        In SS2, figures of speech are studied in greater depth, focusing on how writers and poets use language 
+        to create meaning, emotion, and artistic effects.
+    </p>
+
+    <h2>1. Meaning of Figures of Speech</h2>
+    <p>
+        Figures of speech are expressions in which words are used imaginatively rather than literally. They help:
+    </p>
+    <ul>
+        <li>Make language more vivid and memorable</li>
+        <li>Convey emotions and ideas effectively</li>
+        <li>Add artistic quality to prose, poetry, and drama</li>
+    </ul>
+
+    <h2>2. Common Advanced Figures of Speech</h2>
+
+    <h3>a. Simile</h3>
+    <p>Comparison using “like” or “as”.</p>
+    <p><strong>Purpose:</strong> Creates vivid imagery and clarifies ideas.</p>
+    <p><strong>Example:</strong> “Her eyes sparkled like diamonds.”</p>
+
+    <h3>b. Metaphor</h3>
+    <p>Direct comparison without using “like” or “as”.</p>
+    <p><strong>Purpose:</strong> Suggests symbolic meaning.</p>
+    <p><strong>Example:</strong> “Time is a river flowing endlessly.”</p>
+
+    <h3>c. Personification</h3>
+    <p>Giving human qualities to non-human objects or concepts.</p>
+    <p><strong>Purpose:</strong> Makes ideas relatable and expressive.</p>
+    <p><strong>Example:</strong> “The wind whispered secrets to the trees.”</p>
+
+    <h3>d. Hyperbole</h3>
+    <p>Deliberate exaggeration for emphasis or dramatic effect.</p>
+    <p><strong>Example:</strong> “I’ve walked a thousand miles today.”</p>
+
+    <h3>e. Irony</h3>
+    <p>When words convey a meaning opposite to their literal meaning.</p>
+    <h4>Types of Irony</h4>
+    <ul>
+        <li><strong>Verbal irony:</strong> sarcasm</li>
+        <li><strong>Situational irony:</strong> events turn out opposite to expectation</li>
+    </ul>
+    <p><strong>Example:</strong> “What a beautiful mess you’ve made!”</p>
+
+    <h3>f. Alliteration</h3>
+    <p>Repetition of consonant sounds at the beginning of words.</p>
+    <p><strong>Effect:</strong> Adds rhythm and musicality.</p>
+    <p><strong>Example:</strong> “Peter Piper picked a peck of pickled peppers.”</p>
+
+    <h3>g. Assonance</h3>
+    <p>Repetition of vowel sounds in nearby words.</p>
+    <p><strong>Example:</strong> “The rain in Spain stays mainly on the plain.”</p>
+
+    <h3>h. Consonance</h3>
+    <p>Repetition of consonant sounds within or at the end of words.</p>
+    <p><strong>Example:</strong> “The lumpy, bumpy road.”</p>
+
+    <h3>i. Onomatopoeia</h3>
+    <p>Words that imitate natural sounds.</p>
+    <p><strong>Example:</strong> “The bees buzzed, and the brook gurgled.”</p>
+
+    <h3>j. Symbolism</h3>
+    <p>Using objects, characters, or events to represent deeper meanings.</p>
+    <p><strong>Examples:</strong>  
+        A dove symbolizes peace;  
+        Darkness symbolizes evil.
+    </p>
+
+    <h2>3. Importance of Figures of Speech</h2>
+    <ul>
+        <li>Makes language expressive and engaging</li>
+        <li>Helps convey emotions and mental imagery effectively</li>
+        <li>Enhances literary style and artistic quality</li>
+        <li>Creates memorable and impactful messages</li>
+        <li>Deepens understanding of themes and messages</li>
+    </ul>
+
+    <h2>4. Steps for Using and Appreciating Figures of Speech</h2>
+    <ul>
+        <li>Identify figurative expressions in the text</li>
+        <li>Determine their literal and implied meanings</li>
+        <li>Examine their effect on the reader or audience</li>
+        <li>Relate them to theme, tone, or mood</li>
+        <li>Reflect on how they enhance style and meaning</li>
+    </ul>
+</div>
+<div class="Topic5">
+    <h1>TOPIC 5: READING AND APPRECIATION OF SELECTED NOVELS, PLAYS, AND POEMS (FULL NOTE)</h1>
+
+    <p>
+        In SS2, reading selected texts involves critical analysis and evaluation of literary works, 
+        building on SS1 foundations but with greater focus on themes, style, and social context.
+    </p>
+
+    <h2>1. Purpose of Reading Selected Texts</h2>
+    <ul>
+        <li>Develops critical thinking and literary analysis</li>
+        <li>Enhances language skills and vocabulary</li>
+        <li>Exposes students to different cultural, social, and historical contexts</li>
+        <li>Prepares for examinations and literary discussions</li>
+    </ul>
+
+    <h2>2. Steps in Reading and Appreciating Texts</h2>
+
+    <h3>Step 1: Preview the Text</h3>
+    <ul>
+        <li>Read the title, author, and summary (if available)</li>
+        <li>Predict possible themes and conflicts</li>
+    </ul>
+
+    <h3>Step 2: Read Thoroughly</h3>
+    <ul>
+        <li>Read carefully and note main events</li>
+        <li>Highlight important dialogue, descriptions, or phrases</li>
+    </ul>
+
+    <h3>Step 3: Identify Plot and Structure</h3>
+    <ul>
+        <li>Determine main plot, subplots, climax, and resolution</li>
+        <li>Note narrative techniques such as flashback, foreshadowing, or multiple perspectives</li>
+    </ul>
+
+    <h3>Step 4: Analyze Characters</h3>
+    <ul>
+        <li>Identify protagonist, antagonist, and supporting characters</li>
+        <li>Examine traits, development, relationships, and motivations</li>
+    </ul>
+
+    <h3>Step 5: Study Themes and Messages</h3>
+    <ul>
+        <li>Identify main and minor themes</li>
+        <li>Reflect on moral, social, or cultural lessons</li>
+    </ul>
+
+    <h3>Step 6: Examine Style and Language</h3>
+    <ul>
+        <li>Look for figurative language, imagery, symbolism, and tone</li>
+        <li>Analyze dialogue and the author’s choice of words</li>
+    </ul>
+
+    <h3>Step 7: Reflect on Cultural and Social Context</h3>
+    <ul>
+        <li>Consider how the text reflects society, traditions, and issues of its time</li>
+        <li>Compare with modern or personal experiences</li>
+    </ul>
+
+    <h2>3. Tips for Appreciating Novels, Plays, and Poems</h2>
+
+    <h3>Novels</h3>
+    <ul>
+        <li>Focus on plot, characters, setting, and theme</li>
+        <li>Study conflicts and their resolutions</li>
+    </ul>
+
+    <h3>Plays</h3>
+    <ul>
+        <li>Pay attention to dialogue, stage directions, and performance elements</li>
+        <li>Analyze climax, subplots, and dramatic irony</li>
+    </ul>
+
+    <h3>Poems</h3>
+    <ul>
+        <li>Read aloud to capture rhythm, rhyme, and tone</li>
+        <li>Analyze figurative language, imagery, and symbolism</li>
+    </ul>
+
+    <h2>4. Importance of Reading and Appreciation</h2>
+    <ul>
+        <li>Improves comprehension and interpretation skills</li>
+        <li>Enhances literary vocabulary and expression</li>
+        <li>Encourages moral and ethical reflection</li>
+        <li>Promotes cultural awareness and empathy</li>
+        <li>Prepares students for exams and creative writing</li>
+    </ul>
+</div>
+<div class="Topic6">
+    <h1>TOPIC 6: ADVANCED ORAL LITERATURE (FULL NOTE)</h1>
+
+    <p>
+        In SS2, oral literature study focuses on critical analysis of folktales, proverbs, riddles, myths, and songs, 
+        emphasizing cultural, moral, and social insights.
+    </p>
+
+    <h2>1. Meaning of Oral Literature</h2>
+    <p>
+        Oral literature is literature transmitted verbally, reflecting a community’s culture, values, and history. 
+        In SS2, emphasis is on:
+    </p>
+    <ul>
+        <li>Analyzing structure and themes</li>
+        <li>Understanding cultural, historical, and moral significance</li>
+        <li>Appreciating language, style, and performative aspects</li>
+    </ul>
+
+    <h2>2. Types of Oral Literature</h2>
+
+    <h3>a. Folktales</h3>
+    <ul>
+        <li><strong>Definition:</strong> Traditional stories that teach moral lessons or explain natural phenomena</li>
+        <li><strong>Advanced Features:</strong> Complex plots with twists and subplots, anthropomorphism, cultural symbolism</li>
+        <li><strong>Examples:</strong> Why the Tortoise’s Shell is Not Smooth, The Clever Monkey and the Crocodile</li>
+    </ul>
+
+    <h3>b. Proverbs</h3>
+    <ul>
+        <li><strong>Definition:</strong> Short, wise sayings conveying general truths or moral guidance</li>
+        <li><strong>Advanced Features:</strong> Use in dialogue, embedded in stories, highlights culture and social norms</li>
+        <li><strong>Examples:</strong> “A wise man learns more from his enemies than a fool from his friends.” 
+            “Wisdom is like a baobab tree; no one individual can embrace it.”
+        </li>
+    </ul>
+
+    <h3>c. Riddles</h3>
+    <ul>
+        <li><strong>Definition:</strong> Puzzles or metaphorical questions requiring clever thinking</li>
+        <li><strong>Advanced Features:</strong> Symbolic and multi-layered meanings, language play, cultural references</li>
+        <li><strong>Example:</strong> “I fly without wings. I cry without eyes. What am I?” → Cloud</li>
+    </ul>
+
+    <h3>d. Myths</h3>
+    <ul>
+        <li><strong>Definition:</strong> Stories explaining origins, customs, or natural events using gods, heroes, or supernatural beings</li>
+        <li><strong>Advanced Features:</strong> Rich symbolism and allegory, moral, social, and religious lessons</li>
+        <li><strong>Examples:</strong> Origin of the Sun and Moon, The First Rain and the Earth’s Plants</li>
+    </ul>
+
+    <h3>e. Songs</h3>
+    <ul>
+        <li><strong>Definition:</strong> Oral compositions using rhythm and melody to convey messages, emotions, or history</li>
+        <li><strong>Advanced Features:</strong> Integration with work, celebration, or ritual; use of metaphor, symbolism, repetition</li>
+        <li><strong>Examples:</strong> Lullabies, war songs, praise poetry (Oriki), Harvest songs, wedding or initiation songs</li>
+    </ul>
+
+    <h2>3. Steps for Oral Literature Appreciation</h2>
+    <ul>
+        <li>Listen Carefully – focus on language, tone, and rhythm</li>
+        <li>Analyze Structure – sequence, plot twists, and story patterns</li>
+        <li>Identify Themes – moral, social, historical, or cultural lessons</li>
+        <li>Examine Characters – humans, animals, or supernatural beings</li>
+        <li>Study Language and Style – proverbs, repetition, metaphors</li>
+        <li>Reflect on Cultural and Moral Significance – how it teaches values and preserves heritage</li>
+    </ul>
+
+    <h2>4. Importance of Advanced Oral Literature</h2>
+    <ul>
+        <li>Preserves cultural identity and history</li>
+        <li>Promotes ethical and moral understanding</li>
+        <li>Develops critical thinking and analytical skills</li>
+        <li>Enhances imagination, creativity, and linguistic ability</li>
+        <li>Encourages social cohesion and appreciation of traditions</li>
+        <li>Provides insight into human nature and societal values</li>
+    </ul>
+</div>
+<div class="Topic7">
+    <h1>TOPIC 7: COMPARATIVE STUDY OF NIGERIAN AND NON-AFRICAN LITERATURE (FULL NOTE)</h1>
+
+    <p>
+        This topic emphasizes comparing literary works from Nigeria and other countries to understand differences and 
+        similarities in style, themes, and cultural values.
+    </p>
+
+    <h2>1. Meaning of Comparative Literature</h2>
+    <p>
+        Comparative literature is the study of literature across cultures, countries, or languages to analyze:
+    </p>
+    <ul>
+        <li>Common themes and motifs</li>
+        <li>Differences in style and language</li>
+        <li>Cultural, social, and historical influences</li>
+    </ul>
+    <p>In SS2, the focus is on Nigerian vs non-African works.</p>
+
+    <h2>2. Nigerian Literature Features</h2>
+    <ul>
+        <li>Reflects African traditions, culture, and social values</li>
+        <li>Use of proverbs, oral expressions, and folklore</li>
+        <li>Themes include: colonialism, post-colonial struggles, family, leadership, and community issues</li>
+        <li>Language: blend of English and local idioms</li>
+        <li>Examples:
+            <ul>
+                <li>Novels: Things Fall Apart – Chinua Achebe</li>
+                <li>Drama: The Lion and the Jewel – Wole Soyinka</li>
+                <li>Poems: Abiku – Wole Soyinka</li>
+            </ul>
+        </li>
+    </ul>
+
+    <h2>3. Non-African Literature Features</h2>
+    <ul>
+        <li>Written outside Africa, often reflecting Western culture and values</li>
+        <li>Themes include: universal human experiences (love, ambition, betrayal), historical, political, or social commentary</li>
+        <li>Language: follows formal literary conventions</li>
+        <li>Style: often more individualistic and structured</li>
+        <li>Examples:
+            <ul>
+                <li>Novels: Pride and Prejudice – Jane Austen</li>
+                <li>Drama: Hamlet – William Shakespeare</li>
+                <li>Poems: The Raven – Edgar Allan Poe</li>
+            </ul>
+        </li>
+    </ul>
+
+    <h2>4. Points of Comparison</h2>
+    <table border="1">
+        <tr>
+            <th>Feature</th>
+            <th>Nigerian Literature</th>
+            <th>Non-African Literature</th>
+        </tr>
+        <tr>
+            <td>Culture & Setting</td>
+            <td>African, communal, traditional</td>
+            <td>Western, individualistic</td>
+        </tr>
+        <tr>
+            <td>Language & Style</td>
+            <td>Includes proverbs, idioms</td>
+            <td>Structured, formal English</td>
+        </tr>
+        <tr>
+            <td>Themes</td>
+            <td>Colonialism, family, community</td>
+            <td>Love, ambition, morality</td>
+        </tr>
+        <tr>
+            <td>Influence of Oral Traditions</td>
+            <td>Strong influence from folklore</td>
+            <td>Minimal or none</td>
+        </tr>
+        <tr>
+            <td>Moral & Social Lessons</td>
+            <td>Explicit, community-focused</td>
+            <td>Implicit, sometimes universal</td>
+        </tr>
+    </table>
+
+    <h2>5. Steps for Comparative Study</h2>
+    <ul>
+        <li>Identify texts from Nigerian and non-African literature</li>
+        <li>Analyze themes, characters, and plots</li>
+        <li>Compare writing style, language, and literary devices</li>
+        <li>Examine cultural, social, and moral perspectives</li>
+        <li>Draw conclusions about similarities and differences</li>
+    </ul>
+
+    <h2>6. Importance of Comparative Study</h2>
+    <ul>
+        <li>Enhances cultural awareness and global understanding</li>
+        <li>Develops critical thinking and analytical skills</li>
+        <li>Improves literary knowledge and vocabulary</li>
+        <li>Encourages appreciation of different literary styles</li>
+        <li>Prepares for examinations and literary discussions</li>
+    </ul>
+</div>
+
+{% endblock content %}

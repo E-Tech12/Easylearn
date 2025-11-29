@@ -1,0 +1,1689 @@
+{% extends "base.html" %}
+{% block title %}Science Class {% endblock title %}
+{% block content %} 
+
+<nav>
+  <ul class="nav-links">
+    <li class="dropdown">
+      <a href="#" class="dropbtn">Subjects ▼</a>
+      <div class="dropdown-content">
+        <a href="{{ url_for('science_bp.ss1_science') }}">Biology</a>
+        <a href="{{ url_for('science_bp.ss1phs') }}">Physics</a>
+        <a href="{{ url_for ('science_bp.ss1chm') }}">chemistry</a>
+      </div>
+    </li>
+  </ul>
+</nav>
+
+<div class="Topic1">
+    <h1>TOPIC 1: INTRODUCTION TO BIOLOGY</h1>
+
+    <h3>Meaning of Biology</h3>
+    <p>
+        Biology is the scientific study of life and living organisms. It seeks to understand how living things function, 
+        how they grow, reproduce, adapt, evolve, and how different organisms are classified.
+    </p>
+
+    <h3>What Biology Helps Us Understand</h3>
+    <ul>
+        <li>How living things function</li>
+        <li>How organisms grow, reproduce, and interact</li>
+        <li>How they adapt to their environment</li>
+        <li>How different organisms are classified</li>
+    </ul>
+
+    <h3>Branches of Biology</h3>
+
+    <h4>a. Botany</h4>
+    <ul>
+        <li>Study of plants</li>
+        <li>Examples: photosynthesis, plant reproduction</li>
+    </ul>
+
+    <h4>b. Zoology</h4>
+    <ul>
+        <li>Study of animals</li>
+        <li>Examples: animal behavior, reproduction</li>
+    </ul>
+
+    <h4>c. Microbiology</h4>
+    <ul>
+        <li>Study of micro-organisms</li>
+        <li>Examples: bacteria, viruses, fungi</li>
+    </ul>
+
+    <h4>d. Genetics</h4>
+    <ul>
+        <li>Study of heredity and variation</li>
+        <li>How traits are passed from parents to offspring</li>
+    </ul>
+
+    <h4>e. Ecology</h4>
+    <ul>
+        <li>Study of relationships between organisms and their environment</li>
+    </ul>
+
+    <h4>f. Anatomy</h4>
+    <ul>
+        <li>Study of body structure</li>
+    </ul>
+
+    <h4>g. Physiology</h4>
+    <ul>
+        <li>Study of how body parts function</li>
+    </ul>
+
+    <h3>Characteristics of Living Things (MR NIGER D)</h3>
+    <ul>
+        <li>Movement – Ability to change position</li>
+        <li>Respiration – Release of energy from food</li>
+        <li>Nutrition – Obtaining and using food</li>
+        <li>Irritability – Response to stimuli</li>
+        <li>Growth – Increase in size and complexity</li>
+        <li>Excretion – Removal of waste products</li>
+        <li>Reproduction – Ability to give rise to offspring</li>
+        <li>Death – End of life</li>
+    </ul>
+
+    <h3>Importance of Biology</h3>
+    <ul>
+        <li>Helps us understand living organisms</li>
+        <li>Improves health (medicine, pharmacy)</li>
+        <li>Enhances agriculture (farming, breeding)</li>
+        <li>Helps in environmental protection</li>
+        <li>Develops biotechnology (vaccines, enzymes)</li>
+        <li>Supports industries (food, cosmetics, drugs)</li>
+    </ul>
+
+    <h3>Biology and Other Subjects</h3>
+    <ul>
+        <li>With Chemistry: Biochemistry – study of chemical processes in living organisms</li>
+        <li>With Physics: Biophysics – biological structures and biomechanics</li>
+        <li>With Mathematics: Biostatistics – data analysis</li>
+        <li>With Geography: Ecology and environmental studies</li>
+    </ul>
+
+    <h3>Laboratory Rules and Safety</h3>
+    <ul>
+        <li>Do not eat or drink in the laboratory</li>
+        <li>Do not run inside the lab</li>
+        <li>Handle chemicals and specimens carefully</li>
+        <li>Wear protective gear (lab coat, gloves)</li>
+        <li>Report all accidents immediately</li>
+        <li>Wash hands after experiments</li>
+    </ul>
+
+    <h3>Laboratory Equipment & Uses</h3>
+    <ul>
+        <li><strong>Microscope:</strong> Observe microscopic organisms</li>
+        <li><strong>Petri dish:</strong> Culture microbes</li>
+        <li><strong>Test tube:</strong> Hold chemical/biological samples</li>
+        <li><strong>Measuring cylinder:</strong> Measure liquids</li>
+        <li><strong>Beaker:</strong> Mix or heat substances</li>
+        <li><strong>Dissecting kit:</strong> Plant/animal dissection</li>
+        <li><strong>Thermometer:</strong> Measure temperature</li>
+    </ul>
+
+    <h3>Scientific Methods</h3>
+    <ul>
+        <li>Observation</li>
+        <li>Problem identification</li>
+        <li>Hypothesis</li>
+        <li>Experimentation</li>
+        <li>Data collection</li>
+        <li>Analysis</li>
+        <li>Conclusion</li>
+        <li>Theory or law (if findings are repeatable)</li>
+    </ul>
+</div>
+
+<div class="Topic2">
+    <h1>TOPIC 2: ORGANIZATION OF LIFE</h1>
+
+    <h3>Levels of Organization</h3>
+    <p>
+        Life is organized in a hierarchical structure, starting from the smallest living unit to the complete organism. 
+        Levels increase in complexity from cell → tissue → organ → system → organism.
+    </p>
+
+    <h4>a. Cell</h4>
+    <ul>
+        <li>The basic structural and functional unit of life</li>
+        <li>Smallest unit capable of performing life processes</li>
+        <li>Examples: nerve cell, muscle cell, blood cell, root hair cell</li>
+    </ul>
+
+    <h4>b. Tissue</h4>
+    <ul>
+        <li>A group of similar cells performing a specific function</li>
+        <li><strong>Plant tissues:</strong> parenchyma, xylem, phloem</li>
+        <li><strong>Animal tissues:</strong> muscle tissue, nerve tissue, blood</li>
+    </ul>
+
+    <h4>c. Organ</h4>
+    <ul>
+        <li>A structure made up of different tissues working together</li>
+        <li><strong>Examples:</strong></li>
+        <li>Heart (muscle + nerve + connective tissues)</li>
+        <li>Leaf (epidermis + mesophyll + vascular tissue)</li>
+    </ul>
+
+    <h4>d. System</h4>
+    <ul>
+        <li>A group of organs working together to perform a major function</li>
+        <li>Examples: digestive system, circulatory system, respiratory system</li>
+    </ul>
+
+    <h4>e. Organism</h4>
+    <ul>
+        <li>A complete living thing capable of independent survival</li>
+        <li>Examples: humans, goats, fish, plants</li>
+    </ul>
+
+    <h3>Levels of Organization in Plants vs Animals</h3>
+
+    <h4>In Plants</h4>
+    <ul>
+        <li><strong>Cell:</strong> Parenchyma cell</li>
+        <li><strong>Tissue:</strong> Xylem, Phloem</li>
+        <li><strong>Organ:</strong> Root, Stem, Leaf</li>
+        <li><strong>System:</strong> Vascular system</li>
+        <li><strong>Organism:</strong> Mango tree</li>
+    </ul>
+
+    <h4>In Animals</h4>
+    <ul>
+        <li><strong>Cell:</strong> Nerve cell</li>
+        <li><strong>Tissue:</strong> Blood tissue</li>
+        <li><strong>Organ:</strong> Heart</li>
+        <li><strong>System:</strong> Circulatory system</li>
+        <li><strong>Organism:</strong> Man, goat</li>
+    </ul>
+
+    <h3>Complexity of Multicellular Organisms</h3>
+    <ul>
+        <li><strong>Specialization and differentiation:</strong> Cells develop into special types</li>
+        <li><strong>Division of labour:</strong> Each cell/tissue/organ performs a different job</li>
+        <li><strong>Interdependence:</strong> Cells depend on each other for survival</li>
+    </ul>
+
+    <h3>Cell Differentiation</h3>
+    <p>Process through which unspecialized cells become specialized in structure and function.</p>
+
+    <h4>Examples</h4>
+    <ul>
+        <li>Red blood cells → transport oxygen</li>
+        <li>Nerve cells → transmit impulses</li>
+        <li>Root hair cells → absorb water</li>
+    </ul>
+
+    <h4>Importance</h4>
+    <ul>
+        <li>Increases efficiency</li>
+        <li>Enables complexity in plants and animals</li>
+    </ul>
+
+    <h3>Cell Specialization & Examples</h3>
+    <ul>
+        <li><strong>Root hair cell:</strong> Long hair-like projection – absorbs water/minerals</li>
+        <li><strong>Red blood cell:</strong> No nucleus, haemoglobin – carries oxygen</li>
+        <li><strong>Muscle cell:</strong> Long and flexible – contraction & movement</li>
+        <li><strong>Nerve cell:</strong> Long axon – transmits impulses</li>
+        <li><strong>Guard cell:</strong> Kidney-shaped – controls stomatal opening</li>
+    </ul>
+
+    <h3>Division of Labour</h3>
+    <p>Different parts of an organism perform different functions for survival.</p>
+
+    <h4>Examples</h4>
+    <ul>
+        <li>Stomach digests food</li>
+        <li>Kidney removes wastes</li>
+        <li>Brain controls activities</li>
+        <li>Heart pumps blood</li>
+        <li>Leaves carry out photosynthesis</li>
+    </ul>
+
+    <h4>Importance of Division of Labour</h4>
+    <ul>
+        <li>Increases efficiency</li>
+        <li>Saves time and energy</li>
+        <li>Enhances survival</li>
+        <li>Enables the organism to perform many tasks at once</li>
+    </ul>
+
+    <h3>Advantages of Complex Organization</h3>
+    <ul>
+        <li>Better adaptation</li>
+        <li>Efficient functioning</li>
+        <li>Ability to grow larger</li>
+        <li>Division of labour improves survival</li>
+        <li>Specialization increases effectiveness</li>
+    </ul>
+
+    <h3>Disadvantages of Complex Organization</h3>
+    <ul>
+        <li>Damage to one organ can affect the entire system</li>
+        <li>Requires high energy</li>
+        <li>Slower reproduction than simple organisms</li>
+    </ul>
+
+    <h3>Summary</h3>
+    <p>
+        Life is organized from simple to complex: <strong>Cell → Tissue → Organ → System → Organism</strong>.  
+        This organization supports specialization, division of labour, and interdependence for efficient survival.
+    </p>
+</div>
+<div class="Topic3">
+    <h1>TOPIC 3: THE CELL</h1>
+
+    <h3>Meaning of a Cell</h3>
+    <p>
+        A cell is the smallest structural, functional, and biological unit of life. 
+        Every living organism is made up of one or more cells.
+    </p>
+    <ul>
+        <li><strong>Unicellular organisms:</strong> Made of one cell (Amoeba, Paramecium, Euglena)</li>
+        <li><strong>Multicellular organisms:</strong> Made of many cells (Man, Fish, Plants)</li>
+    </ul>
+
+    <h3>History of the Cell</h3>
+    <ul>
+        <li><strong>Robert Hooke (1665):</strong> Discovered cells by observing cork under microscope</li>
+        <li><strong>Schleiden & Schwann (1838–1839):</strong> Proposed Cell Theory</li>
+        <li><strong>Rudolf Virchow (1855):</strong> Stated that “All cells come from pre-existing cells”</li>
+    </ul>
+
+    <h3>Cell Theory</h3>
+    <ul>
+        <li>All living organisms are made up of one or more cells</li>
+        <li>The cell is the basic unit of life</li>
+        <li>All cells arise from pre-existing cells</li>
+    </ul>
+
+    <h3>Types of Cells</h3>
+
+    <h4>A. Prokaryotic Cells</h4>
+    <ul>
+        <li>Simple cells</li>
+        <li>No nucleus</li>
+        <li>No membrane-bound organelles</li>
+        <li>Examples: Bacteria, blue-green algae</li>
+    </ul>
+
+    <h4>B. Eukaryotic Cells</h4>
+    <ul>
+        <li>Complex cells</li>
+        <li>Have a true nucleus</li>
+        <li>Have membrane-bound organelles</li>
+        <li>Examples: Plants, Animals, Fungi, Protists</li>
+    </ul>
+
+    <h3>Cell Structure and Functions</h3>
+
+    <h4>Animal Cell</h4>
+    <ul>
+        <li><strong>Cell membrane:</strong> Controls substances entering/exiting the cell</li>
+        <li><strong>Cytoplasm:</strong> Site of chemical reactions</li>
+        <li><strong>Nucleus:</strong> Controls cell activities; contains DNA</li>
+        <li><strong>Mitochondrion:</strong> Releases energy (power house)</li>
+        <li><strong>Ribosomes:</strong> Protein synthesis</li>
+        <li><strong>Endoplasmic reticulum (ER):</strong> Transport of materials; rough ER makes proteins</li>
+        <li><strong>Golgi body:</strong> Packaging and secretion</li>
+        <li><strong>Lysosome:</strong> Digestion of worn-out organelles</li>
+        <li><strong>Centrioles:</strong> Cell division</li>
+    </ul>
+
+    <h4>Diagram (Description)</h4>
+    <p>
+        Imagine a round/oval shape containing a central nucleus, a surrounding cell membrane, scattered mitochondria, 
+        folded ER membranes, and a Golgi body near the ER.
+    </p>
+
+    <h4>Plant Cell</h4>
+    <ul>
+        <li><strong>Cell wall (cellulose):</strong> Protection and support</li>
+        <li><strong>Cell membrane:</strong> Controls entry and exit</li>
+        <li><strong>Chloroplast:</strong> Photosynthesis (contains chlorophyll)</li>
+        <li><strong>Vacuole (large):</strong> Storage of water, minerals, food</li>
+        <li><strong>Mitochondria:</strong> Energy release</li>
+        <li><strong>Nucleus:</strong> Controls activities</li>
+        <li><strong>Cytoplasm:</strong> Site of reactions</li>
+        <li><strong>Ribosomes:</strong> Protein synthesis</li>
+    </ul>
+
+    <h3>Key Differences Between Plant and Animal Cells</h3>
+    <ul>
+        <li><strong>Plant:</strong> Has cell wall | <strong>Animal:</strong> No cell wall</li>
+        <li><strong>Plant:</strong> Has chloroplast | <strong>Animal:</strong> No chloroplast</li>
+        <li><strong>Plant:</strong> Large vacuole | <strong>Animal:</strong> Small or no vacuole</li>
+        <li><strong>Plant:</strong> Regular shape | <strong>Animal:</strong> Irregular shape</li>
+        <li><strong>Plant:</strong> Makes its own food | <strong>Animal:</strong> Cannot make food</li>
+    </ul>
+
+    <h3>Specialized Cells and Their Functions</h3>
+    <ul>
+        <li><strong>Red blood cell:</strong> No nucleus, flexible – carries oxygen</li>
+        <li><strong>Nerve cell:</strong> Long axon – transmits impulses</li>
+        <li><strong>Muscle cell:</strong> Contractile proteins – movement</li>
+        <li><strong>Root hair cell:</strong> Long extension – absorbs water/minerals</li>
+        <li><strong>Sperm cell:</strong> Has tail – fertilization</li>
+        <li><strong>Xylem:</strong> Thick lignified walls – transports water</li>
+    </ul>
+
+    <h3>Cell as a Functional Unit</h3>
+    <ul>
+        <li>Nutrition</li>
+        <li>Respiration</li>
+        <li>Excretion</li>
+        <li>Growth</li>
+        <li>Reproduction</li>
+        <li>Transport of materials</li>
+    </ul>
+    <p>Cells work together to form tissues, organs, and systems.</p>
+
+    <h3>Cell Division</h3>
+
+    <h4>A. Mitosis</h4>
+    <ul>
+        <li>Occurs in body (somatic) cells</li>
+        <li>Produces two identical daughter cells</li>
+        <li>Used for growth, repair, and replacement</li>
+    </ul>
+
+    <h4>B. Meiosis</h4>
+    <ul>
+        <li>Occurs in reproductive organs (testes, ovaries)</li>
+        <li>Produces gametes (sperm & egg)</li>
+        <li>Produces four genetically different cells</li>
+        <li>Responsible for sexual reproduction</li>
+    </ul>
+
+    <h3>Importance of the Cell</h3>
+    <ul>
+        <li>Basic structural unit</li>
+        <li>Carries out life processes</li>
+        <li>Enables heredity and variation</li>
+        <li>Growth and development depend on cell division</li>
+        <li>All organisms originate from a single cell</li>
+    </ul>
+</div>
+<div class="Topic4">
+    <h1>TOPIC 4: THE MICROSCOPE</h1>
+
+    <h3>Meaning of a Microscope</h3>
+    <p>
+        A microscope is an instrument used to magnify small objects so they can be seen clearly.
+        Biologists use it to observe microorganisms, cell structures, tissues, and organelles.
+        The most common school microscope is the compound light microscope.
+    </p>
+
+    <h3>Types of Microscopes</h3>
+
+    <h4>A. Simple Microscope</h4>
+    <ul>
+        <li>Uses one lens</li>
+        <li>Low magnification</li>
+        <li>Examples: hand lens, magnifying glass</li>
+        <li>Used for leaves, insects, small objects</li>
+    </ul>
+
+    <h4>B. Compound Microscope</h4>
+    <ul>
+        <li>Uses two lenses (ocular & objective)</li>
+        <li>High magnification (up to 1000×)</li>
+        <li>Used to observe cells and microorganisms</li>
+    </ul>
+
+    <h4>C. Electron Microscope</h4>
+    <ul>
+        <li>Uses beams of electrons</li>
+        <li>Very high magnification (up to 500,000×)</li>
+        <li>Used to observe viruses and cell organelles in detail</li>
+    </ul>
+
+    <h3>Parts of the Compound Microscope and Their Functions</h3>
+
+    <h4>A. Optical Parts</h4>
+    <ul>
+        <li><strong>Eyepiece (ocular lens):</strong> Magnifies image (×5, ×10)</li>
+        <li><strong>Objective lenses:</strong> Main magnifying lenses (×4, ×10, ×40, ×100)</li>
+        <li><strong>Condenser:</strong> Focuses light on specimen</li>
+        <li><strong>Diaphragm:</strong> Regulates amount of light</li>
+        <li><strong>Mirror / Light source:</strong> Directs light to condenser</li>
+    </ul>
+
+    <h4>B. Mechanical Parts</h4>
+    <ul>
+        <li><strong>Body tube:</strong> Holds eyepiece and objective lenses</li>
+        <li><strong>Revolving nosepiece:</strong> Holds and rotates objective lenses</li>
+        <li><strong>Stage:</strong> Platform for placing slide</li>
+        <li><strong>Stage clips:</strong> Hold slide in place</li>
+        <li><strong>Coarse adjustment knob:</strong> Brings object into rough focus</li>
+        <li><strong>Fine adjustment knob:</strong> Sharpens the image</li>
+        <li><strong>Arm:</strong> Supports upper parts; used for carrying</li>
+        <li><strong>Base:</strong> Supports microscope</li>
+    </ul>
+
+    <h3>How to Use a Compound Microscope</h3>
+
+    <h4>Step 1: Setting Up</h4>
+    <ul>
+        <li>Place microscope on stable table</li>
+        <li>Adjust mirror toward light source</li>
+        <li>Lower the stage using the coarse knob</li>
+    </ul>
+
+    <h4>Step 2: Placing the Slide</h4>
+    <ul>
+        <li>Place slide on stage</li>
+        <li>Secure with stage clips</li>
+    </ul>
+
+    <h4>Step 3: Focusing (Low Power)</h4>
+    <ul>
+        <li>Select low-power objective (×4 or ×10)</li>
+        <li>Raise stage close to lens while looking from side</li>
+        <li>Look through eyepiece</li>
+        <li>Use coarse knob for rough focus</li>
+        <li>Use fine knob to sharpen</li>
+    </ul>
+
+    <h4>Step 4: High-Power Viewing</h4>
+    <ul>
+        <li>Switch to high-power (×40)</li>
+        <li>Use fine adjustment only</li>
+        <li>Adjust diaphragm for better lighting</li>
+    </ul>
+
+    <h3>Magnification of a Microscope</h3>
+    <p><strong>Total magnification = Eyepiece × Objective lens</strong></p>
+    <p>Example: ×10 eyepiece and ×40 objective = 400×</p>
+
+    <h3>Care and Maintenance of the Microscope</h3>
+    <ul>
+        <li>Carry with two hands (arm and base)</li>
+        <li>Keep away from dust and moisture</li>
+        <li>Clean lenses with lens paper</li>
+        <li>Do not touch lenses with fingers</li>
+        <li>Start with low power</li>
+        <li>Lower stage after use</li>
+        <li>Cover when not in use</li>
+    </ul>
+
+    <h3>Drawing of a Microscope (Description)</h3>
+    <ul>
+        <li>Eyepiece</li>
+        <li>Body tube</li>
+        <li>Revolving nosepiece</li>
+        <li>Objective lenses</li>
+        <li>Stage</li>
+        <li>Stage clips</li>
+        <li>Mirror/light source</li>
+        <li>Coarse & fine adjustment knobs</li>
+        <li>Arm</li>
+        <li>Base</li>
+    </ul>
+    <p>
+        <strong>Drawing rules:</strong> Use sharp pencil, no shading, draw large, label with straight lines, title below.
+    </p>
+
+    <h3>Differences Between Low and High Power Viewing</h3>
+    <ul>
+        <li><strong>Field of view:</strong> Low = Large | High = Small</li>
+        <li><strong>Brightness:</strong> Low = Brighter | High = Dimmer</li>
+        <li><strong>Detail:</strong> Low = Less | High = More</li>
+        <li><strong>Easier to focus?</strong> Low = Yes | High = No</li>
+        <li><strong>Use:</strong> Low = Scanning | High = Detailed viewing</li>
+    </ul>
+
+    <h3>Importance of the Microscope in Biology</h3>
+    <ul>
+        <li>Helps discover cells and microorganisms</li>
+        <li>Used in research and medicine</li>
+        <li>Enables disease diagnosis</li>
+        <li>Important in genetic and molecular studies</li>
+        <li>Aids classification and study of organisms</li>
+    </ul>
+</div>
+<div class="Topic5">
+    <h1>TOPIC 5: PLANT AND ANIMAL CELLS & TISSUES</h1>
+
+    <h3>Differences Between Plant and Animal Cells</h3>
+    <p>Plant and animal cells share many features, but they also have major differences:</p>
+    <ul>
+        <li><strong>Cell wall:</strong> Plant – Present (cellulose) | Animal – Absent</li>
+        <li><strong>Shape:</strong> Plant – Fixed/rectangular | Animal – Irregular</li>
+        <li><strong>Chloroplast:</strong> Plant – Present | Animal – Absent</li>
+        <li><strong>Vacuole:</strong> Plant – Large permanent | Animal – Small or none</li>
+        <li><strong>Mode of nutrition:</strong> Plant – Autotrophic | Animal – Heterotrophic</li>
+        <li><strong>Centrioles:</strong> Plant – Absent | Animal – Present</li>
+        <li><strong>Glycogen grain:</strong> Plant – Absent | Animal – Present</li>
+        <li><strong>Starch grain:</strong> Plant – Present | Animal – Absent</li>
+        <li><strong>Energy storage:</strong> Plant – Starch | Animal – Glycogen</li>
+        <li><strong>Plasmodesmata:</strong> Plant – Present | Animal – Rare/absent</li>
+        <li><strong>Lysosomes:</strong> Plant – Rare | Animal – Present</li>
+    </ul>
+
+    <h3>Plant Cell Structure (Detailed)</h3>
+    <ul>
+        <li><strong>Cell wall (cellulose):</strong> Gives shape, protection, support</li>
+        <li><strong>Cell membrane:</strong> Controls entry/exit of substances</li>
+        <li><strong>Cytoplasm:</strong> Site of metabolic reactions</li>
+        <li><strong>Chloroplast:</strong> Site of photosynthesis</li>
+        <li><strong>Vacuole:</strong> Stores water, salts, pigments</li>
+        <li><strong>Nucleus:</strong> Controls cell activities</li>
+        <li><strong>Mitochondria:</strong> Releases energy</li>
+        <li><strong>Ribosomes:</strong> Protein synthesis</li>
+    </ul>
+
+    <h3>Animal Cell Structure (Detailed)</h3>
+    <ul>
+        <li><strong>Cell membrane:</strong> Controls movement of materials</li>
+        <li><strong>Cytoplasm:</strong> Site of metabolic reactions</li>
+        <li><strong>Nucleus:</strong> Contains DNA and controls activities</li>
+        <li><strong>Mitochondria:</strong> Aerobic respiration</li>
+        <li><strong>Ribosomes:</strong> Makes proteins</li>
+        <li><strong>Lysosomes:</strong> Digests wastes and worn-out organelles</li>
+        <li><strong>Centrioles:</strong> Used in cell division</li>
+        <li><strong>Golgi apparatus:</strong> Packaging and secretion</li>
+    </ul>
+
+    <h3>Plant Tissues</h3>
+    <p>Plant tissues are grouped into simple and complex tissues.</p>
+
+    <h4>A. Simple Plant Tissues</h4>
+
+    <h4>1. Parenchyma</h4>
+    <ul>
+        <li>Thin-walled, living cells</li>
+        <li>Found in leaves, fruits, stems</li>
+        <li><strong>Functions:</strong> storage, photosynthesis, support</li>
+    </ul>
+
+    <h4>2. Collenchyma</h4>
+    <ul>
+        <li>Elongated cells with unevenly thickened walls</li>
+        <li>Provides flexible support</li>
+        <li>Found in young stems and leaves</li>
+    </ul>
+
+    <h4>3. Sclerenchyma</h4>
+    <ul>
+        <li>Thick, lignified walls</li>
+        <li>Dead at maturity</li>
+        <li>Provides rigid support</li>
+        <li>Found in seeds, shells, stems</li>
+    </ul>
+
+    <h4>B. Complex Plant Tissues</h4>
+
+    <h4>1. Xylem</h4>
+    <ul>
+        <li>Transports water and minerals</li>
+        <li>Provides support</li>
+        <li>Made of tracheids, vessels, and fibers</li>
+    </ul>
+
+    <h4>2. Phloem</h4>
+    <ul>
+        <li>Transports food (sucrose)</li>
+        <li>Made of sieve tubes and companion cells</li>
+    </ul>
+
+    <h3>Animal Tissues</h3>
+    <p>Animal tissues are grouped into four main types.</p>
+
+    <h4>A. Epithelial Tissue</h4>
+    <ul>
+        <li>Covers surfaces of organs and body</li>
+        <li>Types: squamous, cuboidal, columnar</li>
+        <li><strong>Functions:</strong> protection, secretion, absorption</li>
+    </ul>
+
+    <h4>B. Connective Tissue</h4>
+    <ul>
+        <li>Supports and binds other tissues</li>
+        <li><strong>Examples:</strong> bone, cartilage, blood, tendon, ligament, adipose tissue</li>
+    </ul>
+
+    <h4>C. Muscle Tissue</h4>
+    <ul>
+        <li>Responsible for movement</li>
+        <li><strong>Types:</strong> skeletal (voluntary), smooth (involuntary), cardiac (heart)</li>
+    </ul>
+
+    <h4>D. Nervous Tissue</h4>
+    <ul>
+        <li>Made of neurons</li>
+        <li>Transmits nerve impulses</li>
+        <li>Found in brain, spinal cord, nerves</li>
+    </ul>
+
+    <h3>Major Differences Between Plant and Animal Tissues</h3>
+    <ul>
+        <li>Plant tissues – mostly simple | Animal tissues – mostly complex</li>
+        <li>Plants are mostly stationary | Animals highly active</li>
+        <li>Plants have dead supporting tissues | Animals have living support tissues</li>
+        <li>Plants have photosynthetic tissues | Animals do not</li>
+        <li>Plant growth occurs at meristems only | Animals grow throughout body</li>
+    </ul>
+
+    <h3>Meristematic vs Permanent Tissues</h3>
+
+    <h4>A. Meristematic Tissues</h4>
+    <ul>
+        <li>Actively dividing</li>
+        <li>Found in root and shoot tips</li>
+        <li>Responsible for growth</li>
+    </ul>
+
+    <h4>B. Permanent Tissues</h4>
+    <ul>
+        <li>Formed from meristems</li>
+        <li>Do not divide</li>
+        <li>Examples: xylem, phloem, parenchyma</li>
+    </ul>
+
+    <h3>Adaptation of Specialized Cells</h3>
+    <ul>
+        <li><strong>Root hair cell:</strong> Long projection – absorbs water/minerals</li>
+        <li><strong>Xylem:</strong> Hollow, lignified – water transport</li>
+        <li><strong>Red blood cell:</strong> No nucleus – carries oxygen</li>
+        <li><strong>Neuron:</strong> Long axon – transmission of impulses</li>
+        <li><strong>Sperm:</strong> Tail – movement to egg</li>
+        <li><strong>Palisade cell:</strong> Many chloroplasts – photosynthesis</li>
+    </ul>
+
+    <h3>Functions of Tissues in Living Organisms</h3>
+
+    <h4>In Plants</h4>
+    <ul>
+        <li>Support</li>
+        <li>Transport</li>
+        <li>Photosynthesis</li>
+        <li>Storage</li>
+        <li>Protection</li>
+    </ul>
+
+    <h4>In Animals</h4>
+    <ul>
+        <li>Movement</li>
+        <li>Communication</li>
+        <li>Blood transport</li>
+        <li>Protection</li>
+        <li>Storage</li>
+    </ul>
+</div>
+<div class="Topic6">
+    <h1>TOPIC 6: CLASSIFICATION OF LIVING THINGS</h1>
+
+    <h3>Meaning of Classification</h3>
+    <p>Classification is the systematic grouping of living organisms based on their structure, function, evolutionary relationships, and genetic similarities. The purpose is to make the study of organisms easier, organized, and meaningful.</p>
+
+    <h3>Importance of Classification</h3>
+    <ul>
+        <li>Helps identify and name organisms</li>
+        <li>Shows evolutionary relationships</li>
+        <li>Avoids confusion (different local names)</li>
+        <li>Groups organisms with similar features</li>
+        <li>Helps scientists communicate globally</li>
+        <li>Makes the study of biology easier</li>
+    </ul>
+
+    <h3>Levels of Classification (Hierarchy)</h3>
+    <p>Major levels from highest → lowest:</p>
+    <ul>
+        <li>Kingdom</li>
+        <li>Phylum / Division</li>
+        <li>Class</li>
+        <li>Order</li>
+        <li>Family</li>
+        <li>Genus</li>
+        <li>Species</li>
+    </ul>
+    <p>Memory trick: King Philip Came Over For Good Soup</p>
+
+    <h3>Binomial Nomenclature (Scientific Naming)</h3>
+    <p>Developed by Carl Linnaeus. Each organism has two names:</p>
+    <ul>
+        <li><strong>Genus name:</strong> Always capitalized</li>
+        <li><strong>Species name:</strong> Always small letters</li>
+        <li>Both underlined or written in italics</li>
+    </ul>
+    <p>Examples:</p>
+    <ul>
+        <li>Homo sapiens → Human</li>
+        <li>Zea mays → Maize</li>
+        <li>Mangifera indica → Mango</li>
+    </ul>
+
+    <h3>Major Kingdoms of Living Organisms</h3>
+    <p>Modern biology recognizes five major kingdoms:</p>
+    <ul>
+        <li>Monera (Bacteria)</li>
+        <li>Protista (Protozoa, Algae)</li>
+        <li>Fungi (Yeast, Moulds, Mushrooms)</li>
+        <li>Plantae (Plants)</li>
+        <li>Animalia (Animals)</li>
+    </ul>
+
+    <h4>Kingdom Monera (Prokaryotes)</h4>
+    <ul>
+        <li>Unicellular</li>
+        <li>No nucleus (prokaryotic)</li>
+        <li>Asexual reproduction</li>
+        <li>Examples: Bacteria, Blue-green algae</li>
+        <li>Importance: Some cause disease, some used in fermentation, decompose organic matter</li>
+    </ul>
+
+    <h4>Kingdom Protista</h4>
+    <ul>
+        <li>Eukaryotic</li>
+        <li>Mostly unicellular</li>
+        <li>Live in water</li>
+        <li>Examples: Amoeba, Paramecium, Euglena, Algae</li>
+        <li>Importance: Produce oxygen (algae), food for aquatic animals, some cause diseases (Plasmodium → malaria)</li>
+    </ul>
+
+    <h4>Kingdom Fungi</h4>
+    <ul>
+        <li>Eukaryotic</li>
+        <li>Non-green (no chlorophyll)</li>
+        <li>Saprophytic (absorb food)</li>
+        <li>Unicellular or multicellular</li>
+        <li>Examples: Mushrooms, Moulds, Yeast, Penicillium</li>
+        <li>Importance: Positive – bread making, antibiotics; Negative – diseases, spoil food</li>
+    </ul>
+
+    <h4>Kingdom Plantae</h4>
+    <ul>
+        <li>Multicellular</li>
+        <li>Food producers (photosynthesis)</li>
+        <li>Have cell walls</li>
+        <li>Examples: Mosses, Ferns, Flowering plants</li>
+        <li>Importance: Food production, habitat for animals, oxygen production</li>
+    </ul>
+
+    <h4>Kingdom Animalia</h4>
+    <ul>
+        <li>Multicellular</li>
+        <li>Heterotrophic (cannot make food)</li>
+        <li>No cell wall</li>
+        <li>Examples: Man, Fish, Insects, Birds, Reptiles</li>
+        <li>Importance: Food, pollination, ecological balance</li>
+    </ul>
+
+    <h3>Vertebrates and Invertebrates</h3>
+
+    <h4>A. Vertebrates (With Backbone)</h4>
+    <ul>
+        <li>Grouped into 5 classes: Pisces, Amphibia, Reptilia, Aves, Mammalia</li>
+        <li>Characteristics: Have backbone, well-developed sensory organs, complex systems</li>
+    </ul>
+
+    <h4>B. Invertebrates (Without Backbone)</h4>
+    <ul>
+        <li>Examples: Insects, Snails, Earthworms, Crabs, Jellyfish</li>
+        <li>Characteristics: No backbone, simple organisms, many reproduce rapidly</li>
+    </ul>
+
+    <h3>Classification of Some Common Organisms</h3>
+    <ul>
+        <li><strong>Maize Plant:</strong> Kingdom – Plantae, Division – Angiospermae, Class – Monocotyledonae, Genus – Zea, Species – mays</li>
+        <li><strong>Human:</strong> Kingdom – Animalia, Phylum – Chordata, Class – Mammalia, Genus – Homo, Species – sapiens</li>
+        <li><strong>Housefly:</strong> Kingdom – Animalia, Class – Insecta, Order – Diptera</li>
+    </ul>
+
+    <h3>Tools Used in Classification</h3>
+    <ul>
+        <li>Microscope</li>
+        <li>Hand lens</li>
+        <li>Keys (identification guides)</li>
+        <li>Charts</li>
+        <li>Field guides</li>
+    </ul>
+</div>
+<div class="Topic7">
+    <h1>TOPIC 7: ECOLOGY & COMPONENTS OF THE ENVIRONMENT</h1>
+
+    <h3>Meaning of Ecology</h3>
+    <p>Ecology is the branch of biology that studies the relationship between living organisms and their environment. It helps us understand how plants, animals, and microorganisms interact with each other and with their surroundings.</p>
+
+    <h3>Basic Ecological Terms</h3>
+    <ul>
+        <li><strong>Habitat:</strong> The natural home of an organism. Examples: Fish → water, Lion → savanna, Termite → soil</li>
+        <li><strong>Population:</strong> A group of organisms of the same species living in an area.</li>
+        <li><strong>Community:</strong> Different populations living together.</li>
+        <li><strong>Ecosystem:</strong> A system made up of living organisms (biotic) and their physical environment (abiotic) interacting together. Examples: forest ecosystem, pond ecosystem.</li>
+        <li><strong>Biosphere:</strong> The part of the earth where life exists.</li>
+    </ul>
+
+    <h3>Components of the Environment</h3>
+
+    <h4>A. Biotic Components (Living Things)</h4>
+    <ul>
+        <li><strong>Producers (Autotrophs):</strong> Make their own food through photosynthesis. Examples: green plants, algae</li>
+        <li><strong>Consumers (Heterotrophs):</strong> Depend on other organisms for food
+            <ul>
+                <li>Primary consumers: plant eaters (goat, rabbit)</li>
+                <li>Secondary consumers: eat primary consumers (lizard, frog)</li>
+                <li>Tertiary consumers: top predators (lion, eagle)</li>
+            </ul>
+        </li>
+        <li><strong>Decomposers:</strong> Break down dead organisms. Examples: bacteria, fungi</li>
+    </ul>
+
+    <h4>B. Abiotic Components (Non-living Things)</h4>
+    <ul>
+        <li><strong>Climatic factors:</strong> Temperature, Rainfall, Wind, Humidity, Light intensity, Pressure</li>
+        <li><strong>Edaphic factors:</strong> Soil-related factors like soil pH, type, texture, mineral content, water retention</li>
+        <li><strong>Topographic factors:</strong> Elevation, Slope, Water bodies</li>
+    </ul>
+
+    <h3>Types of Habitats</h3>
+    <ul>
+        <li><strong>Aquatic Habitat:</strong> Freshwater (ponds, rivers), Marine (seas, oceans)</li>
+        <li><strong>Terrestrial Habitat:</strong> Forest, Grassland, Desert</li>
+        <li><strong>Arboreal Habitat:</strong> Organisms living on trees (birds, monkeys)</li>
+        <li><strong>Aerial Habitat:</strong> Flying organisms (bats, birds)</li>
+    </ul>
+
+    <h3>Major Ecosystems</h3>
+    <ul>
+        <li><strong>Forest Ecosystem:</strong> High rainfall, dense trees; Organisms: monkeys, birds, insects; Producers: trees, shrubs</li>
+        <li><strong>Grassland/Savanna Ecosystem:</strong> Tall grasses, scattered trees; Animals: elephants, lions, antelopes</li>
+        <li><strong>Desert Ecosystem:</strong> Very little rainfall; Organisms: camels, cactus</li>
+        <li><strong>Freshwater Ecosystem:</strong> Lakes, rivers, streams; Organisms: fish, algae, snails</li>
+    </ul>
+
+    <h3>Feeding Relationships</h3>
+    <ul>
+        <li><strong>Food Chain:</strong> Transfer of energy from producers → consumers. Example: Grass → Grasshopper → Frog → Snake → Eagle</li>
+        <li><strong>Food Web:</strong> A network of interconnected food chains.</li>
+        <li><strong>Trophic Levels:</strong> 1st level: Producers, 2nd: Herbivores, 3rd: Carnivores, 4th: Top predators</li>
+        <li><strong>Energy Flow:</strong> One-way from sun → producers → consumers. 10% Rule: Only 10% of energy is transferred to the next level.</li>
+    </ul>
+
+    <h3>Adaptations of Organisms to Their Environment</h3>
+    <ul>
+        <li><strong>Plants:</strong> Desert plants – thick stems (cactus), Mangrove – breathing roots, Aquatic plants – large air spaces</li>
+        <li><strong>Animals:</strong> Camels – store fat in humps, Fish – gills, Birds – hollow bones, Frogs – moist skin</li>
+    </ul>
+
+    <h3>Ecological Management</h3>
+    <ul>
+        <li>Prevent indiscriminate bush burning</li>
+        <li>Avoid pollution</li>
+        <li>Practice afforestation</li>
+        <li>Control overgrazing</li>
+        <li>Protect wildlife</li>
+    </ul>
+
+    <h3>Human Impact on the Environment</h3>
+    <ul>
+        <li><strong>Positive Impacts:</strong> Reforestation, Wildlife protection, Environmental laws</li>
+        <li><strong>Negative Impacts:</strong> Pollution, Deforestation, Overhunting, Oil spillage, Urbanization</li>
+    </ul>
+
+    <h3>Ecological Instruments and Their Uses</h3>
+    <ul>
+        <li>Thermometer – Temperature measurement</li>
+        <li>Hygrometer – Humidity measurement</li>
+        <li>Rain gauge – Rainfall measurement</li>
+        <li>Light meter – Light intensity</li>
+        <li>Anemometer – Wind speed</li>
+        <li>Soil auger – Collect soil sample</li>
+    </ul>
+</div>
+<div class="Topic8">
+    <h1>TOPIC 8: NUTRITION IN LIVING ORGANISMS</h1>
+
+    <h3>Meaning of Nutrition</h3>
+    <p>Nutrition is the process by which living organisms obtain and utilize food for energy, growth, repair, and maintenance of life. All organisms need food to survive, but they differ in how they obtain it.</p>
+
+    <h3>Types (Modes) of Nutrition</h3>
+    
+    <h4>A. Autotrophic Nutrition</h4>
+    <p>Organisms manufacture their own food from simple inorganic substances (CO₂ and water).</p>
+    <ul>
+        <li><strong>Photosynthesis:</strong> Food is produced using sunlight. Occurs in green plants and some protists (algae).<br>Equation: 6CO₂ + 6H₂O → (sunlight) → C₆H₁₂O₆ + 6O₂</li>
+        <li><strong>Chemosynthesis:</strong> Food made using chemical energy, not sunlight. Occurs in nitrifying bacteria.</li>
+    </ul>
+
+    <h4>B. Heterotrophic Nutrition</h4>
+    <p>Organisms cannot make their own food and depend on plants or animals.</p>
+    <ul>
+        <li><strong>Holozoic Nutrition:</strong> Feeding by ingestion, digestion, and absorption. Examples: humans, animals, insects.</li>
+        <li><strong>Saprophytic Nutrition:</strong> Feeding on dead and decaying matter. Examples: fungi, some bacteria.</li>
+        <li><strong>Parasitic Nutrition:</strong> Feeding on a host organism, causing harm. Examples: tapeworm, Plasmodium, dodder plant.</li>
+        <li><strong>Symbiosis (Mutualism):</strong> Two organisms live together and both benefit. Examples: lichen (algae + fungi), termites + protozoa.</li>
+    </ul>
+
+    <h3>Classes of Food (Nutrients)</h3>
+    <table border="1">
+        <tr>
+            <th>Nutrient</th>
+            <th>Function</th>
+            <th>Sources</th>
+        </tr>
+        <tr>
+            <td>Carbohydrates</td>
+            <td>Energy</td>
+            <td>Yam, rice, cassava, bread</td>
+        </tr>
+        <tr>
+            <td>Proteins</td>
+            <td>Growth & repair</td>
+            <td>Meat, fish, beans, eggs</td>
+        </tr>
+        <tr>
+            <td>Fats & Oils</td>
+            <td>Energy, insulation</td>
+            <td>Butter, palm oil, nuts</td>
+        </tr>
+        <tr>
+            <td>Vitamins</td>
+            <td>Protection, immunity</td>
+            <td>Fruits, vegetables</td>
+        </tr>
+        <tr>
+            <td>Mineral salts</td>
+            <td>Healthy bones, teeth, blood</td>
+            <td>Iron, calcium</td>
+        </tr>
+        <tr>
+            <td>Water</td>
+            <td>Transport, digestion, temperature regulation</td>
+            <td>Drinks, fruits</td>
+        </tr>
+    </table>
+
+    <h3>Balanced Diet</h3>
+    <p>A balanced diet contains the right quantities of all nutrients needed by the body.</p>
+    <ul>
+        <li>Good growth</li>
+        <li>Healthy skin</li>
+        <li>Strong bones</li>
+        <li>Resistance to diseases</li>
+        <li>Energy</li>
+        <li>Good functioning of organs</li>
+    </ul>
+
+    <h3>Malnutrition</h3>
+    <ul>
+        <li><strong>Protein Deficiency (Kwashiorkor):</strong> Swollen belly, thin limbs, reddish hair, edema</li>
+        <li><strong>Energy Deficiency (Marasmus):</strong> Severe weight loss, sunken eyes, weakness, thin body</li>
+    </ul>
+
+    <h3>Mineral Deficiency Diseases</h3>
+    <table border="1">
+        <tr>
+            <th>Mineral</th>
+            <th>Deficiency Disease</th>
+            <th>Symptoms</th>
+        </tr>
+        <tr>
+            <td>Iron</td>
+            <td>Anaemia</td>
+            <td>Weakness, pale skin</td>
+        </tr>
+        <tr>
+            <td>Calcium</td>
+            <td>Rickets</td>
+            <td>Soft bones, bow legs</td>
+        </tr>
+        <tr>
+            <td>Iodine</td>
+            <td>Goitre</td>
+            <td>Swollen neck</td>
+        </tr>
+        <tr>
+            <td>Vitamin C</td>
+            <td>Scurvy</td>
+            <td>Bleeding gums</td>
+        </tr>
+        <tr>
+            <td>Vitamin D</td>
+            <td>Rickets</td>
+            <td>Weak bones</td>
+        </tr>
+    </table>
+
+    <h3>Food Tests (Practical)</h3>
+    <ul>
+        <li><strong>Test for Starch:</strong> Iodine solution → Blue-black if positive</li>
+        <li><strong>Test for Glucose:</strong> Benedict’s solution + heat → Brick-red if positive</li>
+        <li><strong>Test for Protein:</strong> Biuret solution → Purple/violet if positive</li>
+        <li><strong>Test for Fats:</strong> Brown paper test → Translucent mark if positive</li>
+    </ul>
+
+    <h3>Nutrition in Green Plants</h3>
+    <p>Green plants produce food through photosynthesis.</p>
+    <ul>
+        <li><strong>Requirements:</strong> Light, Chlorophyll, Carbon dioxide, Water</li>
+        <li><strong>Products:</strong> Glucose, Oxygen</li>
+    </ul>
+
+    <h3>Structure of a Leaf Related to Photosynthesis</h3>
+    <ul>
+        <li>Broad → absorbs more light</li>
+        <li>Thin → gases diffuse easily</li>
+        <li>Veins → transport water & food</li>
+        <li>Chloroplasts → contain chlorophyll</li>
+        <li>Stomata → gas exchange</li>
+    </ul>
+
+    <h3>Adaptations of Carnivorous Plants</h3>
+    <p>Examples: Venus flytrap, Pitcher plant</p>
+    <ul>
+        <li>Trap insects</li>
+        <li>Secrete digestive enzymes</li>
+        <li>Obtain nitrogen from insects</li>
+    </ul>
+
+    <h3>Feeding in Animals</h3>
+    <ul>
+        <li><strong>Herbivores:</strong> Flat teeth for grinding, long intestines</li>
+        <li><strong>Carnivores:</strong> Sharp teeth, strong claws</li>
+        <li><strong>Omnivores:</strong> Eat both plant and animal matter. Examples: Humans, monkeys, bears</li>
+    </ul>
+</div>
+<div class="Topic9">
+    <h1>TOPIC 9: TRANSPORT SYSTEMS IN PLANTS AND ANIMALS</h1>
+
+    <h3>Meaning of Transport System</h3>
+    <p>The transport system refers to the structures and mechanisms through which fluids, nutrients, gases, and waste products are moved from one part of the organism to another. Transport is necessary for survival because no single cell is close to all resources.</p>
+
+    <h3>Transport in Plants</h3>
+    <p>Plants transport water, mineral salts, manufactured food, and hormones.</p>
+    <ul>
+        <li><strong>Xylem:</strong> Transports water and mineral salts upward from roots to leaves. Made of vessels and tracheids. Thick, lignified walls provide support. Transport is one-way (root → leaves).</li>
+        <li><strong>Phloem:</strong> Transports manufactured food (sucrose) from leaves to other parts. Made of sieve tubes + companion cells. Transport is two-way.</li>
+    </ul>
+
+    <h3>Processes Involved in Plant Transport</h3>
+    <ul>
+        <li><strong>Osmosis:</strong> Movement of water from low solute concentration to high solute concentration through a semipermeable membrane.</li>
+        <li><strong>Diffusion:</strong> Movement of molecules from high concentration to low concentration.</li>
+        <li><strong>Active Transport:</strong> Movement of particles against concentration gradient using energy (ATP).</li>
+    </ul>
+
+    <h3>Uptake of Water and Minerals by Plants</h3>
+    <p><strong>Root Hair Cells Adaptations:</strong> Long, narrow (large surface area), thin walls (easy diffusion), many mitochondria (energy for active transport).</p>
+
+    <h3>Movement of Water in Xylem (Transpiration Stream)</h3>
+    <ol>
+        <li>Water enters root hairs by osmosis</li>
+        <li>Moves into cortex</li>
+        <li>Into xylem vessels</li>
+        <li>Rises through stem</li>
+        <li>Reaches leaves</li>
+        <li>Lost into the atmosphere (transpiration)</li>
+    </ol>
+
+    <h3>Transpiration</h3>
+    <p>Transpiration is the loss of water vapour from the stomata of leaves.</p>
+    <ul>
+        <li><strong>Importance:</strong> Helps in cooling, maintains water movement (transpiration pull), nutrient transport, plant turgidity.</li>
+        <li><strong>Factors affecting:</strong> Light, Temperature, Wind, Humidity, Leaf size</li>
+    </ul>
+
+    <h3>Translocation</h3>
+    <p>Movement of manufactured food in plants through the phloem. Can move upward and downward in the form of sucrose. Process requires energy.</p>
+
+    <h3>Transport in Animals</h3>
+    <p>Animals transport gases, nutrients, hormones, and waste products through blood, lymph, heart, and blood vessels.</p>
+
+    <h3>Components of the Circulatory System</h3>
+    <h4>1. Heart</h4>
+    <p>Muscular pump made of cardiac muscle, divided into four chambers: Right atrium, Right ventricle, Left atrium, Left ventricle.</p>
+
+    <h4>2. Blood Vessels</h4>
+    <table border="1">
+        <tr>
+            <th>Vessel</th>
+            <th>Function</th>
+            <th>Features</th>
+        </tr>
+        <tr>
+            <td>Arteries</td>
+            <td>Carry blood away from heart</td>
+            <td>Thick walls, high pressure</td>
+        </tr>
+        <tr>
+            <td>Veins</td>
+            <td>Carry blood towards the heart</td>
+            <td>Valves present, low pressure</td>
+        </tr>
+        <tr>
+            <td>Capillaries</td>
+            <td>Exchange of materials</td>
+            <td>Very thin walls</td>
+        </tr>
+    </table>
+
+    <h3>Blood and Its Components</h3>
+    <ul>
+        <li><strong>Plasma:</strong> Liquid part of blood; transports nutrients, hormones, waste</li>
+        <li><strong>Red Blood Cells (Erythrocytes):</strong> Contain haemoglobin; transport oxygen; no nucleus</li>
+        <li><strong>White Blood Cells (Leucocytes):</strong> Fight diseases; have a nucleus; types: lymphocytes, phagocytes</li>
+        <li><strong>Platelets:</strong> Help in blood clotting</li>
+    </ul>
+
+    <h3>The Heartbeat and Circulation Types</h3>
+    <ul>
+        <li><strong>Single Circulation:</strong> Seen in fish; blood passes through heart once per cycle</li>
+        <li><strong>Double Circulation:</strong> Seen in mammals; blood passes through heart twice per cycle:
+            <ul>
+                <li>Pulmonary circulation: heart → lungs → heart</li>
+                <li>Systemic circulation: heart → body → heart</li>
+            </ul>
+        </li>
+    </ul>
+
+    <h3>Lymphatic System</h3>
+    <p><strong>Components:</strong> Lymph, lymph vessels, lymph nodes</p>
+    <p><strong>Functions:</strong> Returns excess tissue fluid, helps in immunity, transports fats</p>
+
+    <h3>Comparison of Plant and Animal Transport</h3>
+    <table border="1">
+        <tr>
+            <th>Feature</th>
+            <th>Plants</th>
+            <th>Animals</th>
+        </tr>
+        <tr>
+            <td>Transport medium</td>
+            <td>Sap</td>
+            <td>Blood, lymph</td>
+        </tr>
+        <tr>
+            <td>Pump</td>
+            <td>No pump</td>
+            <td>Heart</td>
+        </tr>
+        <tr>
+            <td>Speed</td>
+            <td>Slow</td>
+            <td>Fast</td>
+        </tr>
+        <tr>
+            <td>Vessels</td>
+            <td>Xylem, phloem</td>
+            <td>Arteries, veins, capillaries</td>
+        </tr>
+        <tr>
+            <td>Direction</td>
+            <td>Xylem (one-way), Phloem (both ways)</td>
+            <td>Bidirectional</td>
+        </tr>
+    </table>
+
+    <h3>Disorders of the Circulatory System</h3>
+    <ul>
+        <li><strong>Hypertension:</strong> Very high blood pressure; caused by stress, obesity, salt</li>
+        <li><strong>Anaemia:</strong> Low red blood cells; caused by iron deficiency</li>
+        <li><strong>Leukemia:</strong> Cancer of white blood cells</li>
+        <li><strong>Stroke:</strong> Blocked blood supply to the brain</li>
+        <li><strong>Heart Attack:</strong> Blocked coronary arteries</li>
+    </ul>
+</div>
+
+<div class="Topic10">
+    <h1>TOPIC 10: RESPIRATION IN PLANTS AND ANIMALS</h1>
+
+    <h3>Meaning of Respiration</h3>
+    <p>Respiration is the biological process by which living organisms release energy from food (mainly glucose), usually in the presence of oxygen, to carry out life activities.</p>
+    <p><strong>Equation:</strong> Glucose + Oxygen → Carbon dioxide + Water + Energy (ATP)</p>
+
+    <h3>Types of Respiration</h3>
+    <h4>A. Aerobic Respiration</h4>
+    <ul>
+        <li>Requires oxygen</li>
+        <li>Glucose completely broken down into carbon dioxide and water</li>
+        <li>Produces large amount of energy (~36–38 ATP per glucose molecule)</li>
+        <li><strong>Equation:</strong> C6H12O6 + 6O2 → 6CO2 + 6H2O + Energy</li>
+        <li>Examples: Most animals, plants</li>
+    </ul>
+
+    <h4>B. Anaerobic Respiration</h4>
+    <ul>
+        <li>Occurs without oxygen</li>
+        <li>Glucose partially broken down</li>
+        <li>Produces less energy (~2 ATP per glucose)</li>
+        <li>Leads to toxic by-products</li>
+        <li>Examples:
+            <table border="1">
+                <tr><th>Organism</th><th>Product</th></tr>
+                <tr><td>Yeast</td><td>Ethanol + CO2</td></tr>
+                <tr><td>Muscle cells (humans)</td><td>Lactic acid</td></tr>
+                <tr><td>Some bacteria</td><td>Lactic acid</td></tr>
+            </table>
+        </li>
+    </ul>
+
+    <h3>Respiration in Plants</h3>
+    <ul>
+        <li><strong>Aerobic:</strong> Glucose + O2 → CO2 + H2O + Energy. Occurs in all living plant cells. Provides energy for growth, transport of nutrients, and photosynthesis.</li>
+        <li><strong>Anaerobic:</strong> Happens in waterlogged soils. Glucose → Ethanol + CO2 + Energy.</li>
+    </ul>
+
+    <h3>Respiration in Animals</h3>
+    <ul>
+        <li><strong>Aerobic Respiration:</strong> Occurs in lungs (oxygen intake) and cells (mitochondria). Produces ATP for movement, growth, repair, and maintaining body temperature.</li>
+        <li><strong>Anaerobic Respiration:</strong> Happens during vigorous exercise when oxygen is limited. Glucose → Lactic acid + Energy. Causes muscle fatigue and cramps.</li>
+    </ul>
+
+    <h3>Organs Involved in Respiration</h3>
+    <table border="1">
+        <tr><th>Organ</th><th>Function</th></tr>
+        <tr><td>Nose</td><td>Air intake, filters dust</td></tr>
+        <tr><td>Trachea</td><td>Passage of air</td></tr>
+        <tr><td>Bronchi</td><td>Split air to lungs</td></tr>
+        <tr><td>Lungs</td><td>Site of gas exchange</td></tr>
+        <tr><td>Alveoli</td><td>Tiny sacs for diffusion of O2 and CO2</td></tr>
+        <tr><td>Diaphragm</td><td>Muscle for breathing</td></tr>
+    </table>
+
+    <h3>Mechanism of Breathing in Humans</h3>
+    <ul>
+        <li><strong>Inspiration (Inhalation):</strong> Diaphragm contracts and moves downward; ribcage moves upward and outward; air is drawn into lungs.</li>
+        <li><strong>Expiration (Exhalation):</strong> Diaphragm relaxes and moves upward; ribcage moves downward and inward; air is expelled from lungs.</li>
+    </ul>
+
+    <h3>Characteristics of Efficient Gas Exchange</h3>
+    <ul>
+        <li>Thin respiratory surfaces</li>
+        <li>Moist surface</li>
+        <li>Large surface area</li>
+        <li>Rich blood supply</li>
+    </ul>
+
+    <h3>Differences Between Aerobic and Anaerobic Respiration</h3>
+    <table border="1">
+        <tr>
+            <th>Feature</th>
+            <th>Aerobic</th>
+            <th>Anaerobic</th>
+        </tr>
+        <tr><td>Oxygen</td><td>Required</td><td>Not required</td></tr>
+        <tr><td>End products</td><td>CO2 + H2O</td><td>Lactic acid or Ethanol + CO2</td></tr>
+        <tr><td>Energy yield</td><td>High (36–38 ATP)</td><td>Low (2 ATP)</td></tr>
+        <tr><td>Location</td><td>Mitochondria</td><td>Cytoplasm</td></tr>
+        <tr><td>Examples</td><td>Humans at rest</td><td>Humans during sprinting, yeast fermentation</td></tr>
+    </table>
+
+    <h3>Importance of Respiration</h3>
+    <ul>
+        <li>Provides energy for movement</li>
+        <li>Maintains body temperature</li>
+        <li>Supports growth and repair</li>
+        <li>Powers active transport</li>
+        <li>Keeps cells alive</li>
+    </ul>
+
+    <h3>Disorders Related to Respiration</h3>
+    <table border="1">
+        <tr><th>Disorder</th><th>Cause</th><th>Symptoms</th></tr>
+        <tr><td>Asthma</td><td>Allergens, dust</td><td>Difficulty breathing, wheezing</td></tr>
+        <tr><td>Pneumonia</td><td>Bacteria/virus</td><td>Fever, chest pain, cough</td></tr>
+        <tr><td>Tuberculosis (TB)</td><td>Mycobacterium</td><td>Persistent cough, weight loss</td></tr>
+        <tr><td>Bronchitis</td><td>Infection, smoking</td><td>Cough, mucus production</td></tr>
+    </table>
+</div>
+<div class="Topic11">
+    <h1>TOPIC 11: EXCRETION IN PLANTS AND ANIMALS</h1>
+
+    <h3>Meaning of Excretion</h3>
+    <p>Excretion is the process by which living organisms remove metabolic waste products from their body to maintain internal balance (homeostasis).</p>
+    <p><strong>Difference from Egestion:</strong></p>
+    <ul>
+        <li><strong>Excretion:</strong> Removal of metabolic waste (CO₂, urea)</li>
+        <li><strong>Egestion:</strong> Removal of undigested food</li>
+    </ul>
+
+    <h3>Excretion in Plants</h3>
+    <p>Plants produce metabolic wastes such as oxygen (by-product of photosynthesis), CO₂ (by-product of respiration), resins, gums, salts, tannins.</p>
+
+    <h4>Methods of Excretion in Plants</h4>
+    <ul>
+        <li><strong>Through Stomata:</strong> Gases like O₂ and CO₂ released</li>
+        <li><strong>Through Lenticels:</strong> Found on stems; release gases and water vapor</li>
+        <li><strong>Through Leaves (Guttation):</strong> Excretion of water droplets containing salts</li>
+        <li><strong>Storage:</strong> In dead leaves, bark, resin, gum – non-toxic waste accumulation</li>
+    </ul>
+
+    <h3>Excretion in Animals</h3>
+    <p>Animals produce waste mainly from cellular metabolism, protein metabolism (ammonia, urea, uric acid), and breakdown of hemoglobin (bilirubin).</p>
+
+    <h4>Excretory Products</h4>
+    <table border="1">
+        <tr><th>Organism Type</th><th>Main Nitrogenous Waste</th></tr>
+        <tr><td>Aquatic animals</td><td>Ammonia (NH₃) – highly soluble, toxic</td></tr>
+        <tr><td>Mammals</td><td>Urea – less toxic, requires water</td></tr>
+        <tr><td>Birds, Reptiles</td><td>Uric acid – paste-like, conserves water</td></tr>
+    </table>
+
+    <h4>Organs of Excretion in Humans</h4>
+    <table border="1">
+        <tr><th>Organ</th><th>Function</th></tr>
+        <tr><td>Kidneys</td><td>Filter blood to form urine</td></tr>
+        <tr><td>Ureters</td><td>Carry urine to bladder</td></tr>
+        <tr><td>Urinary bladder</td><td>Stores urine</td></tr>
+        <tr><td>Urethra</td><td>Expels urine from body</td></tr>
+        <tr><td>Lungs</td><td>Remove CO₂ and water vapor</td></tr>
+        <tr><td>Skin</td><td>Sweat glands remove salts and water</td></tr>
+    </table>
+
+    <h3>Structure of the Kidney</h3>
+    <ul>
+        <li><strong>Cortex:</strong> Outer part, contains nephrons</li>
+        <li><strong>Medulla:</strong> Inner part, contains loops of Henle</li>
+        <li><strong>Renal pelvis:</strong> Collects urine</li>
+        <li><strong>Nephron:</strong> Functional unit of the kidney</li>
+    </ul>
+
+    <h3>Function of the Nephron</h3>
+    <ol>
+        <li><strong>Filtration:</strong> Blood pressure forces water, salts, glucose, urea into Bowman's capsule</li>
+        <li><strong>Reabsorption:</strong> Useful substances (glucose, some salts, water) reabsorbed in tubules</li>
+        <li><strong>Secretion:</strong> Wastes (excess ions, drugs) actively secreted into tubule</li>
+        <li><strong>Excretion:</strong> Urine passes into ureter → bladder → urethra</li>
+    </ol>
+
+    <h3>Other Excretory Organs</h3>
+    <ul>
+        <li><strong>Lungs:</strong> Remove CO₂ and water vapor during exhalation</li>
+        <li><strong>Skin:</strong> Sweat glands excrete water, salts, and small amounts of urea</li>
+    </ul>
+
+    <h3>Importance of Excretion</h3>
+    <ul>
+        <li>Prevents accumulation of toxic substances</li>
+        <li>Maintains osmotic balance</li>
+        <li>Maintains pH of body fluids</li>
+        <li>Supports normal metabolic activities</li>
+    </ul>
+
+    <h3>Disorders of Excretory System</h3>
+    <table border="1">
+        <tr><th>Disorder</th><th>Cause</th><th>Symptoms</th></tr>
+        <tr><td>Kidney stones</td><td>Crystallization of salts</td><td>Painful urination, blood in urine</td></tr>
+        <tr><td>UTI (Urinary Tract Infection)</td><td>Bacterial infection</td><td>Pain, frequent urination</td></tr>
+        <tr><td>Kidney failure</td><td>Diseases, hypertension</td><td>Reduced urine, swelling, fatigue</td></tr>
+        <tr><td>Gout</td><td>Excess uric acid</td><td>Joint pain, swelling</td></tr>
+    </table>
+</div>
+<div class="Topic12">
+    <h1>TOPIC 12: REPRODUCTION IN PLANTS AND ANIMALS</h1>
+
+    <h3>Meaning of Reproduction</h3>
+    <p>Reproduction is the biological process by which living organisms produce new individuals of their own kind. It ensures continuity of species. It is not necessary for the survival of an individual but essential for the survival of the species.</p>
+
+    <h3>Types of Reproduction</h3>
+    <h4>A. Asexual Reproduction</h4>
+    <p>One parent produces offspring without fusion of gametes. Offspring are genetically identical (clones). Rapid and does not require a mate.</p>
+    <h5>Methods in Plants:</h5>
+    <ul>
+        <li>Binary fission: Algae, bacteria</li>
+        <li>Budding: Yeast, hydra</li>
+        <li>Vegetative propagation: Stem, root, leaf cuttings, runners</li>
+        <li>Spore formation: Ferns, fungi</li>
+    </ul>
+    <h5>Methods in Animals:</h5>
+    <ul>
+        <li>Budding: Hydra, sponges</li>
+        <li>Fragmentation: Planaria</li>
+        <li>Regeneration: Starfish</li>
+    </ul>
+
+    <h4>B. Sexual Reproduction</h4>
+    <p>Involves fusion of male and female gametes. Offspring are genetically different and produce variation.</p>
+    <h5>1. In Plants:</h5>
+    <ul>
+        <li>Flower structure: Sepals, petals, stamens (male), carpels/pistils (female)</li>
+        <li>Pollination: Transfer of pollen to stigma</li>
+        <li>Self-pollination: same flower or plant</li>
+        <li>Cross-pollination: different flower or plant</li>
+        <li>Fertilization: Fusion of male gamete (pollen) with female gamete (ovule) → zygote</li>
+        <li>Fruit and seed formation: Ovary develops into fruit; ovule becomes seed</li>
+    </ul>
+    <h5>2. In Animals:</h5>
+    <ul>
+        <li>Gametes: Sperm (male) and egg/ovum (female)</li>
+        <li>Fertilization: Internal (humans, mammals) or external (fish, amphibians)</li>
+        <li>Development: Zygote → embryo → juvenile → adult</li>
+    </ul>
+
+    <h3>Reproductive Strategies</h3>
+    <ul>
+        <li><strong>Oviparous Animals:</strong> Lay eggs; development occurs outside the mother (birds, reptiles, amphibians)</li>
+        <li><strong>Viviparous Animals:</strong> Development occurs inside the mother; live birth (humans, cows, monkeys)</li>
+        <li><strong>Ovoviviparous Animals:</strong> Eggs develop inside mother, then hatch (some sharks, snakes)</li>
+    </ul>
+
+    <h3>Differences Between Sexual and Asexual Reproduction</h3>
+    <table border="1">
+        <tr><th>Feature</th><th>Asexual</th><th>Sexual</th></tr>
+        <tr><td>Number of parents</td><td>One</td><td>Two</td></tr>
+        <tr><td>Gametes</td><td>Not involved</td><td>Involved</td></tr>
+        <tr><td>Variation</td><td>None (clones)</td><td>Present</td></tr>
+        <tr><td>Speed</td><td>Fast</td><td>Slower</td></tr>
+        <tr><td>Examples</td><td>Binary fission, budding</td><td>Humans, flowers</td></tr>
+    </table>
+
+    <h3>Advantages of Reproduction</h3>
+    <ul>
+        <li><strong>Asexual:</strong> Rapid multiplication, requires less energy, good for stable environments</li>
+        <li><strong>Sexual:</strong> Produces variation, adaptation to changing environments, reduces accumulation of harmful mutations</li>
+    </ul>
+
+    <h3>Human Reproductive System (Overview)</h3>
+    <h4>Male</h4>
+    <ul>
+        <li>Testes: produce sperm & testosterone</li>
+        <li>Sperm duct/vas deferens: carries sperm</li>
+        <li>Penis: organ for transferring sperm</li>
+    </ul>
+    <h4>Female</h4>
+    <ul>
+        <li>Ovaries: produce eggs & hormones (estrogen, progesterone)</li>
+        <li>Fallopian tubes/oviducts: site of fertilization</li>
+        <li>Uterus: implantation of embryo</li>
+        <li>Vagina: birth canal</li>
+    </ul>
+
+    <h3>Menstrual Cycle</h3>
+    <p>Monthly cycle preparing female body for fertilization.</p>
+    <p>Stages: Menstruation → Follicular phase → Ovulation → Luteal phase</p>
+
+    <h3>Fertilization and Pregnancy</h3>
+    <ul>
+        <li>Fertilization: sperm + egg → zygote</li>
+        <li>Zygote divides → embryo → fetus</li>
+        <li>Gestation in humans: ~9 months</li>
+        <li>Birth occurs via uterus contraction</li>
+    </ul>
+
+    <h3>Pollination in Plants</h3>
+    <ul>
+        <li>Self-pollination: pollen from the same flower</li>
+        <li>Cross-pollination: pollen from different flower</li>
+        <li>Agents: Wind, Water, Animals (insects, birds)</li>
+    </ul>
+
+    <h3>Seed Dispersal</h3>
+    <p>Movement of seeds away from parent plant.</p>
+    <p>Methods: Wind, water, animals, explosion</p>
+
+    <h3>Importance of Reproduction</h3>
+    <ul>
+        <li>Ensures survival of species</li>
+        <li>Increases population</li>
+        <li>Provides genetic variation</li>
+        <li>Enables adaptation to changing environment</li>
+    </ul>
+</div>
+<div class="Topic13">
+    <h1>TOPIC 13: PLANTS AND THEIR ENVIRONMENT</h1>
+
+    <h3>Meaning of Plant Environment</h3>
+    <p>The environment of a plant includes all the abiotic (non-living) and biotic (living) factors that affect its growth, survival, and reproduction.</p>
+
+    <h3>Factors Affecting Plant Growth</h3>
+    <h4>A. Abiotic Factors (Non-living)</h4>
+    <ul>
+        <li><strong>Light:</strong> Required for photosynthesis; affects flowering, leaf size, stem elongation</li>
+        <li><strong>Water:</strong> Needed for photosynthesis, transport of nutrients, turgidity</li>
+        <li><strong>Temperature:</strong> High or low extremes can inhibit growth; optimal range ensures enzyme activity</li>
+        <li><strong>Soil:</strong> Provides minerals, anchorage, water; soil pH affects nutrient availability</li>
+        <li><strong>Air:</strong> Supplies CO₂ for photosynthesis and O₂ for respiration</li>
+    </ul>
+    <h4>B. Biotic Factors (Living)</h4>
+    <ul>
+        <li>Competition with other plants for light, water, nutrients</li>
+        <li>Herbivory (animals feeding on plants)</li>
+        <li>Symbiotic relationships (e.g., legumes & nitrogen-fixing bacteria)</li>
+    </ul>
+
+    <h3>Adaptations of Plants to Their Environment</h3>
+    <h4>A. Desert Plants (Xerophytes)</h4>
+    <ul>
+        <li>Thick cuticle to reduce water loss</li>
+        <li>Sunken stomata</li>
+        <li>Succulent stems to store water</li>
+        <li>Reduced leaves (spines in cactus)</li>
+    </ul>
+    <h4>B. Aquatic Plants (Hydrophytes)</h4>
+    <ul>
+        <li>Thin or no cuticle</li>
+        <li>Large air spaces (aerenchyma) for buoyancy</li>
+        <li>Floating leaves for sunlight</li>
+        <li>Stomata mainly on upper surface</li>
+    </ul>
+    <h4>C. Tropical Rainforest Plants</h4>
+    <ul>
+        <li>Large, broad leaves to capture sunlight</li>
+        <li>Drip tips to shed excess water</li>
+    </ul>
+    <h4>D. Grassland Plants (Savanna)</h4>
+    <ul>
+        <li>Long roots to absorb water from deep soil</li>
+        <li>Tough leaves to reduce water loss</li>
+    </ul>
+
+    <h3>Effects of Environmental Factors on Plant Distribution</h3>
+    <table border="1">
+        <tr><th>Factor</th><th>Effect</th></tr>
+        <tr><td>Light</td><td>Plants grow towards light (phototropism)</td></tr>
+        <tr><td>Water</td><td>Plants cluster where water is sufficient</td></tr>
+        <tr><td>Temperature</td><td>Determines seasonal flowering and survival</td></tr>
+        <tr><td>Soil</td><td>Acidic or alkaline soil affects plant types</td></tr>
+        <tr><td>Wind</td><td>Strong winds stunt growth, cause leaning stems</td></tr>
+    </table>
+
+    <h3>Plant Responses to Environment (Tropisms)</h3>
+    <ul>
+        <li><strong>Phototropism:</strong> Growth towards light; positive in stems, negative in roots</li>
+        <li><strong>Geotropism / Gravitropism:</strong> Growth in response to gravity; positive in roots, negative in stems</li>
+        <li><strong>Hydrotropism:</strong> Growth towards water (roots)</li>
+        <li><strong>Thigmotropism:</strong> Response to touch; e.g., climbing plants like beans</li>
+    </ul>
+
+    <h3>Importance of Plant-Environment Relationship</h3>
+    <ul>
+        <li>Determines where plants grow (distribution)</li>
+        <li>Influences growth, reproduction, and yield</li>
+        <li>Helps in agriculture planning (irrigation, crop selection)</li>
+        <li>Ensures survival of ecosystems</li>
+    </ul>
+</div>
+<div class="Topic14">
+    <h1>TOPIC 14: ECOLOGY AND CONSERVATION OF PLANTS</h1>
+
+    <h3>Meaning of Ecology</h3>
+    <p>Ecology is the study of the relationship between living organisms and their environment, including interactions with:</p>
+    <ul>
+        <li><strong>Abiotic factors:</strong> light, water, temperature, soil</li>
+        <li><strong>Biotic factors:</strong> other plants, animals, microbes</li>
+    </ul>
+
+    <h3>Levels of Ecological Study</h3>
+    <ul>
+        <li><strong>Organismal Ecology:</strong> how individual plants interact with environment</li>
+        <li><strong>Population Ecology:</strong> group of plants of same species in an area</li>
+        <li><strong>Community Ecology:</strong> all plant populations in an area</li>
+        <li><strong>Ecosystem Ecology:</strong> living plants + physical environment</li>
+    </ul>
+
+    <h3>Plant-Environment Interactions</h3>
+    <ul>
+        <li><strong>Competition:</strong> plants compete for light, water, nutrients</li>
+        <li><strong>Predation/Herbivory:</strong> animals feed on plants</li>
+        <li><strong>Symbiosis:</strong> mutually beneficial relationships, e.g., legumes & nitrogen-fixing bacteria</li>
+    </ul>
+
+    <h3>Adaptations of Plants to Their Environment</h3>
+    <h4>A. Desert Plants (Xerophytes)</h4>
+    <ul>
+        <li>Thick cuticle</li>
+        <li>Sunken stomata</li>
+        <li>Water-storing stems</li>
+        <li>Reduced leaves</li>
+    </ul>
+    <h4>B. Aquatic Plants (Hydrophytes)</h4>
+    <ul>
+        <li>Thin cuticle</li>
+        <li>Large air spaces for buoyancy</li>
+        <li>Floating leaves</li>
+    </ul>
+    <h4>C. Rainforest Plants</h4>
+    <ul>
+        <li>Large, broad leaves</li>
+        <li>Drip tips to remove water</li>
+    </ul>
+
+    <h3>Importance of Plant Conservation</h3>
+    <ul>
+        <li>Maintains biodiversity</li>
+        <li>Protects soil and water resources</li>
+        <li>Ensures sustainable supply of timber, medicine, food</li>
+        <li>Helps in climate regulation</li>
+        <li>Prevents desertification and deforestation</li>
+    </ul>
+
+    <h3>Methods of Plant Conservation</h3>
+    <h4>A. In-Situ Conservation</h4>
+    <p>Protecting plants in their natural habitat. Examples: National parks, forest reserves</p>
+    <h4>B. Ex-Situ Conservation</h4>
+    <p>Protecting plants outside their natural habitat. Examples: Botanic gardens, seed banks, tissue culture</p>
+
+    <h3>Human Activities Affecting Plant Ecology</h3>
+    <ul>
+        <li>Deforestation → loss of habitats</li>
+        <li>Pollution → air, soil, water contamination</li>
+        <li>Overgrazing → soil degradation, loss of vegetation</li>
+        <li>Urbanization → fragmentation of plant habitats</li>
+    </ul>
+
+    <h3>Sustainable Practices</h3>
+    <ul>
+        <li>Afforestation & reforestation</li>
+        <li>Controlled grazing</li>
+        <li>Organic farming</li>
+        <li>Awareness campaigns on environmental protection</li>
+    </ul>
+
+    <h3>Key Terms</h3>
+    <table border="1">
+        <tr><th>Term</th><th>Meaning</th></tr>
+        <tr><td>Habitat</td><td>Natural home of a plant</td></tr>
+        <tr><td>Niche</td><td>Role of a plant in its ecosystem</td></tr>
+        <tr><td>Community</td><td>All plant populations in an area</td></tr>
+        <tr><td>Ecosystem</td><td>Living plants + environment interacting</td></tr>
+        <tr><td>Biodiversity</td><td>Variety of plant species in an area</td></tr>
+    </table>
+</div>
+
+{% endblock content%}

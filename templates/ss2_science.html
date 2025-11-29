@@ -1,0 +1,524 @@
+{% extends "base.html" %}
+{% block title %}Science Class {% endblock title %}
+{% block content %} 
+<nav>
+  <ul class="nav-links">
+    <li class="dropdown">
+      <a href="#" class="dropbtn">Subjects ▼</a>
+      <div class="dropdown-content">
+        <a href="{{ url_for('science_bp.ss2_science') }}">Biology</a>
+        <a href="{{ url_for('science_bp.ss2phs') }}">Physics</a>
+        <a href="{{ url_for ('science_bp.ss2chm') }}">Chemistry</a>
+      </div>
+    </li>
+  </ul>
+</nav>
+<div class="Topic1">
+    <h1>TOPIC 1: ENZYMES AND DIGESTION</h1>
+
+    <h3>1. Meaning of Digestion</h3>
+    <p>Digestion is the breakdown of complex food substances into simpler forms that can be absorbed and utilized by the body for energy, growth, and repair.</p>
+
+    <h3>2. Types of Digestion</h3>
+    <h4>A. Mechanical Digestion</h4>
+    <ul>
+        <li>Physical breakdown of food</li>
+        <li>Increases surface area for enzyme action</li>
+        <li>Examples: chewing, churning in stomach</li>
+    </ul>
+    <h4>B. Chemical Digestion</h4>
+    <ul>
+        <li>Breakdown of food by enzymes and chemicals</li>
+        <li>Converts food to absorbable forms:
+            <ul>
+                <li>Carbohydrates → simple sugars</li>
+                <li>Proteins → amino acids</li>
+                <li>Fats → fatty acids + glycerol</li>
+            </ul>
+        </li>
+    </ul>
+
+    <h3>3. Digestive Enzymes and Their Functions</h3>
+    <table border="1">
+        <tr>
+            <th>Enzyme</th>
+            <th>Source</th>
+            <th>Substrate</th>
+            <th>Product</th>
+            <th>Optimum pH</th>
+        </tr>
+        <tr>
+            <td>Amylase</td>
+            <td>Salivary glands/pancreas</td>
+            <td>Starch</td>
+            <td>Maltose</td>
+            <td>6.7–7</td>
+        </tr>
+        <tr>
+            <td>Pepsin</td>
+            <td>Stomach</td>
+            <td>Protein</td>
+            <td>Peptides</td>
+            <td>2</td>
+        </tr>
+        <tr>
+            <td>Trypsin</td>
+            <td>Pancreas</td>
+            <td>Protein</td>
+            <td>Peptides</td>
+            <td>7–8</td>
+        </tr>
+        <tr>
+            <td>Lipase</td>
+            <td>Pancreas</td>
+            <td>Fats</td>
+            <td>Fatty acids + glycerol</td>
+            <td>7–8</td>
+        </tr>
+        <tr>
+            <td>Maltase</td>
+            <td>Small intestine</td>
+            <td>Maltose</td>
+            <td>Glucose</td>
+            <td>6–7</td>
+        </tr>
+        <tr>
+            <td>Lactase</td>
+            <td>Small intestine</td>
+            <td>Lactose</td>
+            <td>Glucose + Galactose</td>
+            <td>6</td>
+        </tr>
+    </table>
+
+    <h3>4. Human Digestive System</h3>
+    <table border="1">
+        <tr>
+            <th>Organ</th>
+            <th>Function</th>
+        </tr>
+        <tr>
+            <td>Mouth</td>
+            <td>Ingestion, mechanical digestion (teeth), chemical digestion (salivary amylase)</td>
+        </tr>
+        <tr>
+            <td>Esophagus</td>
+            <td>Transport of food to stomach</td>
+        </tr>
+        <tr>
+            <td>Stomach</td>
+            <td>Churning, chemical digestion (pepsin)</td>
+        </tr>
+        <tr>
+            <td>Small intestine</td>
+            <td>Chemical digestion, nutrient absorption</td>
+        </tr>
+        <tr>
+            <td>Large intestine</td>
+            <td>Water absorption, formation of faeces</td>
+        </tr>
+        <tr>
+            <td>Rectum</td>
+            <td>Storage of faeces</td>
+        </tr>
+        <tr>
+            <td>Anus</td>
+            <td>Egestion of faeces</td>
+        </tr>
+        <tr>
+            <td>Liver</td>
+            <td>Produces bile for fat digestion</td>
+        </tr>
+        <tr>
+            <td>Pancreas</td>
+            <td>Produces digestive enzymes</td>
+        </tr>
+        <tr>
+            <td>Gall bladder</td>
+            <td>Stores and releases bile</td>
+        </tr>
+    </table>
+
+    <h3>5. Absorption of Nutrients</h3>
+    <ul>
+        <li>Occurs mainly in the small intestine</li>
+        <li>Villi and microvilli increase surface area</li>
+        <li>Nutrients absorbed into:
+            <ul>
+                <li>Blood: sugars, amino acids, water-soluble vitamins</li>
+                <li>Lymph: fatty acids and glycerol</li>
+            </ul>
+        </li>
+    </ul>
+
+    <h3>6. Disorders of Digestion</h3>
+    <table border="1">
+        <tr>
+            <th>Disorder</th>
+            <th>Cause</th>
+            <th>Symptoms</th>
+        </tr>
+        <tr>
+            <td>Constipation</td>
+            <td>Lack of fiber/water</td>
+            <td>Difficulty passing stool</td>
+        </tr>
+        <tr>
+            <td>Diarrhea</td>
+            <td>Infection, poor diet</td>
+            <td>Frequent watery stools</td>
+        </tr>
+        <tr>
+            <td>Ulcers</td>
+            <td>Excess acid, bacteria</td>
+            <td>Stomach pain, bleeding</td>
+        </tr>
+        <tr>
+            <td>Jaundice</td>
+            <td>Liver malfunction</td>
+            <td>Yellow skin/eyes</td>
+        </tr>
+        <tr>
+            <td>Malnutrition</td>
+            <td>Lack of nutrients</td>
+            <td>Poor growth, weakness</td>
+        </tr>
+    </table>
+
+    <h3>7. Importance of Digestion</h3>
+    <ul>
+        <li>Provides energy for growth and repair</li>
+        <li>Supplies building blocks for body tissues</li>
+        <li>Enables proper metabolic activities</li>
+    </ul>
+</div>
+`
+<div class="Topic2">
+    <h1>TOPIC 2: CIRCULATORY, RESPIRATORY, AND EXCRETORY SYSTEMS IN HUMANS</h1>
+
+    <h3>1. Circulatory System</h3>
+    <p>The circulatory system transports nutrients, gases, hormones, and wastes around the body.</p>
+
+    <h4>A. Heart</h4>
+    <ul>
+        <li>Muscular pump</li>
+        <li>Four chambers:
+            <ul>
+                <li>Right atrium → receives deoxygenated blood</li>
+                <li>Right ventricle → pumps deoxygenated blood to lungs</li>
+                <li>Left atrium → receives oxygenated blood from lungs</li>
+                <li>Left ventricle → pumps oxygenated blood to body</li>
+            </ul>
+        </li>
+        <li>Valves prevent backflow</li>
+    </ul>
+
+    <h4>B. Blood Vessels</h4>
+    <table border="1">
+        <tr>
+            <th>Vessel</th>
+            <th>Function</th>
+            <th>Structure</th>
+        </tr>
+        <tr>
+            <td>Arteries</td>
+            <td>Carry blood away from heart</td>
+            <td>Thick walls, elastic, high pressure</td>
+        </tr>
+        <tr>
+            <td>Veins</td>
+            <td>Carry blood to heart</td>
+            <td>Thin walls, valves, low pressure</td>
+        </tr>
+        <tr>
+            <td>Capillaries</td>
+            <td>Exchange of substances</td>
+            <td>Very thin walls (one cell thick)</td>
+        </tr>
+    </table>
+
+    <h4>C. Blood Components</h4>
+    <table border="1">
+        <tr>
+            <th>Component</th>
+            <th>Function</th>
+        </tr>
+        <tr>
+            <td>Plasma</td>
+            <td>Transport of nutrients, hormones, wastes</td>
+        </tr>
+        <tr>
+            <td>Red Blood Cells</td>
+            <td>Transport oxygen via haemoglobin</td>
+        </tr>
+        <tr>
+            <td>White Blood Cells</td>
+            <td>Fight infection</td>
+        </tr>
+        <tr>
+            <td>Platelets</td>
+            <td>Blood clotting</td>
+        </tr>
+    </table>
+
+    <h4>D. Circulation Types</h4>
+    <ul>
+        <li>Pulmonary circulation: heart → lungs → heart</li>
+        <li>Systemic circulation: heart → body → heart</li>
+        <li>Coronary circulation: supplies heart muscles</li>
+    </ul>
+
+    <h3>2. Respiratory System</h3>
+    <p>Respiration: exchange of gases (O₂ and CO₂) and release of energy from food.</p>
+
+    <h4>A. Organs</h4>
+    <ul>
+        <li>Nose: filters, warms, moistens air</li>
+        <li>Pharynx & Larynx: passage and voice production</li>
+        <li>Trachea: airway to lungs</li>
+        <li>Bronchi → Bronchioles → Alveoli: site of gas exchange</li>
+        <li>Diaphragm: muscular floor of thorax</li>
+    </ul>
+
+    <h4>B. Mechanism of Breathing</h4>
+    <table border="1">
+        <tr>
+            <th>Process</th>
+            <th>Action</th>
+        </tr>
+        <tr>
+            <td>Inspiration</td>
+            <td>Diaphragm contracts ↓, ribs ↑, lungs fill with air</td>
+        </tr>
+        <tr>
+            <td>Expiration</td>
+            <td>Diaphragm relaxes ↑, ribs ↓, air expelled</td>
+        </tr>
+    </table>
+
+    <h4>C. Disorders</h4>
+    <ul>
+        <li>Asthma: airway constriction → difficulty breathing</li>
+        <li>Pneumonia: infection → inflamed alveoli</li>
+        <li>Tuberculosis: bacterial infection → persistent cough</li>
+    </ul>
+
+    <h3>3. Excretory System</h3>
+    <p>Excretion: removal of metabolic wastes to maintain internal balance.</p>
+
+    <h4>A. Organs of Excretion</h4>
+    <table border="1">
+        <tr>
+            <th>Organ</th>
+            <th>Function</th>
+        </tr>
+        <tr>
+            <td>Kidneys</td>
+            <td>Filter blood, form urine</td>
+        </tr>
+        <tr>
+            <td>Ureters</td>
+            <td>Transport urine to bladder</td>
+        </tr>
+        <tr>
+            <td>Bladder</td>
+            <td>Stores urine</td>
+        </tr>
+        <tr>
+            <td>Urethra</td>
+            <td>Expels urine</td>
+        </tr>
+        <tr>
+            <td>Lungs</td>
+            <td>Remove CO₂ and water vapor</td>
+        </tr>
+        <tr>
+            <td>Skin</td>
+            <td>Sweat glands excrete water, salts, urea</td>
+        </tr>
+    </table>
+
+    <h4>B. Structure of the Kidney</h4>
+    <ul>
+        <li>Cortex: outer region</li>
+        <li>Medulla: inner region</li>
+        <li>Pelvis: collects urine</li>
+        <li>Nephron: functional unit</li>
+    </ul>
+
+    <h4>C. Urine Formation</h4>
+    <ul>
+        <li>Filtration: blood filtered at Bowman's capsule</li>
+        <li>Reabsorption: water, glucose, some salts returned to blood</li>
+        <li>Secretion: wastes actively secreted into tubules</li>
+        <li>Excretion: urine flows to bladder → urethra</li>
+    </ul>
+
+    <h4>D. Disorders</h4>
+    <table border="1">
+        <tr>
+            <th>Disorder</th>
+            <th>Cause</th>
+            <th>Symptoms</th>
+        </tr>
+        <tr>
+            <td>Kidney stones</td>
+            <td>Salt crystallization</td>
+            <td>Pain, blood in urine</td>
+        </tr>
+        <tr>
+            <td>Urinary tract infection</td>
+            <td>Bacterial infection</td>
+            <td>Painful urination</td>
+        </tr>
+        <tr>
+            <td>Kidney failure</td>
+            <td>Disease, hypertension</td>
+            <td>Reduced urine, swelling</td>
+        </tr>
+    </table>
+</div>
+<div class="Topic3">
+    <h1>TOPIC 3: COORDINATION AND RESPONSE (NERVOUS AND ENDOCRINE SYSTEMS)</h1>
+
+    <h3>1. Meaning of Coordination</h3>
+    <p>Coordination is the process by which different parts of the body communicate and work together to maintain homeostasis.</p>
+    <p>Controlled by:
+        <ul>
+            <li>Nervous system (fast)</li>
+            <li>Endocrine system (slow, hormonal)</li>
+        </ul>
+    </p>
+
+    <h3>2. Nervous System</h3>
+    <h4>A. Structure</h4>
+    <ul>
+        <li>Central Nervous System (CNS): brain and spinal cord</li>
+        <li>Peripheral Nervous System (PNS): nerves connecting CNS to body</li>
+    </ul>
+
+    <h4>B. Neuron (Nerve Cell)</h4>
+    <p>Functional unit of the nervous system</p>
+    <ul>
+        <li>Dendrites: receive impulses</li>
+        <li>Cell body (soma): contains nucleus</li>
+        <li>Axon: transmits impulses</li>
+        <li>Myelin sheath: insulates axon for faster transmission</li>
+        <li>Synapse: gap between neurons</li>
+    </ul>
+
+    <h4>C. Types of Neurons</h4>
+    <table border="1">
+        <tr>
+            <th>Type</th>
+            <th>Function</th>
+        </tr>
+        <tr>
+            <td>Sensory neuron</td>
+            <td>Carries impulses from receptors to CNS</td>
+        </tr>
+        <tr>
+            <td>Motor neuron</td>
+            <td>Carries impulses from CNS to effectors</td>
+        </tr>
+        <tr>
+            <td>Interneuron</td>
+            <td>Connects sensory and motor neurons within CNS</td>
+        </tr>
+    </table>
+
+    <h3>3. Reflex Action</h3>
+    <p>Automatic, rapid response to stimulus. Does not involve conscious thought.</p>
+    <p>Example: knee-jerk reaction</p>
+    <p>Reflex arc steps:
+        <ul>
+            <li>Stimulus detected by receptor</li>
+            <li>Impulse sent via sensory neuron</li>
+            <li>Interneuron in spinal cord processes impulse</li>
+            <li>Impulse sent via motor neuron</li>
+            <li>Effector responds (muscle contracts)</li>
+        </ul>
+    </p>
+
+    <h3>4. Endocrine System</h3>
+    <h4>A. Meaning</h4>
+    <p>Network of glands that secrete hormones directly into the blood.</p>
+    <p>Controls slow but long-lasting processes like growth, metabolism, and reproduction.</p>
+
+    <h4>B. Major Endocrine Glands and Functions</h4>
+    <table border="1">
+        <tr>
+            <th>Gland</th>
+            <th>Hormone</th>
+            <th>Function</th>
+        </tr>
+        <tr>
+            <td>Pituitary</td>
+            <td>Growth hormone, TSH</td>
+            <td>Growth, metabolism</td>
+        </tr>
+        <tr>
+            <td>Thyroid</td>
+            <td>Thyroxine</td>
+            <td>Regulates metabolism</td>
+        </tr>
+        <tr>
+            <td>Pancreas</td>
+            <td>Insulin, Glucagon</td>
+            <td>Blood sugar regulation</td>
+        </tr>
+        <tr>
+            <td>Adrenal</td>
+            <td>Adrenaline</td>
+            <td>Response to stress ("fight or flight")</td>
+        </tr>
+        <tr>
+            <td>Ovary</td>
+            <td>Estrogen, Progesterone</td>
+            <td>Female reproduction</td>
+        </tr>
+        <tr>
+            <td>Testis</td>
+            <td>Testosterone</td>
+            <td>Male reproduction</td>
+        </tr>
+    </table>
+
+    <h3>5. Differences Between Nervous and Endocrine System</h3>
+    <table border="1">
+        <tr>
+            <th>Feature</th>
+            <th>Nervous System</th>
+            <th>Endocrine System</th>
+        </tr>
+        <tr>
+            <td>Signal type</td>
+            <td>Electrical impulses</td>
+            <td>Chemical hormones</td>
+        </tr>
+        <tr>
+            <td>Speed</td>
+            <td>Fast</td>
+            <td>Slow</td>
+        </tr>
+        <tr>
+            <td>Duration</td>
+            <td>Short-lived</td>
+            <td>Long-lasting</td>
+        </tr>
+        <tr>
+            <td>Target</td>
+            <td>Specific organ</td>
+            <td>Can affect multiple organs</td>
+        </tr>
+    </table>
+
+    <h3>6. Importance of Coordination and Response</h3>
+    <ul>
+        <li>Maintains homeostasis</li>
+        <li>Enables movement and reactions to stimuli</li>
+        <li>Controls growth, reproduction, and metabolism</li>
+        <li>Protects body from danger and injury</li>
+    </ul>
+</div>
+ {% endblock content %}

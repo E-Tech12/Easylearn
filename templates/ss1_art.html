@@ -1,0 +1,1304 @@
+{% extends "base.html" %}
+{% block title %}Art Class {% endblock title %}
+{% block content %}
+
+<nav>
+  <ul class="nav-links">
+    <li class="dropdown">
+      <a href="#" class="dropbtn">Subjects ▼</a>
+      <div class="dropdown-content">
+        <a href="{{ url_for('art_bp.ss1_art') }}">Literature</a>
+        <a href="{{ url_for('art_bp.ss1crs') }}">Christian religion Study</a>
+        <a href="{{ url_for ('art_bp.ss1gov') }}">Government</a>
+        <a href="{{ url_for('art_bp.ss1irs') }}">Islamic Study</a>        
+      </div>
+    </li>
+  </ul>
+</nav>
+
+<div class="Topic1">
+    <h1>TOPIC 1: INTRODUCTION TO LITERATURE</h1>
+    
+    <h3>Meaning of Literature</h3>
+    <p>
+        Literature refers to any written or spoken material that uses language artistically to express human experiences, ideas, 
+        emotions, and society. It is the creative use of words to reflect life.
+    </p>
+
+    <h3>Key Characteristics of Literature</h3>
+    <ul>
+        <li>Imagination – Writers create imaginative worlds, characters, and events.</li>
+        <li>Creativity – Authors use language skillfully and artistically.</li>
+        <li>Emotion – Literature appeals to human feelings (love, joy, anger, fear).</li>
+        <li>Language – It uses elevated, figurative, or stylistic language.</li>
+        <li>Universality – The themes apply to people everywhere (love, betrayal, death, conflict).</li>
+    </ul>
+
+    <h3>Functions of Literature</h3>
+    <ul>
+        <li>Entertainment – Stories and poems provide enjoyment.</li>
+        <li>Education – Literature teaches lessons, morals, and life skills.</li>
+        <li>Cultural Preservation – It keeps traditions, values, and history alive.</li>
+        <li>Social Criticism – Writers expose problems in society (corruption, oppression, injustice).</li>
+        <li>Emotional Release – Readers and writers express feelings.</li>
+        <li>Moral Instruction – Literature shapes behavior and character.</li>
+    </ul>
+
+    <h3>Branches of Literature</h3>
+    <h4>1. Prose</h4>
+    <ul>
+        <li>Written in paragraphs</li>
+        <li>Includes novels, short stories, biography, autobiography, folktales</li>
+        <li>Uses normal everyday language</li>
+    </ul>
+
+    <h4>2. Drama</h4>
+    <ul>
+        <li>Written to be acted on stage</li>
+        <li>Includes dialogue, characters, scenes, acts</li>
+        <li>Requires actors, audience, and stage directions</li>
+    </ul>
+
+    <h4>3. Poetry</h4>
+    <ul>
+        <li>Oral tradition (folktales, myths, proverbs, songs, riddles)</li>
+        <li>Written texts (books, plays, poems)</li>
+        <li>Modern media (films, spoken word, audiobooks)</li>
+    </ul>
+
+    <h3>Genres of Literature</h3>
+    <ul>
+        <li>Epic – long narrative poem about heroes</li>
+        <li>Tragedy – drama with a sorrowful ending</li>
+        <li>Comedy – drama meant to amuse</li>
+        <li>Novel – long prose story</li>
+        <li>Short story – brief prose narrative</li>
+        <li>Lyric poetry – personal emotions</li>
+    </ul>
+
+    <h3>Importance of Studying Literature</h3>
+    <ul>
+        <li>Develops language and vocabulary</li>
+        <li>Builds critical thinking skills</li>
+        <li>Enhances empathy and understanding of human behavior</li>
+        <li>Improves writing and speaking skills</li>
+        <li>Exposes readers to different cultures</li>
+    </ul>
+</div>
+
+<div class="Topic2">
+    <h1>TOPIC 2: GENRES OF LITERATURE</h1>
+    <p>The term genre refers to the category or type of literary work. Each genre has its own style, features, structure, and purpose. In Literature, there are three major genres:</p>
+
+    <h2>1. Drama</h2>
+    <h3>Features of Drama</h3>
+    <ul>
+        <li>Dialogue: spoken words between characters</li>
+        <li>Acts/Scenes: divisions of the play</li>
+        <li>Conflict: struggle between characters</li>
+        <li>Stage directions: instructions for movement, sound, costume</li>
+        <li>Characters: the people involved in the story</li>
+    </ul>
+
+    <h3>Types of Drama</h3>
+    <ul>
+        <li><strong>Tragedy</strong> – Hero suffers downfall (e.g., Macbeth)</li>
+        <li><strong>Comedy</strong> – Light, humorous play, ends happily</li>
+        <li><strong>Tragicomedy</strong> – Combines tragedy and comedy</li>
+        <li><strong>Melodrama</strong> – Exaggerated emotions, clear heroes and villains</li>
+        <li><strong>Farce</strong> – Ridiculous, exaggerated comedy</li>
+    </ul>
+
+    <h2>2. Prose</h2>
+    <p>Prose is written in everyday language, arranged in sentences and paragraphs, not in lines or verses.</p>
+
+    <h3>Forms of Prose</h3>
+    <ul>
+        <li>Novel – long fictional story</li>
+        <li>Short Story – brief narrative</li>
+        <li>Novella – longer than a short story, shorter than a novel</li>
+        <li>Biography – life story of someone written by another person</li>
+        <li>Autobiography – life story written by oneself</li>
+        <li>Fable – short tale with animals as characters and moral lessons</li>
+        <li>Folktale – story passed down orally</li>
+    </ul>
+
+    <h3>Features of Prose</h3>
+    <ul>
+        <li>Narrative style</li>
+        <li>Plot development</li>
+        <li>Themes</li>
+        <li>Characters</li>
+        <li>Setting</li>
+        <li>Point of view</li>
+    </ul>
+
+    <h2>3. Poetry</h2>
+    <p>Poetry is a highly imaginative and musical form of literature written in lines and stanzas. It expresses emotions and ideas in a compressed and rhythmic form.</p>
+
+    <h3>Features of Poetry</h3>
+    <ul>
+        <li>Stanzas – groups of lines</li>
+        <li>Rhyme – repetition of end sounds</li>
+        <li>Rhythm – beat or flow of the poem</li>
+        <li>Imagery – mental pictures</li>
+        <li>Figures of speech – metaphors, similes, personification</li>
+    </ul>
+
+    <h3>Types of Poetry</h3>
+    <ul>
+        <li>Lyric poetry – expresses personal feelings</li>
+        <li>Narrative poetry – tells a story</li>
+        <li>Epic – long poem about heroes</li>
+        <li>Ballad – song-like story poem</li>
+        <li>Elegy – mourning poem</li>
+        <li>Ode – poem of praise</li>
+    </ul>
+
+    <h3>Differences between Drama, Prose, and Poetry</h3>
+    <table border="1">
+        <tr>
+            <th>Drama</th>
+            <th>Prose</th>
+            <th>Poetry</th>
+        </tr>
+        <tr>
+            <td>Written to be acted</td>
+            <td>Written in paragraphs</td>
+            <td>Written in lines/stanzas</td>
+        </tr>
+        <tr>
+            <td>Uses dialogue</td>
+            <td>Uses sentences</td>
+            <td>Uses rhythm and rhyme</td>
+        </tr>
+        <tr>
+            <td>Has acts and scenes</td>
+            <td>Has chapters</td>
+            <td>Has stanzas</td>
+        </tr>
+        <tr>
+            <td>Action-based</td>
+            <td>Narrative-based</td>
+            <td>Emotion-based</td>
+        </tr>
+    </table>
+</div>
+
+<div class="Topic3">
+    <h1>TOPIC 3: ELEMENTS OF DRAMA</h1>
+<p>Drama is built on several key elements that work together to create an engaging play. These elements help the audience understand the message, emotions, and actions in the performance.</p>
+
+<h3>🎭 1. Plot</h3>
+<p>The plot is the sequence of events in the play. It explains what happens from beginning to end.</p>
+
+<h4>Structure of a Plot</h4>
+<ul>
+  <li><strong>Exposition</strong> – introduction of characters and setting</li>
+  <li><strong>Rising action</strong> – conflicts begin to develop</li>
+  <li><strong>Climax</strong> – the peak or turning point of conflict</li>
+  <li><strong>Falling action</strong> – events after the climax</li>
+  <li><strong>Resolution</strong> – final settlement or conclusion</li>
+</ul>
+<p>A strong plot keeps the audience interested and creates suspense.</p>
+
+<h3>👥 2. Characters</h3>
+<p>Characters are the people (or sometimes animals or supernatural beings) who perform the actions in a play.</p>
+
+<h4>Types of Characters</h4>
+<ul>
+  <li><strong>Protagonist</strong> – the main hero</li>
+  <li><strong>Antagonist</strong> – the character opposing the hero</li>
+  <li><strong>Foil</strong> – a character who contrasts with the protagonist</li>
+  <li><strong>Minor characters</strong> – support the main action</li>
+  <li><strong>Static characters</strong> – do not change throughout the play</li>
+  <li><strong>Dynamic characters</strong> – grow or change due to events</li>
+</ul>
+
+<p>Characters reveal their traits through:</p>
+<ul>
+  <li>Dialogue</li>
+  <li>Actions</li>
+  <li>Reactions</li>
+  <li>Decisions</li>
+  <li>Relationships</li>
+</ul>
+
+<h3>💬 3. Dialogue</h3>
+<p>Dialogue refers to the spoken words between characters. It is one of the most important elements of drama because:</p>
+
+<ul>
+  <li>It reveals character personality</li>
+  <li>It moves the plot forward</li>
+  <li>It expresses conflict</li>
+  <li>It creates mood and tone</li>
+  <li>It provides information to the audience</li>
+</ul>
+
+<p>Good dialogue must sound natural and suit each character’s role.</p>
+
+<h3>⚔️ 4. Conflict</h3>
+<p>Conflict is the struggle or problem that drives the story. Without conflict, a drama has no action or interest.</p>
+
+<h4>Types of Conflict</h4>
+<ul>
+  <li>Man vs Man</li>
+  <li>Man vs Self (internal conflict)</li>
+  <li>Man vs Society</li>
+  <li>Man vs Nature</li>
+</ul>
+
+<p>Conflict creates tension and makes the audience want to know what happens next.</p>
+
+<h3>🎬 5. Setting</h3>
+<p>Setting refers to when and where the play takes place.</p>
+
+<p>It includes:</p>
+<ul>
+  <li><strong>Time</strong> (past, present, future)</li>
+  <li><strong>Place</strong> (village, city, palace, forest)</li>
+  <li><strong>Weather</strong></li>
+  <li><strong>Social conditions</strong> (culture, traditions, class)</li>
+</ul>
+
+<p>The setting influences the behavior of characters and the direction of the story.</p>
+
+<h3>🎙️ 6. Stage Directions</h3>
+<p>Stage directions are instructions written by the playwright but not spoken on stage.</p>
+
+<p>They guide:</p>
+<ul>
+  <li>Actors’ movements</li>
+  <li>Tone of speech</li>
+  <li>Facial expressions</li>
+  <li>Lighting</li>
+  <li>Sound effects</li>
+  <li>Costumes</li>
+</ul>
+
+<p><em>Example:</em> (He walks slowly to the door)</p>
+
+<h3>🏛️ 7. Theme</h3>
+<p>The theme is the central message or main idea the playwright wants to communicate.</p>
+
+<p>Common themes include:</p>
+<ul>
+  <li>Love</li>
+  <li>Betrayal</li>
+  <li>Power and ambition</li>
+  <li>Corruption</li>
+  <li>Justice</li>
+  <li>Death</li>
+  <li>Family</li>
+</ul>
+
+<p>A play may have one major theme and several minor themes.</p>
+
+<h3>🌫️ 8. Mood and Atmosphere</h3>
+
+<h4>Mood</h4>
+<p>The emotional feeling created in the audience (sadness, joy, fear).</p>
+
+<h4>Atmosphere</h4>
+<p>The general tone or environment of a scene (tense, calm, mysterious).</p>
+
+<p>Lighting, dialogue, sound, and setting help create atmosphere.</p>
+
+<h3>🎭 9. Spectacle</h3>
+<p>Spectacle includes all visual and technical elements that make drama exciting:</p>
+
+<ul>
+  <li>Costumes</li>
+  <li>Props</li>
+  <li>Lighting</li>
+  <li>Make-up</li>
+  <li>Scenery</li>
+  <li>Sound effects</li>
+</ul>
+</div>
+
+<div class="Topic4">
+    <h1>TOPIC 3: ELEMENTS OF PROSE </h1>
+
+<p>Prose is one of the major genres of literature, written in sentences and paragraphs. Every prose work—whether a novel, short story, or novella—is built on several key elements that shape the narrative.</p>
+
+<p>Below are the major elements of prose:</p>
+
+<h3>🧩 1. Plot</h3>
+<p>The plot is the arrangement of events in the story. It describes what happens from the beginning to the end.</p>
+
+<h4>Structure of a Plot</h4>
+<ul>
+  <li><strong>Exposition</strong> – Introduction of characters, setting, background</li>
+  <li><strong>Rising Action</strong> – Conflicts and complications begin</li>
+  <li><strong>Climax</strong> – The highest point of tension or turning point</li>
+  <li><strong>Falling Action</strong> – Events that follow the climax</li>
+  <li><strong>Resolution/Denouement</strong> – Conflict is resolved and story ends</li>
+</ul>
+<p>A good plot must be logical, coherent, and interesting.</p>
+
+<h3>👤 2. Character</h3>
+<p>Characters are the people or beings that take part in the story.</p>
+
+<h4>Types of Characters</h4>
+<ul>
+  <li><strong>Protagonist</strong> – central figure or hero</li>
+  <li><strong>Antagonist</strong> – opposes the hero</li>
+  <li><strong>Major characters</strong> – essential to the story</li>
+  <li><strong>Minor characters</strong> – support roles</li>
+  <li><strong>Round characters</strong> – complex, fully developed</li>
+  <li><strong>Flat characters</strong> – simple, one-dimensional</li>
+  <li><strong>Static characters</strong> – do not change</li>
+  <li><strong>Dynamic characters</strong> – undergo major changes</li>
+</ul>
+
+<p>Characters reveal themselves through:</p>
+<ul>
+  <li>Dialogue</li>
+  <li>Actions</li>
+  <li>Thoughts</li>
+  <li>Reactions</li>
+  <li>Interactions</li>
+  <li>Choices</li>
+</ul>
+
+<h3>📝 3. Setting</h3>
+<p>Setting refers to where, when, and under what conditions the story occurs.</p>
+
+<h4>Types of Setting</h4>
+<ul>
+  <li><strong>Physical Setting</strong> – location, geography, environment</li>
+  <li><strong>Temporal Setting</strong> – time (past, present, season, historical period)</li>
+  <li><strong>Social Setting</strong> – cultural, economic, political atmosphere</li>
+</ul>
+
+<p>The setting influences characters and the story’s direction.</p>
+
+<h3>📣 4. Point of View (Narrative Technique)</h3>
+<p>This is the perspective from which the story is told.</p>
+
+<h4>Types of Point of View</h4>
+<ul>
+  <li><strong>First Person Point of View</strong> – Uses “I” or “We”; narrator is a character in the story</li>
+  <li><strong>Third Person Limited</strong> – Uses “He/she/they”; narrator focuses on one character</li>
+  <li><strong>Third Person Omniscient</strong> – Narrator knows the thoughts of all characters</li>
+  <li><strong>Second Person Point of View</strong> – Uses “You”; rare in prose</li>
+</ul>
+
+<p>The point of view shapes how the reader understands the story.</p>
+
+<h3>🎭 5. Theme</h3>
+<p>The theme is the central idea or message the writer conveys.</p>
+
+<p>Examples of common themes:</p>
+<ul>
+  <li>Love</li>
+  <li>Betrayal</li>
+  <li>Greed</li>
+  <li>War</li>
+  <li>Power</li>
+  <li>Oppression</li>
+  <li>Friendship</li>
+  <li>Justice</li>
+</ul>
+
+<p>Themes can be major (dominant idea) and minor (supporting ideas).</p>
+
+<h3>🎭 6. Style</h3>
+<p>Style refers to the writer’s unique way of using language. It includes:</p>
+<ul>
+  <li>Diction (choice of words)</li>
+  <li>Sentence structure</li>
+  <li>Figurative language</li>
+  <li>Tone</li>
+  <li>Mood</li>
+  <li>Dialogue style</li>
+  <li>Symbolism</li>
+</ul>
+
+<p>A writer's style makes their work distinctive.</p>
+
+<h3>🔄 7. Conflict</h3>
+<p>Conflict is the struggle between opposing forces.</p>
+
+<h4>Types of Conflict</h4>
+<ul>
+  <li><strong>Internal Conflict</strong> – within a character (man vs self)</li>
+  <li><strong>External Conflict</strong> – between characters or forces:
+    <ul>
+      <li>Man vs Man</li>
+      <li>Man vs Society</li>
+      <li>Man vs Nature</li>
+    </ul>
+  </li>
+</ul>
+
+<p>Conflict drives the plot forward.</p>
+
+<h3>🖼️ 8. Imagery</h3>
+<p>Imagery refers to words that create mental pictures. Writers use imagery to appeal to the senses:</p>
+<ul>
+  <li>Sight</li>
+  <li>Sound</li>
+  <li>Smell</li>
+  <li>Taste</li>
+  <li>Touch</li>
+</ul>
+
+<p>Imagery makes the story vivid and emotional.</p>
+
+<h3>✍️ 9. Tone and Mood</h3>
+<h4>Tone</h4>
+<p>The writer’s attitude toward the subject (serious, humorous, angry).</p>
+
+<h4>Mood</h4>
+<p>The emotional atmosphere the reader feels (sad, cheerful, suspenseful).</p>
+
+<h3>🧿 10. Symbolism</h3>
+<p>Symbolism uses objects, characters, or events to represent deeper meanings.</p>
+
+<p>Examples:</p>
+<ul>
+  <li>A dove symbolizes peace</li>
+  <li>A storm symbolizes conflict</li>
+  <li>Darkness symbolizes evil</li>
+</ul>
+</div>
+
+<div class="Topic5">
+    <h1>TOPIC 5: ELEMENTS OF POETRY</h1>
+<p>Poetry is the most imaginative and emotionally expressive form of literature. It uses rhythm, sound, imagery, and figurative language to communicate ideas and emotions in a powerful, compact way.</p>
+
+<p>Below are the major elements that make up a poem:</p>
+
+<h3>🧱 1. Structure of the Poem</h3>
+
+<h4>a. Lines</h4>
+<p>A poem is written in lines rather than sentences. Each line may contain a complete or incomplete thought.</p>
+
+<h4>b. Stanza</h4>
+<p>A stanza is a group of lines in a poem. It functions like a paragraph in prose.</p>
+
+<h4>c. Rhyme Scheme</h4>
+<p>This is the pattern of rhymes at the end of each line, represented using letters like ABAB, AABB, etc.</p>
+
+<h4>d. Rhythm</h4>
+<p>Rhythm is the beat or musical flow of the poem created by stressed and unstressed syllables.</p>
+
+<h4>e. Meter</h4>
+<p>Meter is the regular pattern of stressed and unstressed syllables in poetry (e.g., iambic pentameter).</p>
+
+<h3>✨ 2. Imagery</h3>
+<p>Imagery refers to words that create mental pictures by appealing to the senses.</p>
+
+<p>Types include:</p>
+<ul>
+  <li><strong>Visual imagery</strong> – sight</li>
+  <li><strong>Auditory imagery</strong> – sound</li>
+  <li><strong>Olfactory imagery</strong> – smell</li>
+  <li><strong>Gustatory imagery</strong> – taste</li>
+  <li><strong>Tactile imagery</strong> – touch</li>
+</ul>
+
+<p>Imagery helps the reader feel what the poet feels.</p>
+
+<h3>🎭 3. Theme</h3>
+<p>The theme is the central idea or message of the poem — what the poem is REALLY about.</p>
+
+<p>Common themes:</p>
+<ul>
+  <li>Love</li>
+  <li>Death</li>
+  <li>Nature</li>
+  <li>Time</li>
+  <li>War</li>
+  <li>Freedom</li>
+  <li>Loneliness</li>
+  <li>Betrayal</li>
+</ul>
+
+<p>Some poems have major and minor themes.</p>
+
+<h3>📣 4. Tone</h3>
+<p>Tone refers to the poet’s attitude toward the subject matter.</p>
+
+<p>Examples of tone:</p>
+<ul>
+  <li>Sad</li>
+  <li>Joyful</li>
+  <li>Sarcastic</li>
+  <li>Angry</li>
+  <li>Hopeful</li>
+  <li>Admiring</li>
+</ul>
+
+<p>Tone shows the emotional direction of the poem.</p>
+
+<h3>🌫️ 5. Mood</h3>
+<p>Mood is the feeling or atmosphere created in the reader.</p>
+
+<p>A poem can create moods like:</p>
+<ul>
+  <li>Happiness</li>
+  <li>Fear</li>
+  <li>Suspense</li>
+  <li>Calmness</li>
+  <li>Grief</li>
+</ul>
+
+<p>Mood affects the emotional response of the reader.</p>
+
+<h3>✍️ 6. Diction</h3>
+<p>Diction refers to the choice of words used by the poet.</p>
+
+<p>Types of diction:</p>
+<ul>
+  <li>Formal diction – serious, educated language</li>
+  <li>Informal diction – everyday speech</li>
+  <li>Slang – casual, local expressions</li>
+  <li>Figurative diction – metaphors, similes, imagery</li>
+</ul>
+
+<p>Diction reflects the poem’s purpose and theme.</p>
+
+<h3>🔊 7. Sound Devices</h3>
+<p>Poetry uses sound to create beauty, rhythm, and meaning.</p>
+
+<h4>a. Alliteration</h4>
+<p>Repetition of consonant sounds at the beginning of words.<br>Example: “Peter Piper picked…”</p>
+
+<h4>b. Assonance</h4>
+<p>Repetition of vowel sounds.<br>Example: “mAke tApe”</p>
+
+<h4>c. Consonance</h4>
+<p>Repetition of consonant sounds within or at the end of words.</p>
+
+<h4>d. Rhyme</h4>
+<p>Similarity of sounds at the end of lines.<br>Example: “cat – hat”, “play – day”</p>
+
+<h4>e. Onomatopoeia</h4>
+<p>Words that imitate sounds.<br>Examples: boom, hiss, splash</p>
+
+<h4>f. Repetition</h4>
+<p>Repeating words or lines for emphasis.</p>
+
+<h3>🎭 8. Figurative Language</h3>
+<p>Poets use figures of speech to deepen meaning.</p>
+
+<h4>a. Simile</h4>
+<p>Comparison using “like” or “as”.<br>Example: “As brave as a lion.”</p>
+
+<h4>b. Metaphor</h4>
+<p>Direct comparison.<br>Example: “Time is a thief.”</p>
+
+<h4>c. Personification</h4>
+<p>Giving human qualities to non-human things.<br>Example: “The wind whispered.”</p>
+
+<h4>d. Hyperbole</h4>
+<p>Exaggeration.<br>Example: “I’ve told you a million times!”</p>
+
+<h4>e. Symbolism</h4>
+<p>Using objects or ideas to represent deeper meanings.</p>
+
+<h3>🔀 9. Persona</h3>
+<p>The persona is the voice or speaker of the poem. The poet may not be speaking directly — they may use a character, animal, or object as the speaker.</p>
+
+<h3>🎭 10. Setting</h3>
+<p>Setting in poetry refers to:</p>
+
+<ul>
+  <li>When the poem takes place</li>
+  <li>Where it takes place</li>
+  <li>The environment or cultural background</li>
+</ul>
+</div>
+
+<div class="Topic6">
+<h1> TOPIC 6:   FIGURES OF SPEECH</h1>
+<p>Figures of speech are expressions that use language creatively to make ideas more vivid, imaginative, or impactful. They are widely used in prose, poetry, and drama.</p>
+
+<h3>🖋️ 1. Simile</h3>
+<p><strong>Definition:</strong> A comparison between two different things using “like” or “as”.</p>
+<p><strong>Purpose:</strong> To make descriptions more vivid.</p>
+
+<p><strong>Examples:</strong></p>
+<ul>
+  <li>“Her smile was like sunshine.”</li>
+  <li>“He fought as brave as a lion.”</li>
+</ul>
+
+<h3>🔹 2. Metaphor</h3>
+<p><strong>Definition:</strong> A direct comparison without using “like” or “as.”</p>
+<p><strong>Purpose:</strong> Suggests one thing is another to create a symbolic meaning.</p>
+
+<p><strong>Examples:</strong></p>
+<ul>
+  <li>“Time is a thief.”</li>
+  <li>“The world is a stage.”</li>
+</ul>
+
+<h3>🌿 3. Personification</h3>
+<p><strong>Definition:</strong> Giving human qualities to animals, objects, or ideas.</p>
+<p><strong>Purpose:</strong> To make non-human things relatable and expressive.</p>
+
+<p><strong>Examples:</strong></p>
+<ul>
+  <li>“The wind whispered through the trees.”</li>
+  <li>“Justice weeps in our land.”</li>
+</ul>
+
+<h3>💥 4. Hyperbole</h3>
+<p><strong>Definition:</strong> Exaggeration for emphasis or effect.</p>
+<p><strong>Purpose:</strong> To create dramatic effect or humor.</p>
+
+<p><strong>Examples:</strong></p>
+<ul>
+  <li>“I’ve told you a million times.”</li>
+  <li>“He runs faster than the speed of light.”</li>
+</ul>
+
+<h3>🌊 5. Alliteration</h3>
+<p><strong>Definition:</strong> Repetition of consonant sounds at the beginning of words.</p>
+<p><strong>Purpose:</strong> To create rhythm, musicality, or emphasis.</p>
+
+<p><strong>Examples:</strong></p>
+<ul>
+  <li>“Peter Piper picked a peck of pickled peppers.”</li>
+  <li>“Silent snakes slithered slowly.”</li>
+</ul>
+
+<h3>🎶 6. Assonance</h3>
+<p><strong>Definition:</strong> Repetition of vowel sounds within nearby words.</p>
+<p><strong>Purpose:</strong> To create musicality or emphasize certain sounds.</p>
+
+<p><strong>Examples:</strong></p>
+<ul>
+  <li>“The rain in Spain falls mainly on the plain.”</li>
+  <li>“Hear the mellow wedding bells.”</li>
+</ul>
+
+<h3>🔊 7. Consonance</h3>
+<p><strong>Definition:</strong> Repetition of consonant sounds at the middle or end of words.</p>
+
+<p><strong>Examples:</strong></p>
+<ul>
+  <li>“The lumpy, bumpy road.”</li>
+  <li>“Mike likes his new bike.”</li>
+</ul>
+
+<h3>⚡ 8. Onomatopoeia</h3>
+<p><strong>Definition:</strong> Words that imitate real-life sounds.</p>
+<p><strong>Purpose:</strong> To create vivid auditory effects.</p>
+
+<p><strong>Examples:</strong></p>
+<ul>
+  <li>“Buzz, bang, crash, hiss, splash.”</li>
+  <li>“The thunder roared in the night.”</li>
+</ul>
+
+<h3>🔄 9. Repetition</h3>
+<p><strong>Definition:</strong> Repeating words or phrases for emphasis.</p>
+<p><strong>Purpose:</strong> To reinforce ideas or create rhythm.</p>
+
+<p><strong>Examples:</strong></p>
+<ul>
+  <li>“Let it snow, let it snow, let it snow.”</li>
+  <li>“Never give up, never give in.”</li>
+</ul>
+
+<h3>🌈 10. Symbolism</h3>
+<p><strong>Definition:</strong> Using objects, characters, or events to represent ideas or concepts beyond the literal meaning.</p>
+<p><strong>Purpose:</strong> Adds depth to literature.</p>
+
+<p><strong>Examples:</strong></p>
+<ul>
+  <li>A dove symbolizes peace.</li>
+  <li>A storm symbolizes conflict.</li>
+  <li>Light often symbolizes hope.</li>
+</ul>
+
+<h3>🌟 Importance of Figures of Speech</h3>
+<ul>
+  <li>Makes language vivid and interesting</li>
+  <li>Evokes emotions in the reader or audience</li>
+  <li>Creates imagery and mental pictures</li>
+  <li>Enhances the musicality and rhythm of literature</li>
+  <li>Adds depth and meaning beyond literal words</li>
+</ul>
+</div>
+
+<div class="Topic7">
+<h1> TOPIC 7:READING AND APPRECIATION OF NIGERIAN AND NON-AFRICAN LITERATURE</h1>
+
+<p>Reading and appreciating literature involves understanding themes, characters, style, and cultural context in both Nigerian and non-African works. This develops comprehension, critical thinking, and cultural awareness.</p>
+
+<h3>📖 1. Nigerian Literature</h3>
+
+<h4>Definition</h4>
+<p>Nigerian literature refers to works written by Nigerian authors that reflect Nigerian society, culture, traditions, and values.</p>
+
+<h4>Common Forms</h4>
+<ul>
+  <li>Novels (e.g., <em>Things Fall Apart</em> by Chinua Achebe)</li>
+  <li>Short stories (e.g., <em>The Voter</em> by Cyprian Ekwensi)</li>
+  <li>Poetry (e.g., <em>Songs of Lawino</em> by Okot p’Bitek – although East African, sometimes studied)</li>
+  <li>Drama (e.g., <em>The Trials of Brother Jero</em> by Wole Soyinka)</li>
+</ul>
+
+<h4>Features</h4>
+<ul>
+  <li>Use of local language expressions and proverbs</li>
+  <li>Focus on traditional beliefs and social norms</li>
+  <li>Exploration of colonial and post-colonial issues</li>
+  <li>Depiction of family, leadership, and conflict</li>
+  <li>Use of oral traditions (folktales, songs, chants)</li>
+</ul>
+
+
+<h4>Appreciation Tips</h4>
+<ul>
+  <li>Identify the main theme</li>
+  <li>Analyze characters’ motives</li>
+  <li>Examine cultural context</li>
+  <li>Note language, symbolism, and figurative speech</li>
+  <li>Understand the author’s message or moral</li>
+</ul>
+
+<h3>🌍 2. Non-African Literature</h3>
+
+<h4>Definition</h4>
+<p>Non-African literature refers to literary works written by authors outside Africa, often reflecting foreign cultures, values, and experiences.</p>
+
+<h4>Common Forms</h4>
+<ul>
+  <li>Novels (e.g., <em>Pride and Prejudice</em> by Jane Austen)</li>
+  <li>Short stories (e.g., <em>The Gift of the Magi</em> by O. Henry)</li>
+  <li>Drama (e.g., <em>Hamlet</em> by William Shakespeare)</li>
+  <li>Poetry (e.g., <em>The Raven</em> by Edgar Allan Poe)</li>
+</ul>
+
+<h4>Features</h4>
+<ul>
+  <li>Cultural settings are usually Western or foreign</li>
+  <li>Focus on universal human experiences (love, ambition, betrayal)</li>
+  <li>Use of English literary conventions</li>
+  <li>May involve historical or political events</li>
+  <li>Often uses symbolism, allegory, and irony</li>
+</ul>
+
+<h4>Appreciation Tips</h4>
+<ul>
+  <li>Identify the central theme or message</li>
+  <li>Examine character development and conflicts</li>
+  <li>Analyze literary devices and stylistic features</li>
+  <li>Compare with Nigerian literature to understand differences in culture and approach</li>
+</ul>
+
+<h3>🔹 3. Benefits of Studying Both Nigerian and Non-African Literature</h3>
+<ul>
+  <li>Develops cross-cultural awareness</li>
+  <li>Enhances critical thinking and interpretation skills</li>
+  <li>Improves language, vocabulary, and expression</li>
+  <li>Encourages moral reflection and empathy</li>
+  <li>Prepares students for exams and literary discussions</li>
+</ul>
+
+<h3>🌟 4. Steps in Reading and Appreciating Literature</h3>
+<ul>
+  <li><strong>Preview</strong> – Skim the text to get an idea of the story or poem</li>
+  <li><strong>Read Carefully</strong> – Focus on plot, characters, and events</li>
+  <li><strong>Analyze</strong> – Look for theme, style, and figurative language</li>
+  <li><strong>Reflect</strong> – Think about the lesson, moral, or message</li>
+  <li><strong>Compare</strong> – Examine similarities and differences with other works</li>
+</ul>
+</div>
+
+<div class="Topic8">
+<h1>TOPIC 8: READING OF SELECTED TEXTS (NOVELS, PLAYS, AND POEMS)</h1>
+<p>Reading selected texts allows students to apply literary knowledge, understand structure, appreciate themes, and analyze style. These texts are often chosen by schools or exam boards.</p>
+
+<h3>📖 1. Reading Novels</h3>
+
+<h4>Definition</h4>
+<p>A novel is a long work of fiction in prose, exploring characters, plot, and themes.</p>
+
+<h4>Steps to Read and Appreciate a Novel</h4>
+
+<h5>Preview the Text</h5>
+<ul>
+  <li>Read the title, preface, chapter headings</li>
+  <li>Predict the plot and main theme</li>
+</ul>
+
+<h5>Identify Key Elements</h5>
+<ul>
+  <li><strong>Characters:</strong> protagonist, antagonist, major/minor</li>
+  <li><strong>Setting:</strong> time and place</li>
+  <li><strong>Plot:</strong> exposition, climax, resolution</li>
+  <li><strong>Conflict:</strong> internal/external</li>
+</ul>
+
+<h5>Analyze Themes</h5>
+<ul>
+  <li>What is the central message?</li>
+  <li>How do events reflect social, cultural, or moral issues?</li>
+</ul>
+
+<h5>Study Style and Language</h5>
+<ul>
+  <li>Figurative language, imagery, symbolism</li>
+  <li>Dialogue and narration style</li>
+</ul>
+
+<h5>Reflect</h5>
+<ul>
+  <li>Consider moral lessons</li>
+  <li>Compare with personal experiences or other texts</li>
+</ul>
+
+<h4>Examples of Selected Novels</h4>
+<ul>
+  <li><em>Things Fall Apart</em> – Chinua Achebe</li>
+  <li><em>The Voter</em> – Cyprian Ekwensi</li>
+  <li><em>No Longer at Ease</em> – Chinua Achebe</li>
+</ul>
+
+<h3>🎭 2. Reading Plays</h3>
+
+<h4>Definition</h4>
+<p>A play (drama) is written for performance, with dialogue, acts, and scenes.</p>
+
+<h4>Steps to Read and Appreciate a Play</h4>
+
+<h5>Read for Understanding</h5>
+<ul>
+  <li>Pay attention to stage directions</li>
+  <li>Note character relationships and interactions</li>
+</ul>
+
+<h5>Identify Plot and Conflict</h5>
+<ul>
+  <li>Understand the rising action, climax, and resolution</li>
+</ul>
+
+<h5>Examine Themes</h5>
+<ul>
+  <li>Social, moral, political, or cultural ideas</li>
+</ul>
+
+<h5>Analyze Characters</h5>
+<ul>
+  <li>Motivations, development, and relationships</li>
+</ul>
+
+<h5>Study Literary Devices</h5>
+<ul>
+  <li>Irony, symbolism, metaphors, foreshadowing</li>
+</ul>
+
+<h5>Visualize Performance</h5>
+<ul>
+  <li>Imagine how characters would act or speak</li>
+</ul>
+
+<h4>Examples of Selected Plays</h4>
+<ul>
+  <li><em>The Trials of Brother Jero</em> – Wole Soyinka</li>
+  <li><em>The Lion and the Jewel</em> – Wole Soyinka</li>
+</ul>
+
+<h3>✍️ 3. Reading Poems</h3>
+
+<h4>Definition</h4>
+<p>A poem is a short, imaginative composition using rhythm, rhyme, and figurative language.</p>
+
+<h4>Steps to Read and Appreciate a Poem</h4>
+
+<h5>Read Aloud</h5>
+<ul>
+  <li>Poetry is musical; reading aloud reveals rhythm and rhyme</li>
+</ul>
+
+<h5>Identify Speaker</h5>
+<ul>
+  <li>Who is speaking? Poet or persona?</li>
+</ul>
+
+<h5>Analyze Structure</h5>
+<ul>
+  <li>Lines, stanzas, rhyme scheme, rhythm</li>
+</ul>
+
+<h5>Examine Literary Devices</h5>
+<ul>
+  <li>Metaphors, similes, personification, symbolism</li>
+</ul>
+
+<h5>Identify Theme and Tone</h5>
+<ul>
+  <li>Main message, mood, and poet’s attitude</li>
+</ul>
+
+<h5>Reflect</h5>
+<ul>
+  <li>How does it connect to life, society, or emotions?</li>
+</ul>
+
+<h4>Examples of Selected Poems</h4>
+<ul>
+  <li><em>Abiku</em> – Wole Soyinka</li>
+  <li><em>Labour and Love</em> – Christopher Okigbo</li>
+</ul>
+
+<h3>🌟 4. Importance of Reading Selected Texts</h3>
+<ul>
+  <li>Improves comprehension and critical thinking</li>
+  <li>Enhances vocabulary and literary appreciation</li>
+  <li>Prepares for examinations (WAEC/NECO)</li>
+  <li>Provides cultural and moral lessons</li>
+  <li>Develops analytical and interpretative skills</li>
+</ul>
+</div>
+
+<div class="Topic9">
+<h1>TOPIC 9: PROSE APPRECIATION</h1>
+<p>Prose appreciation involves analyzing, understanding, and evaluating prose works such as novels, short stories, and essays. It helps students gain deeper insight into meaning, style, and moral lessons.</p>
+
+<h3>📖 1. Meaning of Prose Appreciation</h3>
+<p>Prose appreciation is the art of understanding and enjoying prose works. It involves examining:</p>
+<ul>
+  <li>Plot</li>
+  <li>Characters</li>
+  <li>Theme</li>
+  <li>Setting</li>
+  <li>Style</li>
+  <li>Conflict</li>
+  <li>Moral lessons</li>
+</ul>
+<p>It develops critical thinking and analytical skills.</p>
+
+<h3>📝 2. Steps in Prose Appreciation</h3>
+
+<h4>Step 1: Read Carefully</h4>
+<ul>
+  <li>Read the text fully to understand the story or message.</li>
+  <li>Note difficult words and expressions.</li>
+</ul>
+
+<h4>Step 2: Identify Plot and Structure</h4>
+<ul>
+  <li>Exposition, rising action, climax, falling action, resolution.</li>
+  <li>Observe how the author sequences events.</li>
+</ul>
+
+<h4>Step 3: Analyze Characters</h4>
+<ul>
+  <li>Identify main and minor characters.</li>
+  <li>Observe character traits, development, and relationships.</li>
+  <li>Consider how characters drive the plot.</li>
+</ul>
+
+<h4>Step 4: Examine Theme</h4>
+<ul>
+  <li>Determine the central idea or message.</li>
+  <li>Identify minor themes that support the main idea.</li>
+</ul>
+
+<h4>Step 5: Analyze Setting</h4>
+<ul>
+  <li>Note the time, place, and social conditions.</li>
+  <li>See how setting influences characters and events.</li>
+</ul>
+
+<h4>Step 6: Study Style and Language</h4>
+<p>Examine the author’s use of:</p>
+<ul>
+  <li><strong>Diction</strong> (word choice)</li>
+  <li><strong>Figurative language</strong> (simile, metaphor, personification)</li>
+  <li><strong>Imagery</strong> (pictures created with words)</li>
+  <li><strong>Dialogue</strong> (how characters speak)</li>
+</ul>
+
+<h4>Step 7: Identify Conflict</h4>
+<ul>
+  <li>Determine internal (man vs self) or external (man vs man/society/nature) conflict.</li>
+  <li>Analyze how conflict drives the story.</li>
+</ul>
+
+<h4>Step 8: Reflect on Moral Lessons</h4>
+<ul>
+  <li>Consider the message or lesson for readers.</li>
+  <li>Think about how it applies to society or personal life.</li>
+</ul>
+
+<h3>🌟 3. Skills Developed in Prose Appreciation</h3>
+<ul>
+  <li><strong>Analytical Skills</strong> – examining characters, plot, and themes</li>
+  <li><strong>Critical Thinking</strong> – evaluating moral lessons and social issues</li>
+  <li><strong>Language Skills</strong> – improved vocabulary, style recognition, and sentence construction</li>
+  <li><strong>Cultural Awareness</strong> – understanding different societies, traditions, and beliefs</li>
+  <li><strong>Emotional Intelligence</strong> – understanding human feelings and motivations</li>
+</ul>
+</div>
+<div class="Topic10">
+<h1>TOPIC 10: Poetry Appreciation</h1>
+
+<p>Poetry appreciation involves analyzing, understanding, and enjoying poems. It focuses on themes, structure, language, style, and the emotions expressed in the poem.</p>
+
+<h3>📖 1. Meaning of Poetry Appreciation</h3>
+<p>Poetry appreciation is the careful study of poems to understand their meaning, artistic features, and emotional impact. It involves:</p>
+<ul>
+  <li>Understanding the theme or message</li>
+  <li>Analyzing the structure and rhythm</li>
+  <li>Identifying literary devices</li>
+  <li>Appreciating the poet’s style and creativity</li>
+</ul>
+<p>It helps develop aesthetic taste, critical thinking, and emotional intelligence.</p>
+
+<h3>📝 2. Steps in Poetry Appreciation</h3>
+
+<h4>Step 1: Read the Poem Carefully</h4>
+<ul>
+  <li>Read multiple times to understand content and flow.</li>
+  <li>Read aloud to hear rhythm, rhyme, and musicality.</li>
+</ul>
+
+<h4>Step 2: Identify the Speaker (Persona)</h4>
+<ul>
+  <li>Determine who is speaking: the poet, a character, or an imagined voice.</li>
+  <li>Analyze the speaker’s perspective and emotions.</li>
+</ul>
+
+<h4>Step 3: Determine Theme</h4>
+<ul>
+  <li>Identify the central idea or message.</li>
+  <li>Look for minor themes that reinforce the main theme.</li>
+  <li>Common themes: love, death, nature, time, social issues, human emotions.</li>
+</ul>
+
+<h4>Step 4: Analyze Form and Structure</h4>
+<ul>
+  <li>Lines, stanzas, rhyme scheme, rhythm, meter</li>
+  <li>Free verse or fixed form</li>
+  <li>Repetition, refrains, and breaks in lines</li>
+</ul>
+
+<h4>Step 5: Study Literary Devices</h4>
+<ul>
+  <li>Figures of speech: simile, metaphor, personification, hyperbole</li>
+  <li>Sound devices: alliteration, assonance, consonance, onomatopoeia</li>
+  <li>Imagery: visual, auditory, tactile, olfactory, gustatory</li>
+</ul>
+
+<h4>Step 6: Examine Tone and Mood</h4>
+<ul>
+  <li><strong>Tone:</strong> poet’s attitude toward the subject (serious, joyful, sad, angry)</li>
+  <li><strong>Mood:</strong> emotion evoked in the reader (happy, suspenseful, reflective, melancholic)</li>
+</ul>
+
+<h4>Step 7: Interpret Symbolism</h4>
+<ul>
+  <li>Identify objects, characters, or events that represent deeper meanings.</li>
+  <li>Example: a storm might symbolize conflict, darkness might symbolize evil.</li>
+</ul>
+
+<h4>Step 8: Reflect and Evaluate</h4>
+<ul>
+  <li>Understand the moral, lesson, or insight.</li>
+  <li>Relate the poem to personal experiences or societal issues.</li>
+</ul>
+
+<h3>🌟 3. Importance of Poetry Appreciation</h3>
+<ul>
+  <li>Enhances language skills and vocabulary</li>
+  <li>Develops imagination and creativity</li>
+  <li>Improves critical thinking and analysis</li>
+  <li>Encourages empathy and understanding of human emotions</li>
+  <li>Provides moral lessons and cultural knowledge</li>
+  <li>Prepares students for literary exams and discussions</li>
+</ul>
+</div>
+<div class="Topic11">
+<h1>TOPIC 11: DRAMA APPRECIATION </h1>
+<p>Drama appreciation involves studying, analyzing, and enjoying plays. It focuses on understanding plot, characters, themes, dialogue, and performance aspects.</p>
+
+<h3>📖 1. Meaning of Drama Appreciation</h3>
+<p>Drama appreciation is the art of understanding the literary and performance aspects of a play. It involves:</p>
+<ul>
+  <li>Studying characters, plot, and theme</li>
+  <li>Analyzing dialogue, style, and literary devices</li>
+  <li>Understanding moral, social, and cultural messages</li>
+  <li>Imagining or observing the play as a performance</li>
+</ul>
+<p>Drama is unique because it is meant to be performed, so appreciation involves both literary and theatrical analysis.</p>
+
+<h3>📝 2. Steps in Drama Appreciation</h3>
+
+<h4>Step 1: Read the Play Carefully</h4>
+<ul>
+  <li>Read all acts and scenes</li>
+  <li>Pay attention to stage directions and dialogues</li>
+  <li>Understand character relationships and plot development</li>
+</ul>
+
+<h4>Step 2: Identify Plot and Structure</h4>
+<ul>
+  <li><strong>Exposition:</strong> introduction of characters, setting, and situation</li>
+  <li><strong>Rising Action:</strong> development of conflict</li>
+  <li><strong>Climax:</strong> turning point of the play</li>
+  <li><strong>Falling Action:</strong> events leading to resolution</li>
+  <li><strong>Resolution:</strong> conclusion or ending</li>
+</ul>
+
+<h4>Step 3: Analyze Characters</h4>
+<ul>
+  <li>Identify protagonist and antagonist</li>
+  <li>Note dynamic and static characters</li>
+  <li>Examine character traits, relationships, and development</li>
+</ul>
+
+<h4>Step 4: Study Theme</h4>
+<ul>
+  <li>Determine central message or moral lesson</li>
+  <li>Identify social, cultural, political, or moral issues</li>
+  <li>Consider sub-themes that reinforce the main theme</li>
+</ul>
+
+<h4>Step 5: Examine Dialogue and Language</h4>
+<ul>
+  <li>Analyze language style: formal, informal, poetic, or humorous</li>
+  <li>Observe figurative language and rhetorical devices</li>
+  <li>Look for irony, satire, or sarcasm</li>
+</ul>
+
+<h4>Step 6: Analyze Stage Directions and Performance Elements</h4>
+<ul>
+  <li>Consider how characters would move or speak</li>
+  <li>Imagine costumes, props, lighting, and sound</li>
+  <li>Understand how performance enhances meaning</li>
+</ul>
+
+<h4>Step 7: Interpret Symbolism and Imagery</h4>
+<ul>
+  <li>Identify objects, characters, or actions that symbolize ideas</li>
+  <li>Look for visual or verbal imagery used to create mood</li>
+</ul>
+
+<h4>Step 8: Reflect on Social or Moral Lessons</h4>
+<ul>
+  <li>Examine how the play comments on society</li>
+  <li>Consider lessons for personal or communal life</li>
+</ul>
+
+<h3>🌟 3. Importance of Drama Appreciation</h3>
+<ul>
+  <li>Enhances understanding of literature and performance</li>
+  <li>Develops critical thinking and analytical skills</li>
+  <li>Improves language, expression, and vocabulary</li>
+  <li>Builds empathy and cultural awareness</li>
+  <li>Prepares students for exams and oral presentations</li>
+  <li>Encourages moral and ethical reflection</li>
+</ul>
+</div>
+<div class="Topic12">
+<h1>TOPIC 12: ORAL LITERATURE APPRECIATION</h1>
+
+<p>Oral literature is a form of literature transmitted by word of mouth. It includes folk tales, proverbs, riddles, myths, and songs. Appreciation involves understanding their cultural, moral, and artistic value.</p>
+
+<h3>📖 1. Meaning of Oral Literature</h3>
+<p>Oral literature refers to stories, sayings, and songs passed down orally from generation to generation. It predates written literature and often reflects:</p>
+<ul>
+  <li>Community values and traditions</li>
+  <li>Social and moral norms</li>
+  <li>Human experiences and history</li>
+</ul>
+<p>Oral literature is a source of entertainment, education, and cultural preservation.</p>
+
+<h3>📝 2. Types of Oral Literature</h3>
+
+<h4>a. Folk Tales</h4>
+<p><strong>Definition:</strong> Stories told orally to entertain and teach moral lessons.</p>
+<p><strong>Features:</strong></p>
+<ul>
+  <li>Usually involve humans, animals, or supernatural beings</li>
+  <li>Contain a moral or lesson</li>
+  <li>Use simple, repetitive language</li>
+</ul>
+<p><strong>Examples:</strong></p>
+<ul>
+  <li>The Tortoise and the Hare</li>
+  <li>Why the Tortoise’s Shell is Not Smooth</li>
+</ul>
+
+<h4>b. Proverbs</h4>
+<p><strong>Definition:</strong> Short, wise sayings that convey moral or practical advice.</p>
+<p><strong>Features:</strong></p>
+<ul>
+  <li>Concise and memorable</li>
+  <li>Reflect cultural wisdom</li>
+</ul>
+<p><strong>Examples:</strong></p>
+<ul>
+  <li>“A stitch in time saves nine.”</li>
+  <li>“Wisdom does not come overnight.”</li>
+</ul>
+
+<h4>c. Riddles</h4>
+<p><strong>Definition:</strong> Puzzles or questions that require clever thinking to solve.</p>
+<p><strong>Features:</strong></p>
+<ul>
+  <li>Usually metaphorical or symbolic</li>
+  <li>Test intelligence or wit</li>
+</ul>
+<p><strong>Examples:</strong></p>
+<ul>
+  <li>“I speak without a mouth and hear without ears. What am I?” → Echo</li>
+</ul>
+
+<h4>d. Myths</h4>
+<p><strong>Definition:</strong> Stories that explain natural events, customs, or origins of the world.</p>
+<p><strong>Features:</strong></p>
+<ul>
+  <li>Involve gods, heroes, or supernatural beings</li>
+  <li>Explain creation, life, or natural phenomena</li>
+</ul>
+<p><strong>Examples:</strong></p>
+<ul>
+  <li>The story of How the Sun and Moon Came to Be</li>
+  <li>Myths about origin of rivers or mountains</li>
+</ul>
+
+<h4>e. Songs</h4>
+<p><strong>Definition:</strong> Musical or rhythmic compositions expressing feelings, history, or traditions.</p>
+<p><strong>Features:</strong></p>
+<ul>
+  <li>Often repetitive and rhythmic</li>
+  <li>Can be work songs, praise songs, or lullabies</li>
+</ul>
+<p><strong>Examples:</strong></p>
+<ul>
+  <li>Oriki (praise poetry in Yoruba culture)</li>
+  <li>Harvest songs or war chants</li>
+</ul>
+
+<h3>🌟 3. Steps to Appreciate Oral Literature</h3>
+<ul>
+  <li><strong>Listen Carefully:</strong> Pay attention to language, tone, and rhythm</li>
+  <li><strong>Understand the Meaning:</strong> Interpret figurative language and symbols</li>
+  <li><strong>Identify Themes:</strong> Morality, social norms, history, or human experiences</li>
+  <li><strong>Analyze Characters:</strong> Humans, animals, or supernatural beings</li>
+  <li><strong>Examine Cultural Context:</strong> How it reflects customs, beliefs, and values</li>
+  <li><strong>Reflect on Moral Lessons:</strong> Consider relevance to modern life</li>
+</ul>
+
+<h3>🌟 4. Importance of Oral Literature</h3>
+<ul>
+  <li>Preserves cultural heritage and history</li>
+  <li>Teaches morality, ethics, and social norms</li>
+  <li>Develops imagination and creativity</li>
+  <li>Enhances language and communication skills</li>
+  <li>Provides entertainment and education</li>
+  <li>Strengthens community identity and cohesion</li>
+</ul>
+</div>
+{% endblock content %}

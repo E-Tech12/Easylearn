@@ -1,0 +1,185 @@
+{% extends "base.html" %}
+{% block title %}Government Note {% endblock title %}
+{% block content %}
+<nav>
+  <ul class="nav-links">
+    <li class="dropdown">
+      <a href="#" class="dropbtn">Subjects ▼</a>
+      <div class="dropdown-content">
+        <a href="{{ url_for('art_bp.ss1_art') }}">Literature</a>
+        <a href="{{ url_for('commercial_bp.ss1_commercial') }}">Art</a>
+        <a href="{{ url_for ('gov') }}">Government</a>
+      </div>
+    </li>
+  </ul>
+</nav>
+<div class="TopicGov1">
+    <h1>TOPIC 1: MEANING AND NATURE OF GOVERNMENT</h1>
+
+    <h2>1. Meaning of Government</h2>
+    <p>
+        Government is the organization or institution through which authority is exercised over a group of 
+        people to maintain law, order, and development. It involves making and enforcing laws, policies, 
+        and decisions for the community.
+    </p>
+
+    <h2>2. Characteristics of Government</h2>
+    <ul>
+        <li><strong>Authority:</strong> Has the power to enforce rules.</li>
+        <li><strong>Sovereignty:</strong> Supreme power within a territory.</li>
+        <li><strong>Organization:</strong> Structured system with offices and officials.</li>
+        <li><strong>Purpose:</strong> Maintains law, security, and public welfare.</li>
+    </ul>
+
+    <h2>3. Importance of Government</h2>
+    <ul>
+        <li>Maintains law and order</li>
+        <li>Provides security and protection</li>
+        <li>Promotes economic and social development</li>
+        <li>Ensures justice and equality</li>
+    </ul>
+
+    <h2>4. Steps to Study</h2>
+    <ul>
+        <li>Learn definitions and characteristics</li>
+        <li>Understand functions and importance</li>
+        <li>Relate concepts to real-life examples of government</li>
+    </ul>
+</div>
+<div class="TopicGov2">
+    <h1>TOPIC 2: FORMS OF GOVERNMENT</h1>
+
+    <h2>1. Meaning</h2>
+    <p>
+        A form of government is the way political power is organized and exercised in a state.
+    </p>
+
+    <h2>2. Types of Government</h2>
+    <ul>
+        <li><strong>Democracy:</strong> Power rests with the people.</li>
+        <ul>
+            <li><strong>Direct Democracy:</strong> Citizens directly participate in decision-making.</li>
+            <li><strong>Representative Democracy:</strong> Citizens elect representatives to govern on their behalf.</li>
+        </ul>
+
+        <li><strong>Monarchy:</strong> Power held by a king or queen.</li>
+        <ul>
+            <li><strong>Absolute Monarchy:</strong> Monarch has full and unlimited control.</li>
+            <li><strong>Constitutional Monarchy:</strong> Monarch’s power is limited by law or constitution.</li>
+        </ul>
+
+        <li><strong>Oligarchy:</strong> Rule by a small group of powerful people.</li>
+        <li><strong>Military Government:</strong> Government controlled by the armed forces.</li>
+        <li><strong>Dictatorship:</strong> One person holds absolute power, often taken by force.</li>
+    </ul>
+
+    <h2>3. Importance</h2>
+    <ul>
+        <li>Determines citizens’ rights and participation</li>
+        <li>Influences political stability and development</li>
+        <li>Explains how power is distributed in society</li>
+    </ul>
+
+    <h2>4. Steps to Study</h2>
+    <ul>
+        <li>Learn definitions and types</li>
+        <li>Compare advantages and disadvantages</li>
+        <li>Relate to real-life examples (e.g., Nigeria, UK, North Korea)</li>
+    </ul>
+</div>
+<div class="TopicGov3">
+    <h1>TOPIC 3: ELEMENTS OF GOVERNMENT</h1>
+
+    <h2>1. Meaning</h2>
+    <p>
+        Elements of government are the basic features required for a government to exist and function properly.
+    </p>
+
+    <h2>2. Key Elements</h2>
+    <ul>
+        <li><strong>Population:</strong> The people under government authority.</li>
+        <li><strong>Territory:</strong> A clearly defined geographical area belonging to the state.</li>
+        <li><strong>Sovereignty:</strong> The supreme power and independence of the state.</li>
+        <li><strong>Government:</strong> The organization responsible for making and enforcing laws.</li>
+        <li><strong>Recognition by other states:</strong> International acknowledgment of the state’s existence.</li>
+    </ul>
+
+    <h2>3. Importance</h2>
+    <ul>
+        <li>Explains how governments are structured and function</li>
+        <li>Helps understand state authority and legitimacy</li>
+    </ul>
+
+    <h2>4. Steps to Study</h2>
+    <ul>
+        <li>Memorize the elements and their definitions</li>
+        <li>Understand how each element contributes to governance</li>
+        <li>Use examples of real countries to explain the elements</li>
+    </ul>
+</div>
+<div class="TopicGov4">
+    <h1>TOPIC 4: FUNCTIONS OF GOVERNMENT</h1>
+
+    <h2>1. Meaning</h2>
+    <p>
+        Functions of government are the responsibilities and roles the government performs to ensure order,
+        development, and the well-being of citizens.
+    </p>
+
+    <h2>2. Key Functions</h2>
+    <ul>
+        <li>Maintaining law and order</li>
+        <li>Providing security and defense</li>
+        <li>Making and enforcing laws</li>
+        <li>Promoting economic development</li>
+        <li>Providing social services (education, health, infrastructure)</li>
+        <li>Protecting citizens’ rights</li>
+    </ul>
+
+    <h2>3. Importance</h2>
+    <ul>
+        <li>Ensures peace and stability</li>
+        <li>Promotes national development</li>
+        <li>Safeguards citizens’ welfare and rights</li>
+    </ul>
+
+    <h2>4. Steps to Study</h2>
+    <ul>
+        <li>List the functions and understand each one</li>
+        <li>Give examples in the Nigerian context</li>
+        <li>Analyze how the functions affect citizens’ daily lives</li>
+    </ul>
+</div>
+<div class="TopicGov5">
+    <h1>TOPIC 5: ORIGIN OF GOVERNMENT</h1>
+
+    <h2>1. Meaning</h2>
+    <p>
+        The origin of government refers to the historical and philosophical foundations that explain how and why
+        government came into existence.
+    </p>
+
+    <h2>2. Theories of Origin</h2>
+    <ul>
+        <li><strong>Divine Right Theory</strong> – Government is established by God and rulers are God’s representatives.</li>
+        <li><strong>Force Theory</strong> – Government is created through power, conquest, or coercion.</li>
+        <li><strong>Social Contract Theory</strong> – People voluntarily agree to form a government in exchange for protection and order.</li>
+        <li><strong>Evolutionary Theory</strong> – Government developed naturally from family and clan structures.</li>
+    </ul>
+
+    <h2>3. Importance</h2>
+    <ul>
+        <li>Explains why government exists</li>
+        <li>Provides understanding of authority and legitimacy</li>
+        <li>Helps analyze different systems of governance</li>
+    </ul>
+
+    <h2>4. Steps to Study</h2>
+    <ul>
+        <li>Learn each theory and its proponents</li>
+        <li>Compare theories with real-life examples</li>
+        <li>Understand each theory’s relevance to modern government</li>
+    </ul>
+</div>
+
+{% endblock content%}

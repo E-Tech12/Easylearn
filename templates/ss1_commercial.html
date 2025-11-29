@@ -1,0 +1,175 @@
+{% extends "base.html" %}
+{% block title %}Commercial Class {% endblock title %}
+{% block content %} 
+<nav>
+  <ul class="nav-links">
+    <li class="dropdown">
+      <a href="#" class="dropbtn">Subjects ▼</a>
+      <div class="dropdown-content">
+        <a href="{{ url_for('art_bp.ss1_art') }}">English</a>
+        <a href="{{ url_for('commercial_bp.ss1_commercial') }}">Mathematics</a>
+      </div>
+    </li>
+  </ul>
+</nav>
+<div class="Topic1">
+    <h1>SUBJECT 1: COMMERCE SS1 (FULL NOTE)</h1>
+
+    <h2>1. Meaning of Commerce</h2>
+    <p>
+        Commerce is the buying and selling of goods and services. 
+        It includes all activities that facilitate trade, such as transport, banking, insurance, and warehousing.
+    </p>
+
+    <h2>2. Branches of Commerce</h2>
+    <h3>a. Trade – Buying and Selling Goods</h3>
+    <ul>
+        <li><strong>Internal Trade:</strong> Conducted within the country</li>
+        <li><strong>External Trade:</strong> Conducted between countries</li>
+    </ul>
+
+    <h3>b. Auxiliary Services – Supportive Activities</h3>
+    <ul>
+        <li><strong>Transport:</strong> Movement of goods from producers to consumers</li>
+        <li><strong>Warehousing:</strong> Safe storage of goods</li>
+        <li><strong>Banking:</strong> Provides finance and credit for trade</li>
+        <li><strong>Insurance:</strong> Protects goods and businesses from loss or damage</li>
+    </ul>
+
+    <h2>3. Objectives of Commerce</h2>
+    <ul>
+        <li>Facilitate smooth exchange of goods and services</li>
+        <li>Reduce time and effort in trade</li>
+        <li>Protect goods from loss or damage</li>
+        <li>Provide capital and credit for businesses</li>
+    </ul>
+
+    <h2>4. Importance of Commerce</h2>
+    <ul>
+        <li>Ensures availability of goods in the market</li>
+        <li>Encourages specialization and division of labor</li>
+        <li>Promotes economic development</li>
+        <li>Generates employment opportunities</li>
+    </ul>
+
+    <h2>5. Types of Trade</h2>
+    <ul>
+        <li><strong>Wholesale Trade:</strong> Buying in bulk to sell to retailers</li>
+        <li><strong>Retail Trade:</strong> Selling goods in small quantities to consumers</li>
+        <li><strong>Internal Trade:</strong> Domestic buying and selling</li>
+        <li><strong>External Trade:</strong> International trade</li>
+    </ul>
+
+    <h2>6. Trade Terminologies</h2>
+    <ul>
+        <li><strong>Goods:</strong> Tangible products</li>
+        <li><strong>Services:</strong> Intangible products</li>
+        <li><strong>Barter System:</strong> Exchange of goods without money</li>
+        <li><strong>Cash and Credit Transactions:</strong> Immediate or delayed payment</li>
+    </ul>
+
+    <h2>7. Steps to Study Commerce</h2>
+    <ul>
+        <li>Understand key terms and definitions</li>
+        <li>Learn the branches and types of trade</li>
+        <li>Study the importance and objectives</li>
+        <li>Analyze real-life examples and applications</li>
+    </ul>
+
+</div>
+<div class="Topic2">
+
+    <h1>ECONOMICS SS1 (FULL NOTE)</h1>
+
+    <h2>1. Meaning of Economics</h2>
+    <p>
+        Economics is the study of how society manages scarce resources to satisfy unlimited wants.
+    </p>
+
+    <h2>2. Basic Economic Concepts</h2>
+
+    <h3>a. Scarcity</h3>
+    <p>Scarcity refers to the limited nature of resources compared to unlimited human wants.</p>
+
+    <h3>b. Needs and Wants</h3>
+    <ul>
+        <li><strong>Needs:</strong> Essential items for survival (food, clothing, shelter)</li>
+        <li><strong>Wants:</strong> Non-essential desires that improve comfort</li>
+    </ul>
+
+    <h3>c. Goods and Services</h3>
+    <p>
+        <strong>Goods:</strong> Tangible products<br>
+        <strong>Services:</strong> Intangible activities performed to satisfy needs and wants
+    </p>
+
+    <h3>d. Factors of Production</h3>
+    <ul>
+        <li><strong>Land:</strong> Natural resources</li>
+        <li><strong>Labour:</strong> Human effort</li>
+        <li><strong>Capital:</strong> Machinery, tools, money</li>
+        <li><strong>Entrepreneurship:</strong> Organizing resources for production</li>
+    </ul>
+
+    <h2>3. Importance of Economics</h2>
+    <ul>
+        <li>Helps individuals make informed financial decisions</li>
+        <li>Encourages efficient use of limited resources</li>
+        <li>Promotes economic planning and national development</li>
+    </ul>
+
+    <h2>4. Types of Economic Activities</h2>
+    <ul>
+        <li><strong>Primary Activities:</strong> Extraction of raw materials (farming, mining)</li>
+        <li><strong>Secondary Activities:</strong> Manufacturing and processing</li>
+        <li><strong>Tertiary Activities:</strong> Provision of services (banking, transport)</li>
+    </ul>
+
+</div>
+<div class="Topic3">
+
+    <h1>ACCOUNTING SS1 (FULL NOTE)</h1>
+
+    <h2>1. Meaning of Accounting</h2>
+    <p>
+        Accounting is the process of recording, classifying, and summarizing financial transactions 
+        to produce information for decision-making.
+    </p>
+
+    <h2>2. Objectives of Accounting</h2>
+    <ul>
+        <li>Keep accurate records of transactions</li>
+        <li>Help business owners make decisions</li>
+        <li>Determine profit or loss</li>
+        <li>Ensure financial control</li>
+    </ul>
+
+    <h2>3. Basic Accounting Terms</h2>
+    <ul>
+        <li><strong>Asset:</strong> What a business owns</li>
+        <li><strong>Liability:</strong> What a business owes</li>
+        <li><strong>Capital:</strong> Owner’s investment</li>
+        <li><strong>Revenue:</strong> Income from sales</li>
+        <li><strong>Expenses:</strong> Cost of running the business</li>
+        <li><strong>Profit/Loss:</strong> Difference between revenue and expenses</li>
+    </ul>
+
+    <h2>4. Principles of Accounting</h2>
+    <ul>
+        <li><strong>Consistency:</strong> The same method should be used regularly</li>
+        <li><strong>Going Concern:</strong> The business will continue to operate in the future</li>
+        <li><strong>Prudence:</strong> Avoid overstating profit or assets</li>
+        <li><strong>Accrual:</strong> Record income and expenses when they occur, not when cash is paid</li>
+    </ul>
+
+    <h2>5. Importance of Accounting</h2>
+    <ul>
+        <li>Provides financial information for planning</li>
+        <li>Ensures proper control of resources</li>
+        <li>Helps in decision-making and evaluation</li>
+    </ul>
+
+</div>
+
+
+ {% endblock content %}

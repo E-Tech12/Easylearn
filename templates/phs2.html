@@ -1,0 +1,188 @@
+{% extends "base.html" %}
+{% block title %}Government Note {% endblock title %}
+{% block content %}
+<div class="Topic1">
+    <h1>MECHANICS: MOTION, FORCES, AND GRAVITATION</h1>
+
+    <h3>1. Motion</h3>
+    <ul>
+        <li>Uniform motion: motion with constant speed in a straight line</li>
+        <li>Non-uniform motion: motion with changing speed or direction</li>
+        <li>Equations of motion (constant acceleration):
+            <ul>
+                <li>v = u + at</li>
+                <li>s = ut + ½ at²</li>
+                <li>v² = u² + 2as</li>
+            </ul>
+        </li>
+        <li>u = initial velocity, v = final velocity, a = acceleration, t = time, s = displacement</li>
+    </ul>
+
+    <h3>2. Forces</h3>
+    <ul>
+        <li>Newton’s Laws of Motion (review from SS1):
+            <ul>
+                <li>First Law: Law of inertia</li>
+                <li>Second Law: F = ma</li>
+                <li>Third Law: Action = Reaction</li>
+            </ul>
+        </li>
+        <li>Friction: force resisting motion between surfaces
+            <ul>
+                <li>Static friction: resists motion start</li>
+                <li>Kinetic friction: resists motion in progress</li>
+            </ul>
+        </li>
+    </ul>
+
+    <h3>3. Gravitation</h3>
+    <ul>
+        <li>Universal Law of Gravitation (Newton): F = G (m₁ m₂) / r²</li>
+        <li>F = gravitational force, m₁ & m₂ = masses, r = distance between centers, G = gravitational constant</li>
+        <li>Acceleration due to gravity (g): g ≈ 9.8 m/s² on Earth</li>
+        <li>Weight (W): W = mg</li>
+        <li>Free fall: motion under gravity only</li>
+        <li>Projectile motion: motion in two dimensions under gravity</li>
+    </ul>
+
+    <h3>4. Circular Motion</h3>
+    <ul>
+        <li>Centripetal force (Fc): force toward center of circle<br>Fc = mv² / r</li>
+        <li>Centripetal acceleration (ac): ac = v² / r</li>
+    </ul>
+</div>
+<div class="Topic2">
+    <h1>WORK, ENERGY, AND POWER</h1>
+
+    <h3>1. Work</h3>
+    <ul>
+        <li>Work (W): done when a force causes displacement in the direction of the force<br>
+            W = F ⋅ d ⋅ cosθ
+        </li>
+        <li>F = force, d = displacement, θ = angle between force and displacement</li>
+        <li>Unit: Joule (J)</li>
+        <li>Condition for work: force must be applied and displacement must occur</li>
+        <li>Positive work: force in same direction as displacement</li>
+        <li>Negative work: force opposite to displacement</li>
+    </ul>
+
+    <h3>2. Energy</h3>
+    <ul>
+        <li>Energy: capacity to do work</li>
+        <li>Forms of energy:
+            <ul>
+                <li>Kinetic Energy (KE) = ½ mv²</li>
+                <li>Potential Energy (PE) = mgh</li>
+                <li>Mechanical, chemical, thermal, electrical, nuclear</li>
+            </ul>
+        </li>
+        <li>Law of Conservation of Energy: Total energy before = total energy after; energy can transform but is never created or destroyed</li>
+    </ul>
+
+    <h3>3. Power</h3>
+    <ul>
+        <li>Power (P): rate of doing work<br> P = W / t</li>
+        <li>Unit: Watt (W)</li>
+        <li>Efficiency (%): measure of useful work output vs input<br>
+            Efficiency = (Useful Work Output / Total Work Input) × 100%
+        </li>
+    </ul>
+
+    <h3>4. Simple Machines (Review)</h3>
+    <ul>
+        <li>Machines make work easier by changing force or direction</li>
+        <li>Examples: lever, pulley, inclined plane, wheel and axle, screw, wedge</li>
+        <li>Mechanical Advantage (MA): MA = Load / Effort</li>
+        <li>Velocity Ratio (VR): VR = Distance moved by effort / Distance moved by load</li>
+        <li>Efficiency = (MA / VR) × 100%</li>
+    </ul>
+
+    <h3>5. Work-Energy Theorem</h3>
+    <ul>
+        <li>Work done on an object = change in kinetic energy<br>
+            W = ΔKE
+        </li>
+    </ul>
+</div>
+<div class="Topic3">
+    <h1>WAVES, SOUND, AND LIGHT</h1>
+
+    <h3>1. Waves</h3>
+    <ul>
+        <li>Wave: disturbance that transfers energy without transferring matter</li>
+        <li>Types of waves:
+            <ul>
+                <li>Mechanical waves: require a medium (sound, water waves)</li>
+                <li>Electromagnetic waves: do not require a medium (light, radio)</li>
+            </ul>
+        </li>
+        <li>Mechanical wave classification:
+            <ul>
+                <li>Transverse waves: displacement ⟂ to wave direction (water waves, light)</li>
+                <li>Longitudinal waves: displacement ∥ to wave direction (sound)</li>
+            </ul>
+        </li>
+    </ul>
+
+    <h3>2. Wave Properties</h3>
+    <ul>
+        <li>Wavelength (λ): distance between two successive crests/troughs</li>
+        <li>Frequency (f): number of waves passing a point per second (Hz)</li>
+        <li>Wave speed (v): v = f ⋅ λ</li>
+        <li>Amplitude (A): maximum displacement of particles from equilibrium</li>
+    </ul>
+
+    <h3>3. Sound</h3>
+    <ul>
+        <li>Longitudinal wave produced by vibrating objects</li>
+        <li>Properties:
+            <ul>
+                <li>Requires a medium, cannot travel in vacuum</li>
+                <li>Travels fastest in solids, slower in liquids, slowest in gases</li>
+                <li>Pitch depends on frequency (high frequency → high pitch)</li>
+                <li>Loudness depends on amplitude (large amplitude → loud sound)</li>
+                <li>Echo: reflection of sound</li>
+                <li>Resonance: increase in amplitude when applied force frequency = natural frequency</li>
+            </ul>
+        </li>
+    </ul>
+
+    <h3>4. Light</h3>
+    <ul>
+        <li>Nature: transverse electromagnetic wave</li>
+        <li>Speed in vacuum: c = 3 × 10⁸ m/s</li>
+        <li>Reflection:
+            <ul>
+                <li>Angle of incidence = angle of reflection</li>
+                <li>Incident ray, reflected ray, and normal lie in same plane</li>
+            </ul>
+        </li>
+        <li>Refraction:
+            <ul>
+                <li>Bending of light as it passes from one medium to another</li>
+                <li>Snell’s Law: n₁ sinθ₁ = n₂ sinθ₂</li>
+                <li>Refractive index (n): ratio of speed of light in vacuum to speed in medium</li>
+            </ul>
+        </li>
+        <li>Lenses:
+            <ul>
+                <li>Convex lens: converging, forms real or virtual images</li>
+                <li>Concave lens: diverging, forms only virtual images</li>
+            </ul>
+        </li>
+    </ul>
+
+    <h3>5. Optical Instruments</h3>
+    <ul>
+        <li>Magnifying glass: convex lens</li>
+        <li>Microscope: combination of lenses to enlarge small objects</li>
+        <li>Telescope: combination of lenses/mirrors to view distant objects</li>
+    </ul>
+
+    <h3>6. Applications</h3>
+    <ul>
+        <li>Sound: sonar, musical instruments, medical ultrasonography</li>
+        <li>Light: eyeglasses, cameras, projectors, fiber optics</li>
+    </ul>
+</div>
+{% endblock content %}

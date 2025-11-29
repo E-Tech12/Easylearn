@@ -1,21 +1,13 @@
-from flask import Flask
-from flask_login import UserMixin
 from flask_sqlalchemy import SQLAlchemy
+from flask_login import UserMixin
 
-app = Flask(__name__)
-app.secret_key = "hello"
-app.config["SQLALCHEMY_DATABASE_URI"]="mysql://root:Adeoluwa2244@localhost/myweb"
-app.config["SQLALCHEMY_TRACK_MODIFICATION"]= False
+db = SQLAlchemy()  # just create the instance, do NOT tie to app here
 
-db = SQLAlchemy(app)
-
-
-class Users(db.Model,UserMixin):
+class User(db.Model, UserMixin):
     id = db.Column(db.Integer, primary_key=True)
-    Username = db.Column(db.String(50),nullable = False)
-    email = db.Column(db.String(50), unique=True, nullable=False)
+    email = db.Column(db.String(100), nullable=False, unique=True)
+    firstname = db.Column(db.String(100), nullable=False)
+    lastname = db.Column(db.String(100), nullable=False)
     password = db.Column(db.String(1000), nullable=False)
-
-    
-with app.app_context():
-    db.create_all()
+    class_level = db.Column(db.String(100), nullable=False)
+    department = db.Column(db.String(100), nullable=False)

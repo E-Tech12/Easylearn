@@ -1,0 +1,326 @@
+{% extends "base.html" %}
+{% block title %}Science Class {% endblock title %}
+{% block content %} 
+<nav>
+  <ul class="nav-links">
+    <li class="dropdown">
+      <a href="#" class="dropbtn">Subjects ▼</a>
+      <div class="dropdown-content">
+        <a href="{{ url_for('science_bp.ss3_science') }}">Biology</a>
+        <a href="{{ url_for('science_bp.ss3phs') }}">Physics</a>
+        <a href="{{ url_for ('science_bp.ss3chm') }}">chemistry</a>
+      </div>
+    </li>
+  </ul>
+</nav>
+<div class="Topic1">
+    <h1>TOPIC 1: REPRODUCTION, HEREDITY, AND VARIATION</h1>
+
+    <h3>1. Reproduction in Humans</h3>
+    <p>Sexual reproduction involves the fusion of gametes:</p>
+    <ul>
+        <li>Male gamete: sperm</li>
+        <li>Female gamete: ovum</li>
+    </ul>
+    <p>Fertilization → zygote → embryo → fetus → birth</p>
+
+    <h3>2. Heredity</h3>
+    <p>Heredity: transmission of traits from parents to offspring.</p>
+    <p>Traits are controlled by genes located on chromosomes.</p>
+
+    <h4>A. Mendelian Principles</h4>
+    <ul>
+        <li><strong>Law of Segregation:</strong> Two alleles of a gene separate during gamete formation</li>
+        <li><strong>Law of Independent Assortment:</strong> Alleles of different genes segregate independently</li>
+    </ul>
+
+    <h4>B. Genotype and Phenotype</h4>
+    <table border="1">
+        <tr>
+            <th>Term</th>
+            <th>Meaning</th>
+        </tr>
+        <tr>
+            <td>Genotype</td>
+            <td>Genetic makeup of an organism (e.g., Aa, BB)</td>
+        </tr>
+        <tr>
+            <td>Phenotype</td>
+            <td>Physical appearance or expression of genes</td>
+        </tr>
+    </table>
+
+    <h4>C. Dominant and Recessive Traits</h4>
+    <ul>
+        <li>Dominant: expressed when present (A)</li>
+        <li>Recessive: expressed only if both alleles are recessive (aa)</li>
+    </ul>
+
+    <h3>3. Variation</h3>
+    <p>Differences among individuals of a species.</p>
+    <ul>
+        <li><strong>Continuous variation:</strong> height, weight (quantitative traits)</li>
+        <li><strong>Discontinuous variation:</strong> blood group, eye color (qualitative traits)</li>
+    </ul>
+    <p>Causes of variation:</p>
+    <ul>
+        <li>Genetic: mutation, recombination</li>
+        <li>Environmental: climate, diet, lifestyle</li>
+    </ul>
+
+    <h3>4. Importance of Heredity and Variation</h3>
+    <ul>
+        <li>Ensures continuity of species</li>
+        <li>Provides genetic diversity for adaptation</li>
+        <li>Basis for breeding programs and evolution</li>
+    </ul>
+
+    <h3>5. Disorders Related to Heredity</h3>
+    <table border="1">
+        <tr>
+            <th>Disorder</th>
+            <th>Cause</th>
+            <th>Symptoms</th>
+        </tr>
+        <tr>
+            <td>Sickle cell anemia</td>
+            <td>Recessive allele</td>
+            <td>Abnormal RBC, anemia, pain</td>
+        </tr>
+        <tr>
+            <td>Albinism</td>
+            <td>Recessive allele</td>
+            <td>Lack of pigment in skin, hair, eyes</td>
+        </tr>
+        <tr>
+            <td>Down syndrome</td>
+            <td>Extra chromosome 21</td>
+            <td>Developmental delay, characteristic facial features</td>
+        </tr>
+    </table>
+</div>
+<div class="Topic2">
+    <h1>TOPIC 2: MICROORGANISMS, INFECTION, AND IMMUNITY</h1>
+
+    <h3>1. Microorganisms</h3>
+    <p>Microorganisms (microbes) are living organisms too small to be seen with the naked eye.</p>
+    <p>Types: Bacteria, Viruses, Fungi, Protozoa, Algae</p>
+
+    <h4>A. Bacteria</h4>
+    <ul>
+        <li>Prokaryotic, unicellular</li>
+        <li>Examples: <em>Escherichia coli</em>, <em>Lactobacillus</em>, <em>Clostridium</em></li>
+        <li>Shapes: cocci (spherical), bacilli (rod), spirilla (spiral)</li>
+        <li>Roles:
+            <ul>
+                <li>Decomposition</li>
+                <li>Nitrogen fixation</li>
+                <li>Fermentation</li>
+                <li>Pathogens causing diseases (typhoid, cholera)</li>
+            </ul>
+        </li>
+    </ul>
+
+    <h4>B. Viruses</h4>
+    <ul>
+        <li>Acellular, parasitic, cannot reproduce alone</li>
+        <li>Examples: HIV, Influenza, Measles virus</li>
+        <li>Cause viral diseases</li>
+    </ul>
+
+    <h4>C. Fungi</h4>
+    <ul>
+        <li>Eukaryotic, unicellular (yeast) or multicellular (molds)</li>
+        <li>Roles: decomposition, food production, pathogens</li>
+    </ul>
+
+    <h4>D. Protozoa</h4>
+    <ul>
+        <li>Unicellular eukaryotes, often motile</li>
+        <li>Examples: <em>Plasmodium</em> (malaria), <em>Amoeba</em></li>
+    </ul>
+
+    <h3>2. Infection</h3>
+    <p>Infection: invasion of the body by pathogenic microorganisms that multiply and cause disease.</p>
+
+    <h4>A. Types of Pathogens</h4>
+    <table border="1">
+        <tr>
+            <th>Pathogen</th>
+            <th>Disease</th>
+            <th>Example</th>
+        </tr>
+        <tr>
+            <td>Bacteria</td>
+            <td>Typhoid</td>
+            <td><em>Salmonella typhi</em></td>
+        </tr>
+        <tr>
+            <td>Virus</td>
+            <td>Measles</td>
+            <td>Measles virus</td>
+        </tr>
+        <tr>
+            <td>Fungi</td>
+            <td>Athlete’s foot</td>
+            <td><em>Trichophyton</em></td>
+        </tr>
+        <tr>
+            <td>Protozoa</td>
+            <td>Malaria</td>
+            <td><em>Plasmodium</em></td>
+        </tr>
+    </table>
+
+    <h4>B. Transmission of Infectious Diseases</h4>
+    <ul>
+        <li>Direct contact (touch, body fluids)</li>
+        <li>Water and food contamination</li>
+        <li>Airborne droplets</li>
+        <li>Vectors (mosquitoes, flies, tsetse fly)</li>
+    </ul>
+
+    <h3>3. Immunity</h3>
+    <p>Immunity: body’s ability to resist infection or disease.</p>
+
+    <h4>A. Types of Immunity</h4>
+    <ul>
+        <li><strong>Innate (natural) immunity:</strong> Present at birth, non-specific. Barriers: skin, mucous, stomach acid</li>
+        <li><strong>Acquired (adaptive) immunity:</strong> Developed after exposure
+            <ul>
+                <li>Active immunity: body produces antibodies (infection or vaccination)</li>
+                <li>Passive immunity: preformed antibodies given (maternal antibodies, antivenom)</li>
+            </ul>
+        </li>
+    </ul>
+
+    <h3>4. Vaccination</h3>
+    <p>Introduction of a weakened or dead pathogen to stimulate antibody production. Provides active immunity.</p>
+    <p>Examples: Polio, Measles, DPT vaccines</p>
+
+    <h3>5. Control of Infectious Diseases</h3>
+    <ul>
+        <li>Personal hygiene</li>
+        <li>Safe water and sanitation</li>
+        <li>Proper waste disposal</li>
+        <li>Vector control (insect nets, insecticides)</li>
+        <li>Immunization programs</li>
+    </ul>
+
+    <h3>6. Importance of Microorganisms</h3>
+    <ul>
+        <li>Beneficial microbes:
+            <ul>
+                <li>Fermentation (yeast in bread, alcohol)</li>
+                <li>Nitrogen fixation (Rhizobium)</li>
+                <li>Decomposition</li>
+                <li>Production of antibiotics (Penicillin from Penicillium)</li>
+            </ul>
+        </li>
+        <li>Harmful microbes: cause diseases</li>
+    </ul>
+</div>
+<div class="Topic3">
+    <h1>TOPIC 3: ECOLOGY, ENVIRONMENTAL ISSUES, AND CONSERVATION</h1>
+
+    <h3>1. Meaning of Ecology</h3>
+    <p>Ecology is the study of the relationship between living organisms and their environment, including interactions with biotic (living) and abiotic (non-living) factors.</p>
+
+    <h3>2. Components of the Environment</h3>
+    <h4>A. Biotic Factors</h4>
+    <ul>
+        <li>Living components: plants, animals, microbes</li>
+        <li>Influence each other through predation, competition, symbiosis</li>
+    </ul>
+
+    <h4>B. Abiotic Factors</h4>
+    <ul>
+        <li>Non-living components: light, temperature, water, soil, air</li>
+        <li>Affect growth, survival, and distribution of organisms</li>
+    </ul>
+
+    <h3>3. Levels of Ecological Organization</h3>
+    <ul>
+        <li>Organism – single individual</li>
+        <li>Population – individuals of same species</li>
+        <li>Community – different populations interacting</li>
+        <li>Ecosystem – community + physical environment</li>
+        <li>Biome – large region with similar climate, plants, and animals</li>
+    </ul>
+
+    <h3>4. Food Chains and Food Webs</h3>
+    <ul>
+        <li>Food chain: sequence of organisms showing transfer of energy (Example: Grass → Grasshopper → Frog → Snake → Hawk)</li>
+        <li>Food web: interlinked food chains showing multiple feeding relationships</li>
+        <li>Trophic levels: producer → primary consumer → secondary consumer → tertiary consumer → decomposer</li>
+    </ul>
+
+    <h3>5. Energy Flow in Ecosystems</h3>
+    <p>Energy flows from sun → producers → consumers → decomposers. Only 10% of energy is transferred to the next level; the rest is lost as heat.</p>
+
+    <h3>6. Environmental Issues</h3>
+    <ul>
+        <li><strong>Deforestation:</strong> Removal of trees → soil erosion, loss of biodiversity, climate change</li>
+        <li><strong>Pollution:</strong>
+            <ul>
+                <li>Air: smoke, gases</li>
+                <li>Water: chemicals, sewage</li>
+                <li>Soil: pesticides, industrial waste</li>
+            </ul>
+        </li>
+        <li><strong>Overgrazing:</strong> Loss of vegetation cover, soil degradation</li>
+        <li><strong>Climate change/global warming:</strong> Increase in greenhouse gases → temperature rise, melting ice caps</li>
+    </ul>
+
+    <h3>7. Conservation of the Environment</h3>
+    <h4>A. Methods</h4>
+    <ul>
+        <li>Afforestation/Reforestation – planting trees</li>
+        <li>Protected areas – national parks, game reserves</li>
+        <li>Pollution control – proper waste disposal, clean technologies</li>
+        <li>Sustainable agriculture – crop rotation, organic farming</li>
+        <li>Water conservation – dams, rainwater harvesting</li>
+    </ul>
+    <h4>B. Importance</h4>
+    <ul>
+        <li>Maintains biodiversity</li>
+        <li>Prevents soil erosion and desertification</li>
+        <li>Conserves water and forests</li>
+        <li>Ensures sustainable supply of resources</li>
+    </ul>
+
+    <h3>8. Human Impact on Ecosystems</h3>
+    <ul>
+        <li>Positive: tree planting, wildlife protection, pollution management</li>
+        <li>Negative: deforestation, overfishing, poaching, industrial pollution</li>
+    </ul>
+
+    <h3>9. Ecological Terms</h3>
+    <table border="1">
+        <tr>
+            <th>Term</th>
+            <th>Meaning</th>
+        </tr>
+        <tr>
+            <td>Habitat</td>
+            <td>Natural home of an organism</td>
+        </tr>
+        <tr>
+            <td>Niche</td>
+            <td>Role of an organism in its ecosystem</td>
+        </tr>
+        <tr>
+            <td>Producer</td>
+            <td>Organism that makes its own food (plants)</td>
+        </tr>
+        <tr>
+            <td>Consumer</td>
+            <td>Organism that feeds on others</td>
+        </tr>
+        <tr>
+            <td>Decomposer</td>
+            <td>Breaks down dead organic matter</td>
+        </tr>
+    </table>
+</div>
+ {% endblock content %}
